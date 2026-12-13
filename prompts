@@ -1,0 +1,40 @@
+Please update the existing HTML journal.
+
+**Opportunities** tab
+---------------------
+
+The **Opportunities** tab and section already exist. Do not recreate, duplicate, or reorganize them. Instead, **append new opportunity items to the existing Opportunities table**.
+
+For each new item:
+- Add the **French structure, expression, or grammar pattern**.
+- Add **one short example of correct usage**.
+- Keep explanations minimal - I want to focus mainly on how the structure is used.
+- **Do not include my incorrect version** anywhere, because I do not want the wrong form reinforced in my memory.
+- Prefer natural examples that I could realistically reuse while speaking.
+- Do not duplicate an opportunity that is already present.
+
+Keep the existing compact format:
+
+**Opportunity** | **Correct usage**
+
+For example:
+
+**réussir à + infinitif** | **J’ai réussi à parler longtemps en français.**
+
+When updating the HTML:
+- Keep **Opportunities** as its existing top-level tab/header.
+- Add new items to the existing Opportunities table.
+- You may update the short **High-value speaking chunk** only when there is a particularly useful phrase worth emphasizing.
+- Do not add long grammar explanations unless I specifically ask for them.
+- Do not remove, overwrite, simplify, or reorganize existing content unless I explicitly ask.
+- Preserve the current styling, tabs, layout, and structure.
+- Keep all tab/header names short and clean. Do not put content inside tab labels.
+- Treat the latest HTML I provide as the source of truth.
+- Make only additive or explicitly requested changes.
+- Every time you edit the HTML, update the visible **Last edited** field with the current date and exact local time.
+
+Verb tab
+---------
+Make sure the verb bank header does not include all the verbs. Other wise the header formatting looks weird. 
+
+Also update the verbs section to cover new verbs which we just learnt.
