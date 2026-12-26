@@ -283,84 +283,84 @@
 
 /* A quiet, warm editorial study reference. */
 :root {
-  --bg:#f3f1ec; --card:#fffefa; --text:#253333; --muted:#63706d;
-  --border:#dedfd7; --soft:#f0f3ef; --accent:#28554f;
+  --bg:#f3f1ec; --card:#fffefa; --text:#253044; --muted:#68717d;
+  --border:#e0e1e2; --soft:#f0f2f5; --accent:#263a53;
   --orange-bg:#f7f3e8; --orange-border:#e8dfc9;
 }
 body{background:var(--bg);color:var(--text);font-size:16px;line-height:1.65}
 .wrap{max-width:1040px;padding:28px 22px 48px}
 #journal-panel{max-width:1040px;padding:8px 22px 48px}
-.study-navigation{border-bottom:1px solid #d9dcd4;padding-bottom:14px}
+.study-navigation{border-bottom:1px solid #dcdde0;padding-bottom:14px}
 .study-brand{margin:0 0 17px;align-items:baseline}
-.study-brand-link{font-family:Georgia,'Times New Roman',serif;font-size:1.65rem;letter-spacing:-.035em;font-weight:600;color:#264b46}
+.study-brand-link{font-family:Georgia,'Times New Roman',serif;font-size:1.65rem;letter-spacing:-.035em;font-weight:600;color:#263a53}
 .study-brand span{font-size:.77rem;color:var(--muted)}
 .study-nav-group{grid-template-columns:148px minmax(0,1fr);gap:10px;margin:7px 0}
-.study-nav-label{font-weight:500;color:#626e68;font-size:.79rem;padding-top:6px}
+.study-nav-label{font-weight:500;color:#637080;font-size:.79rem;padding-top:6px}
 .study-nav-group .tab-nav{gap:6px}
-.study-nav-group .tab-btn{background:#fffefa;border:1px solid #dcded5;border-radius:5px;padding:6px 10px;font-size:.82rem;font-weight:500;transition:background .12s,border-color .12s}
-.study-nav-group .tab-btn:hover{background:#e8eee8;border-color:#c0ccc1}
-.study-nav-group:not(.assistant-notes-nav) .tab-btn.active{background:#28554f;border-color:#28554f;color:#fff;font-weight:600}
-.assistant-notes-nav{border-top:1px solid #dadcd5;padding:9px 0 0;margin:13px 0 0}
-.assistant-notes-nav .study-nav-label{font-size:.72rem;color:#747d77;font-weight:400;padding-top:4px}
-.assistant-notes-nav .tab-btn{font-size:.72rem;padding:3px 7px;background:#eceee8;color:#606961;border-color:#dce0d7;font-weight:400}
-.assistant-notes-nav .tab-btn.active{background:#d9e1d7;color:#34453a;border-color:#aab9aa}
+.study-nav-group .tab-btn{background:#fffefa;border:1px solid #dedfe3;border-radius:5px;padding:6px 10px;font-size:.82rem;font-weight:500;transition:background .12s,border-color .12s}
+.study-nav-group .tab-btn:hover{background:#e9edf3;border-color:#bac5d3}
+.study-nav-group:not(.assistant-notes-nav) .tab-btn.active{background:#263a53;border-color:#263a53;color:#fff;font-weight:600}
+.assistant-notes-nav{border-top:1px solid #dddfe2;padding:9px 0 0;margin:13px 0 0}
+.assistant-notes-nav .study-nav-label{font-size:.72rem;color:#777d86;font-weight:400;padding-top:4px}
+.assistant-notes-nav .tab-btn{font-size:.72rem;padding:3px 7px;background:#eeeff1;color:#626a75;border-color:#dfe1e5;font-weight:400}
+.assistant-notes-nav .tab-btn.active{background:#e0e4ea;color:#394758;border-color:#b1bdcb}
 .tab-panel>.wrap>header{margin:0 0 22px}
-h1,.study-overview-title h1{font-family:Georgia,'Times New Roman',serif;font-size:2.05rem;font-weight:500;letter-spacing:-.025em;color:#274942;line-height:1.22}
-h2{font-size:1.36rem;line-height:1.35;font-weight:650;letter-spacing:-.015em;color:#2d4843;margin:0 0 13px}
-h3{font-size:1.09rem;line-height:1.4;color:#34433e;margin:24px 0 9px}
-.meta,.subtitle{color:#68756c;font-size:.88rem}
-.day,.study-index,.study-resource-group .learning-card{background:var(--card);border:1px solid var(--border);border-radius:9px;padding:24px 26px;margin-top:18px;box-shadow:0 2px 4px rgba(45,53,38,.035)}
+h1,.study-overview-title h1{font-family:Georgia,'Times New Roman',serif;font-size:2.05rem;font-weight:500;letter-spacing:-.025em;color:#263a53;line-height:1.22}
+h2{font-size:1.36rem;line-height:1.35;font-weight:650;letter-spacing:-.015em;color:#29394f;margin:0 0 13px}
+h3{font-size:1.09rem;line-height:1.4;color:#374255;margin:24px 0 9px}
+.meta,.subtitle{color:#697383;font-size:.88rem}
+.day,.study-index,.study-resource-group .learning-card{background:var(--card);border:1px solid var(--border);border-radius:9px;padding:24px 26px;margin-top:18px;box-shadow:0 2px 4px rgba(38,48,65,.045)}
 .tab-panel .day{overflow-x:auto}
 .day>h2:first-child{margin-top:0}
 .study-resource-group .day{margin:14px 0}
 .study-resource-group .study-resource-group .day{box-shadow:none}
-.study-resource-group .day .day{border-color:#e8e9e2;box-shadow:none}
+.study-resource-group .day .day{border-color:#e9e9eb;box-shadow:none}
 .study-overview-title{margin:15px 0 20px}
 .study-search{padding:20px 24px;background:var(--card);border:1px solid var(--border);border-radius:8px}
-.study-search input,.verb-tools input,.verb-tools select,.bank-tools input,.bank-tools select,.conjugation-choice select{border:1px solid #d7dcd2;border-radius:5px;background:#fff;padding:9px 11px}
-input:focus,select:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #6a9183;outline-offset:2px}
+.study-search input,.verb-tools input,.verb-tools select,.bank-tools input,.bank-tools select,.conjugation-choice select{border:1px solid #d8dce2;border-radius:5px;background:#fff;padding:9px 11px}
+input:focus,select:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #7088a5;outline-offset:2px}
 table{margin:14px 0 19px;line-height:1.5;font-size:.94rem}
-th{background:#edf1eb;color:#36534a;font-weight:650}
-th,td{padding:10px 11px;border-bottom:1px solid #e1e4dc}
-tbody tr:nth-child(even){background:#fafbf7}
-tbody tr:hover{background:#f1f5ee}
-.fr{font-weight:600;color:#2e4941}
-.note,.orange-note,.red-note,.study-resource-group .learning-card.orange{padding:14px 17px;margin:15px 0;border:1px solid #e1e5dc;border-radius:6px;background:#f3f6f0;box-shadow:none}
+th{background:#edf0f5;color:#34465e;font-weight:650}
+th,td{padding:10px 11px;border-bottom:1px solid #e1e4e8}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f0f3f8}
+.fr{font-weight:600;color:#293e57}
+.note,.orange-note,.red-note,.study-resource-group .learning-card.orange{padding:14px 17px;margin:15px 0;border:1px solid #dfe5ed;border-radius:6px;background:#f1f4f8;box-shadow:none}
 .orange-note{background:#f8f5ed;border-color:#e9e1ce}
 .red-note{background:#fbf3f0;border-color:#ecdcd7}
 .orange-note strong{color:#524730}.red-note strong{color:#77423b}
-.note strong{color:#2c5144}
+.note strong{color:#314964}
 .pill,.verb-tag,.listen-tag{border:0;background:transparent;padding:0;color:var(--muted);border-radius:0;font-weight:400}
 .special-form{background:#f2e6af;border-radius:2px}
-a,.study-toc a,.study-results a,.study-index a{color:#32665a;text-decoration-color:#8daea0;text-underline-offset:3px}
-.study-toc{border-bottom:1px solid #d9ded5;margin-bottom:19px;padding:0 0 11px;line-height:1.5}
+a,.study-toc a,.study-results a,.study-index a{color:#365b87;text-decoration-color:#9aacc4;text-underline-offset:3px}
+.study-toc{border-bottom:1px solid #dce0e7;margin-bottom:19px;padding:0 0 11px;line-height:1.5}
 .study-toc a{font-size:.85rem;margin:4px 18px 4px 0}
-.study-results{border-color:#dce3d9}
-.study-results a:hover{background:#f1f5ee}
+.study-results{border-color:#dde3eb}
+.study-results a:hover{background:#f0f3f8}
 .listen-hero{background:transparent;color:var(--text);padding:0;margin:18px 0;border-radius:0}
 .listen-hero h2{font-family:Georgia,'Times New Roman',serif;font-size:2rem;font-weight:500}
 .listen-hero p,.listen-card p{color:var(--text)}
 .listen-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
-.listen-card{border:1px solid #e0e4d9;border-radius:6px;background:#f9faf6;padding:14px 16px}
+.listen-card{border:1px solid #dfe4ec;border-radius:6px;background:#f9fafc;padding:14px 16px}
 .listen-card h3{margin:0 0 5px}
-.listen-reduced,.listen-word,.listen-target{background:#f0f4ed;color:var(--text);border:1px solid #dce3d7;border-radius:5px;padding:8px 10px}
+.listen-reduced,.listen-word,.listen-target{background:#eff3f8;color:var(--text);border:1px solid #dce3eb;border-radius:5px;padding:8px 10px}
 .listen-progress-track{border-radius:4px;height:6px}
-.listen-progress-fill{background:#779588}
-.listen-target input{accent-color:#28554f}
+.listen-progress-fill{background:#8295ae}
+.listen-target input{accent-color:#263a53}
 .listen-reset,.pronoun-exercise{border-radius:5px;border-color:var(--border)}
-.pronoun-exercise{padding:8px 12px;background:#f8faf5}
+.pronoun-exercise{padding:8px 12px;background:#f8f9fc}
 .pronoun-exercise summary{font-weight:500}
 #reinforcement-panel,#opportunities-panel,#errors-panel{font-size:.85rem}
 #reinforcement-panel h1,#opportunities-panel h1,#errors-panel h1{font-family:inherit;font-size:1.35rem}
 #reinforcement-panel h2,#opportunities-panel h2,#errors-panel h2{font-size:1.12rem}
 #reinforcement-panel table,#opportunities-panel table,#errors-panel table{font-size:.82rem}
-#reinforcement-panel .day,#opportunities-panel .day,#errors-panel .day{padding:18px 20px;background:#f8f8f3;box-shadow:none}
+#reinforcement-panel .day,#opportunities-panel .day,#errors-panel .day{padding:18px 20px;background:#f8f8f9;box-shadow:none}
 .number-group{margin:18px 0 24px}
 .number-group h3{margin:0 0 9px}
 .number-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;margin:0}
-.number-grid>div{border:1px solid #e0e5d9;background:#f6f8f2;border-radius:5px;padding:9px 10px}
-.number-grid dt{font-size:.8rem;color:#687a6b;font-variant-numeric:tabular-nums}
-.number-grid dd{margin:2px 0 0;font-weight:600;font-size:1.03rem;color:#28554f}
+.number-grid>div{border:1px solid #dfe4ec;background:#f4f6fa;border-radius:5px;padding:9px 10px}
+.number-grid dt{font-size:.8rem;color:#6c7788;font-variant-numeric:tabular-nums}
+.number-grid dd{margin:2px 0 0;font-weight:600;font-size:1.03rem;color:#263a53}
 .number-grid.special{grid-template-columns:repeat(6,minmax(0,1fr))}
 .number-grid.short{grid-template-columns:repeat(3,minmax(0,1fr));max-width:530px}
 .number-grid.special>div{background:#f9f5e9;border-color:#e9e0c9}
@@ -368,7 +368,7 @@ a,.study-toc a,.study-results a,.study-index a{color:#32665a;text-decoration-col
 .number-table td:first-child,.number-table th:first-child{font-variant-numeric:tabular-nums}
 .number-table td{white-space:normal}
 .number-table .fr{font-weight:600}
-.number-table td:first-child{font-weight:650;color:#466359}
+.number-table td:first-child{font-weight:650;color:#405672}
 @media(min-width:701px) and (max-width:900px){.number-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:700px){
   .wrap,#journal-panel{padding-left:14px;padding-right:14px}
@@ -387,7 +387,7 @@ a,.study-toc a,.study-results a,.study-index a{color:#32665a;text-decoration-col
 <body>
 <div class="wrap" style="padding-bottom:0;">
 <div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF</a><span>22 reference sections</span></div><div class="study-nav-group"><div class="study-nav-label">Reference</div><div class="tab-nav" role="tablist" aria-label="Reference"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button></div></div><div class="study-nav-group"><div class="study-nav-label">Sentence basics</div><div class="tab-nav" role="tablist" aria-label="Sentence basics"><button aria-controls="questions-panel" aria-selected="false" class="tab-btn" id="questions-tab" role="tab" type="button">Questions</button><button aria-controls="relative-pronouns-panel" aria-selected="false" class="tab-btn" id="relative-pronouns-tab" role="tab" type="button">Relative Pronouns</button><button aria-controls="adjectives-panel" aria-selected="false" class="tab-btn" id="adjectives-tab" role="tab" type="button">Adjectives</button><button aria-controls="possessives-panel" aria-selected="false" class="tab-btn" id="possessives-tab" role="tab" type="button">Possessives</button><button aria-controls="numbers-days-panel" aria-selected="false" class="tab-btn" id="numbers-days-tab" role="tab" type="button">Numbers &amp; Days</button><button aria-controls="grammar-terms-panel" aria-selected="false" class="tab-btn" id="grammar-terms-tab" role="tab" type="button">Grammar Terms</button></div></div><div class="study-nav-group"><div class="study-nav-label">Verb tenses</div><div class="tab-nav" role="tablist" aria-label="Verb tenses"><button aria-controls="conjugation-panel" aria-selected="false" class="tab-btn" id="conjugation-tab" role="tab" type="button">Conjugation</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Passé Composé</button><button aria-controls="imparfait-panel" aria-selected="false" class="tab-btn" id="imparfait-tab" role="tab" type="button">Imparfait</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="speaking-panel" aria-selected="false" class="tab-btn" id="speaking-tab" role="tab" type="button">Speaking Practice</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div><div class="study-nav-group assistant-notes-nav"><div class="study-nav-label">Assistant notes</div><div class="tab-nav" role="tablist" aria-label="Assistant notes"><button aria-controls="reinforcement-panel" aria-selected="false" class="tab-btn" id="reinforcement-tab" role="tab" type="button">Needs Reinforcement</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Opportunities</button><button aria-controls="errors-panel" aria-selected="false" class="tab-btn" id="errors-tab" role="tab" type="button">Recurring Errors</button></div></div></div>
-<div id="last-updated" style="margin:8px 0 0;font-size:.85rem;color:var(--muted);">Last edited: December 26, 2026 at 12:04 PM PST</div>
+<div id="last-updated" style="margin:8px 0 0;font-size:.85rem;color:var(--muted);">Last edited: December 26, 2026 at 12:09 PM PST</div>
 </div>
 <div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel"><header class="study-overview-title"><h1>Overview</h1></header><div class="study-search"><label for="study-search">Search lessons</label><input id="study-search" type="search" placeholder="Search grammar, vocabulary or a French phrase"><p id="study-search-count" class="small" aria-live="polite"></p><div id="study-search-results" class="study-results" hidden></div></div></div>
 <div aria-labelledby="opportunities-tab" class="tab-panel" hidden id="opportunities-panel" role="tabpanel"><div class="wrap"><header><h1>Opportunities</h1><p class="subtitle">Assistant notes · December 13 and 20, 2026</p></header><section class="day" id="things-to-reinforce-tab-dec13"><h2>Speaking patterns</h2><div class="listen-examples"><table><thead><tr><th>Area</th><th>Reference</th></tr></thead><tbody><tr><td>6 recorded patterns</td><td><a href="#passe-compose">Passé composé</a></td></tr>
