@@ -250,22 +250,55 @@
     .tab-panel th, .tab-panel td { overflow-wrap: anywhere; }
   }
 
-/* Study hub: grouped navigation, focused topic cards, collapsible references. */
-.study-navigation{border-bottom:1px solid var(--border);padding:0 0 12px}.study-brand{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.study-brand-link{font-size:1.08rem;font-weight:800;color:var(--text);text-decoration:none}.study-brand span,.study-nav-label{font-size:.77rem;font-weight:700;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}.study-nav-group{display:grid;grid-template-columns:145px minmax(0,1fr);align-items:start;gap:8px;margin:7px 0}.study-nav-label{padding-top:8px}.study-nav-group .tab-nav{margin:0;gap:5px}.study-nav-group .tab-btn{font-size:.82rem;padding:6px 10px}.study-home-hero{background:#172c39;color:#fff;padding:24px;border-radius:18px;margin-top:12px}.study-home-hero h1{font-size:1.9rem;margin:0}.study-home-hero p{color:#d8e6ee;margin:8px 0}.study-kicker{text-transform:uppercase;font-size:.75rem;letter-spacing:.08em;font-weight:800}.study-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.study-stats div{border-top:1px solid #45606d;padding:12px 0}.study-stats strong{display:block;font-size:1.6rem}.study-stats span{color:#d8e6ee;font-size:.84rem}.study-meter{height:7px;background:#45606d;border-radius:10px;overflow:hidden}.study-meter div{height:100%;background:#b6e2c2;width:0;transition:width .2s}.study-stat-caption{font-size:.82rem}.study-steps{padding-left:22px}.study-steps li{margin:10px 0}.study-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.study-destinations h3{margin:8px 0}.study-destinations a{display:block;margin:6px 0;color:#245c9a;font-weight:600}.study-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.study-topic{border:1px solid var(--border);border-radius:12px;padding:14px;min-width:0}.study-topic h3{margin:0 0 6px}.study-topic a{color:#245c9a}.study-topic p{margin:5px 0 10px;font-size:.9rem}.study-status{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.study-status label{font-size:.78rem;color:var(--muted)}.study-status select,.study-search input{font:inherit;border:1px solid var(--border);border-radius:8px;padding:8px;background:#fff;color:var(--text);max-width:100%}.study-status select{font-size:.82rem}.study-status [data-topic-date]{width:100%}.study-search label{font-size:.85rem;font-weight:650;display:block;margin-bottom:6px}.study-search input{width:100%}.study-results{max-height:300px;overflow:auto;margin:10px 0;border:1px solid var(--border);border-radius:9px}.study-results a{display:block;padding:8px 12px;border-bottom:1px solid var(--border);color:#245c9a}.study-results[hidden]{display:none}.study-fold{border:1px solid var(--border);border-radius:10px;background:#fafafa;margin-top:8px;overflow:hidden}.study-fold>summary{cursor:pointer;padding:12px 14px;font-weight:650;color:#24455d}.study-fold>section{margin:0;border:0;border-top:1px solid var(--border);border-radius:0;box-shadow:none}.study-fold>section.learning-card{padding:18px;background:#fff}.study-resource-group{overflow:visible!important}.study-toc{border:1px solid var(--border);border-radius:12px;background:#fff;padding:12px 16px;margin:0 0 18px}.study-toc summary{font-weight:650;cursor:pointer}.study-toc a{display:inline-block;margin:6px 12px 0 0;font-size:.87rem;color:#245c9a}.study-toc a:hover,.study-destinations a:hover{color:#14385a}.study-topic:focus-within,.study-fold:focus-within{outline:2px solid #c3d9e8;outline-offset:1px}@media(max-width:700px){.study-nav-group{grid-template-columns:1fr;gap:1px}.study-nav-label{padding-top:4px}.study-stats{gap:6px}.study-stats strong{font-size:1.25rem}.study-stats span{font-size:.73rem}.study-destinations,.study-topic-grid{grid-template-columns:1fr}.study-home-hero{padding:18px}.study-home-hero h1{font-size:1.6rem}.study-fold>summary{padding:10px}.study-fold>section{padding:12px}}
+/* Grouped navigation and a plain reference index. */
+.study-navigation{border-bottom:1px solid var(--border);padding:0 0 10px}
+.study-brand{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.study-brand-link{font-size:1.02rem;font-weight:700;color:var(--text);text-decoration:none}
+.study-brand span,.study-nav-label{font-size:.8rem;color:var(--muted);font-weight:500}
+.study-nav-group{display:grid;grid-template-columns:145px minmax(0,1fr);align-items:start;gap:8px;margin:6px 0}
+.study-nav-label{padding-top:6px}.study-nav-group .tab-nav{margin:0;gap:5px}
+.study-nav-group .tab-btn{font-size:.82rem;padding:5px 9px;border-radius:6px;font-weight:500}
+.study-overview-title{margin:16px 0}.study-overview-title h1{font-size:1.65rem}
+.study-overview-title p{margin:5px 0}
+.study-search label{font-size:.85rem;font-weight:600;display:block;margin:0 0 6px}
+.study-search input,.study-index select{font:inherit;border:1px solid #d1d5db;border-radius:5px;padding:7px 9px;background:#fff;color:var(--text);max-width:100%}
+.study-search input{width:100%}.study-index select{font-size:.85rem}
+.study-search-count:empty,#study-search-count:empty{display:none}
+.study-index{border-radius:8px;box-shadow:none;padding:16px 20px}
+.study-index a,.study-results a,.study-toc a{color:#374151;text-decoration:underline;text-underline-offset:2px}
+.study-index td:first-child{width:55%}.study-index td [data-topic-date]{display:block;font-size:.78rem;margin-top:3px}
+.study-results{max-height:300px;overflow:auto;margin:10px 0;border:1px solid var(--border);border-radius:5px}
+.study-results a{display:block;padding:8px 12px;border-bottom:1px solid var(--border)}.study-results[hidden]{display:none}
+.study-resource-group{margin:22px 0}.study-group-heading{font-size:1.15rem;font-weight:650;margin:22px 0 8px}
+.study-resource-group .day{margin:12px 0}.study-resource-group .learning-card{padding:18px;background:#fff;border:1px solid var(--border);border-radius:8px}
+.study-toc{border-bottom:1px solid var(--border);padding:5px 0 12px;margin:0 0 18px}
+.study-toc a{display:inline-block;margin:3px 14px 3px 0;font-size:.86rem}
+@media(max-width:700px){.study-nav-group{grid-template-columns:1fr;gap:1px}.study-nav-label{padding-top:4px}.study-index{padding:12px}.study-index td:first-child{width:45%}.study-index select{width:100%}}
 </style>
 </head>
 <body>
 <div class="wrap" style="padding-bottom:0;">
-<div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF Study Hub</a><span>16 sections · 3 groups</span></div><div class="study-nav-group"><div class="study-nav-label">Start & revise</div><div class="tab-nav" role="tablist" aria-label="Start & revise"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Revision · Opportunities</button><button aria-controls="history-panel" aria-selected="false" class="tab-btn" id="history-tab" role="tab" type="button">Study History</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="foundations-panel" aria-selected="false" class="tab-btn" id="foundations-tab" role="tab" type="button">Grammar Foundations</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Tenses & Conjugation</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div></div>
+<div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF</a><span>16 sections</span></div><div class="study-nav-group"><div class="study-nav-label">Start & revise</div><div class="tab-nav" role="tablist" aria-label="Start & revise"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Revision · Opportunities</button><button aria-controls="history-panel" aria-selected="false" class="tab-btn" id="history-tab" role="tab" type="button">Study History</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="foundations-panel" aria-selected="false" class="tab-btn" id="foundations-tab" role="tab" type="button">Grammar Foundations</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Tenses & Conjugation</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div></div>
 </div>
-<div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel"><div id="last-updated" style="margin: 12px 0 20px; font-size: 0.95rem; opacity: 0.78;">Last edited: December 26, 2026 at 11:30 AM PST</div>
-<div class="study-home-hero"><p class="study-kicker">French TEF · Personal study roadmap</p><h1>Your French revision hub</h1><p>Start with a short revision session. Use topic references to relearn, and the archive to revisit past conversations.</p><div class="study-stats"><div><strong>12</strong><span>Learning areas covered</span></div><div><strong id="study-comfortable">0 / 12</strong><span>Self-rated comfortable</span></div><div><strong>6</strong><span>Archived dated entries</span></div></div><div class="study-meter" aria-hidden="true"><div id="study-meter-fill"></div></div><p class="study-stat-caption" id="study-stat-caption">Coverage is not mastery. Rate each topic after recall practice.</p></div>
-<section class="day study-queue"><h2>Your next revision session</h2><p class="meta">Suggested from December 26 speaking &amp; Rehabe class · 35 minutes, not a mandatory schedule.</p><ol class="study-steps"><li><strong>5 min · Automaticity</strong> — <a href="#foundations/french-numbers">numbers and days</a>; say 21–40 and the weekdays without looking.</li><li><strong>10 min · Retrieval</strong> — <a href="#yen">Y / EN</a> with passé composé and negation; <a href="#duration">il y a vs depuis</a>. Translate five sentences aloud before looking.</li><li><strong>10 min · New focus</strong> — <a href="#comparisons">Comparisons</a>: plus de, aussi… que, ne… plus autant qu’avant.</li><li><strong>10 min · Speak</strong> — <a href="#phrases/connecteurs-speaking">retell your tennis passage</a>; include comparisons, a reflexive infinitive and at least one Y or EN.</li></ol><p class="small">After practice, update the topic status below. See <a href="#opportunities">Revision · Opportunities</a> for the full backlog.</p></section><section class="day"><h2>Find a lesson</h2><div class="study-search"><label for="study-search">Search topic, French phrase or grammar term</label><input id="study-search" type="search" placeholder="e.g. imparfait, COD, partir, numbers, manquer…" /><p id="study-search-count" class="small">Type to search the lesson index.</p><div id="study-search-results" class="study-results" hidden></div></div><div class="study-destinations"><div><h3>Start & revise</h3><a href="#opportunities">Revision · Opportunities</a><a href="#history">Study History</a></div><div><h3>Grammar</h3><a href="#foundations">Grammar Foundations</a><a href="#passe-compose">Tenses & Conjugation</a><a href="#verb-infinitive">Verbe + Infinitif (à / de)</a><a href="#pronouns">Les Pronoms</a><a href="#yen">À (Y) &amp; De (EN)</a><a href="#exceptions">Exceptions</a><a href="#negation">La Négation</a><a href="#duration">Time &amp; Duration</a><a href="#comparisons">Les Comparatifs</a></div><div><h3>Vocabulary & communication</h3><a href="#verbs">Verb Bank</a><a href="#nouns">Common Nouns</a><a href="#phrases">Common Phrases &amp; Speaking</a><a href="#listening">Listening</a></div></div></section>
-<section class="day"><h2>What you have covered</h2><p class="meta">Mark a topic comfortable only when you can use it without notes in a new exercise or conversation. Progress is saved in this browser; it is your own rating, not a TEF score.</p><div class="study-topic-grid"><article class="study-topic"><h3><a href="#passe-compose">Tenses & conjugation</a></h3><p>Choose the tense naturally and conjugate common verbs.</p><div class="study-status"><label for="status-tenses">Recall status</label><select id="status-tenses" data-topic-status="tenses"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="tenses"></span></div></article><article class="study-topic"><h3><a href="#pronouns">People & object pronouns</a></h3><p>Use direct, indirect, tonic and reflexive forms without translating.</p><div class="study-status"><label for="status-pronouns">Recall status</label><select id="status-pronouns" data-topic-status="pronouns"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="pronouns"></span></div></article><article class="study-topic"><h3><a href="#yen">Y & EN</a></h3><p>Place Y and EN correctly with compound tenses and negation.</p><div class="study-status"><label for="status-yen">Recall status</label><select id="status-yen" data-topic-status="yen"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="yen"></span></div></article><article class="study-topic"><h3><a href="#exceptions">Special constructions</a></h3><p>Recognize verbs that retain à and reverse the subject with manquer.</p><div class="study-status"><label for="status-exceptions">Recall status</label><select id="status-exceptions" data-topic-status="exceptions"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="exceptions"></span></div></article><article class="study-topic"><h3><a href="#negation">Negation</a></h3><p>Choose and place negative expressions automatically.</p><div class="study-status"><label for="status-negation">Recall status</label><select id="status-negation" data-topic-status="negation"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="negation"></span></div></article><article class="study-topic"><h3><a href="#duration">Time & duration</a></h3><p>Describe when, duration and ongoing activity.</p><div class="study-status"><label for="status-duration">Recall status</label><select id="status-duration" data-topic-status="duration"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="duration"></span></div></article><article class="study-topic"><h3><a href="#verb-infinitive">Verb patterns</a></h3><p>Recall the required preposition and use infinitives correctly.</p><div class="study-status"><label for="status-infinitive">Recall status</label><select id="status-infinitive" data-topic-status="infinitive"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="infinitive"></span></div></article><article class="study-topic"><h3><a href="#comparisons">Comparisons</a></h3><p>Compare qualities, quantities and actions; explain preferences.</p><div class="study-status"><label for="status-comparisons">Recall status</label><select id="status-comparisons" data-topic-status="comparisons"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="comparisons"></span></div></article><article class="study-topic"><h3><a href="#foundations">Grammar foundations</a></h3><p>Use agreement, questions, numbers and basic sentence structure.</p><div class="study-status"><label for="status-foundation">Recall status</label><select id="status-foundation" data-topic-status="foundation"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="foundation"></span></div></article><article class="study-topic"><h3><a href="#verbs">Vocabulary</a></h3><p>Recall practical vocabulary in complete sentences.</p><div class="study-status"><label for="status-vocab">Recall status</label><select id="status-vocab" data-topic-status="vocab"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="vocab"></span></div><p class="small"><a href="#nouns">Noun bank</a> · <a href="#verbs">Verb bank</a></p></article><article class="study-topic"><h3><a href="#phrases">Speaking & connectors</a></h3><p>Speak for several minutes with clear sequencing and reasons.</p><div class="study-status"><label for="status-speaking">Recall status</label><select id="status-speaking" data-topic-status="speaking"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="speaking"></span></div></article><article class="study-topic"><h3><a href="#listening">Listening</a></h3><p>Understand natural speech and retell what you heard.</p><div class="study-status"><label for="status-listening">Recall status</label><select id="status-listening" data-topic-status="listening"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="listening"></span></div></article></div><p class="small">TEF goal: NCLC 7. Reading and writing still need dedicated practice and all four skills require separate timed assessment; grammar coverage alone cannot establish readiness.</p></section>
-<section class="day"><h2>What remains to work towards</h2><table><thead><tr><th>Stage</th><th>Target</th><th>How to know</th></tr></thead><tbody><tr><td>1 · Consolidate</td><td>Make current grammar and frequent words automatic.</td><td>Answer unfamiliar exercises without notes and reuse structures in conversation.</td></tr><tr><td>2 · Apply</td><td>Comparisons, tense choice, spontaneous speaking and A2 listening; expand reading and writing practice.</td><td>Retell a passage, defend an opinion and write a coherent short text independently.</td></tr><tr><td>3 · TEF preparation</td><td>Structured, timed practice in all four skills and feedback against exam criteria.</td><td>Use assessed practice tests to identify the gap to NCLC 7. No score is inferred from the journal.</td></tr></tbody></table></section><section class="day"><h2>Where to go next</h2><div class="study-destinations"><div><h3>Learn or revise</h3><p>Choose a grammar tab, read its quick reference, then do an exercise without notes.</p><a href="#foundations">Explore grammar foundations</a></div><div><h3>Practice in conversation</h3><p>Work from your current weak points and use connectors in a short monologue.</p><a href="#opportunities">Open revision notes</a><a href="#phrases/connecteurs-speaking">Open speaking reference</a></div><div><h3>Look back</h3><p>Earlier dated practice is preserved separately from the learning references.</p><a href="#history">Open study history</a></div></div></section></div>
+<div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel">
+<div id="last-updated" style="margin: 12px 0 20px; font-size: 0.95rem; opacity: 0.78;">Last edited: December 26, 2026 at 11:35 AM PST</div><header class="study-overview-title"><h1>Overview</h1><p class="small">12 topics covered · <span id="study-comfortable">0 / 12</span> comfortable · <a href="#history">Study History</a></p></header>
+<div class="study-search"><label for="study-search">Search lessons</label><input id="study-search" type="search" placeholder="Search grammar, vocabulary or a French phrase"><p id="study-search-count" class="small" aria-live="polite"></p><div id="study-search-results" class="study-results" hidden></div></div>
+<section class="day study-index"><h2>Topics</h2><table><thead><tr><th>Topic</th><th>Recall status</th></tr></thead><tbody><tr><td><a href="#passe-compose">Tenses & conjugation</a></td><td><select id="status-tenses" data-topic-status="tenses" aria-label="Recall status: tenses"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="tenses"></span></td></tr>
+<tr><td><a href="#pronouns">People & object pronouns</a></td><td><select id="status-pronouns" data-topic-status="pronouns" aria-label="Recall status: pronouns"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="pronouns"></span></td></tr>
+<tr><td><a href="#yen">Y & EN</a></td><td><select id="status-yen" data-topic-status="yen" aria-label="Recall status: yen"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="yen"></span></td></tr>
+<tr><td><a href="#exceptions">Special constructions</a></td><td><select id="status-exceptions" data-topic-status="exceptions" aria-label="Recall status: exceptions"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="exceptions"></span></td></tr>
+<tr><td><a href="#negation">Negation</a></td><td><select id="status-negation" data-topic-status="negation" aria-label="Recall status: negation"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="negation"></span></td></tr>
+<tr><td><a href="#duration">Time & duration</a></td><td><select id="status-duration" data-topic-status="duration" aria-label="Recall status: duration"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="duration"></span></td></tr>
+<tr><td><a href="#verb-infinitive">Verb patterns</a></td><td><select id="status-infinitive" data-topic-status="infinitive" aria-label="Recall status: infinitive"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="infinitive"></span></td></tr>
+<tr><td><a href="#comparisons">Comparisons</a></td><td><select id="status-comparisons" data-topic-status="comparisons" aria-label="Recall status: comparisons"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="comparisons"></span></td></tr>
+<tr><td><a href="#foundations">Grammar foundations</a></td><td><select id="status-foundation" data-topic-status="foundation" aria-label="Recall status: foundation"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="foundation"></span></td></tr>
+<tr><td><a href="#verbs">Vocabulary</a><div class="small"><a href="#nouns">Noun bank</a> · <a href="#verbs">Verb bank</a></div></td><td><select id="status-vocab" data-topic-status="vocab" aria-label="Recall status: vocab"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="vocab"></span></td></tr>
+<tr><td><a href="#phrases">Speaking & connectors</a></td><td><select id="status-speaking" data-topic-status="speaking" aria-label="Recall status: speaking"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="speaking"></span></td></tr>
+<tr><td><a href="#listening">Listening</a></td><td><select id="status-listening" data-topic-status="listening" aria-label="Recall status: listening"><option value="">Not assessed</option><option value="practice">Needs practice</option><option value="reviewed">Reviewed, not automatic</option><option value="comfortable">Comfortable</option></select><span class="small" data-topic-date="listening"></span></td></tr></tbody></table><p class="small" id="study-stat-caption">Progress is saved in this browser.</p></section>
+<p class="small">Still to cover: dedicated reading and writing practice, and timed TEF assessments. <a href="#opportunities">Revision notes</a>.</p></div>
 <div aria-labelledby="opportunities-tab" class="tab-panel" hidden="" id="opportunities-panel" role="tabpanel">
 <div class="wrap">
-<header><h1>Revision · Opportunities</h1><p class="subtitle">Turn your mistakes into a finite, repeatable revision queue.</p></header><section class="day"><h2>Current priorities</h2><p class="meta">December 26, 2026 · based on recent speaking and class feedback. The older notes below are retained as a backlog, not all due today.</p><div class="orange-note"><strong>Focus on 2–3 at a time.</strong> Test yourself without notes, then use the reference to fix errors. Mark your Recall status on the <a href="#journal">Overview</a>.</div><table><thead><tr><th>Priority</th><th>What to practise</th><th>Reference</th></tr></thead><tbody><tr><td>Next lesson</td><td>Plus de, aussi… que, ne… plus autant qu’avant</td><td><a href="#comparisons">Les Comparatifs</a></td></tr><tr><td>High</td><td>Y / EN before auxiliary, after ne</td><td><a href="#yen">Y &amp; EN</a></td></tr><tr><td>High</td><td>Il y a vs depuis; passé composé vs imparfait</td><td><a href="#duration">Time &amp; Duration</a> · <a href="#passe-compose/restart-sep-13">Tense choice</a></td></tr><tr><td>High</td><td>Je dois me coucher; manquer à; savoir vs connaître</td><td><a href="#pronouns">Pronouns</a> · <a href="#exceptions">Exceptions</a> · <a href="#verbs">Verb Bank</a></td></tr><tr><td>Review</td><td>Passer du temps à; negation with personne / aucun; COD vs COI</td><td><a href="#verb-infinitive">Verb patterns</a> · <a href="#negation">Negation</a> · <a href="#pronouns">Pronouns</a></td></tr><tr><td>Daily</td><td>Numbers 21–40, weekdays, retell the tennis topic, voice listening</td><td><a href="#foundations/french-numbers">Numbers</a> · <a href="#phrases/connecteurs-speaking">Speaking</a> · <a href="#listening">Listening</a></td></tr></tbody></table></section><section class="day study-resource-group"><h2>Earlier speaking opportunities</h2><details class="study-fold"><summary>December 13 — speaking patterns</summary><section class="day" id="things-to-reinforce-tab-dec13">
+<header><h1>Revision · Opportunities</h1></header><section class="day"><h2>Topics to review</h2><p class="meta">December 26, 2026</p><table><thead><tr><th>Priority</th><th>What to practise</th><th>Reference</th></tr></thead><tbody><tr><td>Next lesson</td><td>Plus de, aussi… que, ne… plus autant qu’avant</td><td><a href="#comparisons">Les Comparatifs</a></td></tr><tr><td>High</td><td>Y / EN before auxiliary, after ne</td><td><a href="#yen">Y &amp; EN</a></td></tr><tr><td>High</td><td>Il y a vs depuis; passé composé vs imparfait</td><td><a href="#duration">Time &amp; Duration</a> · <a href="#passe-compose/restart-sep-13">Tense choice</a></td></tr><tr><td>High</td><td>Je dois me coucher; manquer à; savoir vs connaître</td><td><a href="#pronouns">Pronouns</a> · <a href="#exceptions">Exceptions</a> · <a href="#verbs">Verb Bank</a></td></tr><tr><td>Review</td><td>Passer du temps à; negation with personne / aucun; COD vs COI</td><td><a href="#verb-infinitive">Verb patterns</a> · <a href="#negation">Negation</a> · <a href="#pronouns">Pronouns</a></td></tr><tr><td>Daily</td><td>Numbers 21–40, weekdays, retell the tennis topic, voice listening</td><td><a href="#foundations/french-numbers">Numbers</a> · <a href="#phrases/connecteurs-speaking">Speaking</a> · <a href="#listening">Listening</a></td></tr></tbody></table></section><div class="study-resource-group"><h2 class="study-group-heading">Earlier speaking opportunities</h2><section class="day" id="things-to-reinforce-tab-dec13">
   <h2>🧠 Opportunities</h2>
   <div class="meta">Added December 13, 2026 • Correct forms only</div>
 
@@ -371,8 +404,8 @@
     <strong>High-value speaking chunk:</strong><br/>
     <span class="fr">C’était un bon chapitre de ma vie.</span>
   </div>
-</section></details><details class="study-fold"><summary>December 20 — speaking patterns</summary><section class="day"><h2>🧠 Opportunities · December 20</h2><div class="orange-note"><strong>Pronouns and verb constructions:</strong> review these correct forms in spontaneous speech.</div><div class="listen-examples"><table><thead><tr><th>Opportunity</th><th>Correct usage</th></tr></thead><tbody><tr><td>COI lui (him/her)</td><td>Je lui parle.</td></tr><tr><td>Penser à + tonique</td><td>Je pense souvent à elles.</td></tr><tr><td>Verb conjugation: aider</td><td>Je l’aide.</td></tr><tr><td>Venir: present vs. past vs. future</td><td>Ils viennent demain. Ils sont venus hier. Ils vont venir demain.</td></tr><tr><td>Aller vs. venir</td><td>Tu veux venir avec nous ? Tu veux aller au cinéma avec nous ?</td></tr><tr><td>Voyager vs. travailler</td><td>Je veux voyager avec eux.</td></tr><tr><td>Automaticity: tonique</td><td>avec moi, toi, lui, elle, nous, vous, eux, elles</td></tr></tbody></table></div></section></details></section>
-<section class="day study-resource-group"><h2>Earlier reinforcement and recurring errors (expand to review)</h2><div class="study-folds"><details class="study-fold"><summary>🟠 Needs Reinforcement</summary><section id="reinforcement-history" class="day">
+</section><section class="day"><h2>🧠 Opportunities · December 20</h2><div class="orange-note"><strong>Pronouns and verb constructions:</strong> review these correct forms in spontaneous speech.</div><div class="listen-examples"><table><thead><tr><th>Opportunity</th><th>Correct usage</th></tr></thead><tbody><tr><td>COI lui (him/her)</td><td>Je lui parle.</td></tr><tr><td>Penser à + tonique</td><td>Je pense souvent à elles.</td></tr><tr><td>Verb conjugation: aider</td><td>Je l’aide.</td></tr><tr><td>Venir: present vs. past vs. future</td><td>Ils viennent demain. Ils sont venus hier. Ils vont venir demain.</td></tr><tr><td>Aller vs. venir</td><td>Tu veux venir avec nous ? Tu veux aller au cinéma avec nous ?</td></tr><tr><td>Voyager vs. travailler</td><td>Je veux voyager avec eux.</td></tr><tr><td>Automaticity: tonique</td><td>avec moi, toi, lui, elle, nous, vous, eux, elles</td></tr></tbody></table></div></section></div>
+<div class="study-resource-group"><h2 class="study-group-heading">Earlier reinforcement and recurring errors</h2><div class="study-reference-list"><section id="reinforcement-history" class="day">
 <h2>🟠 Needs Reinforcement</h2><div class="orange-note"><strong>December 26 — follow-up:</strong> <a href="#comparisons">plus de vs plus… que vs ne… plus autant qu’avant</a> (future lesson); <a href="#phrases">il fait très froid and connecteurs speaking practice</a>; <a href="#nouns">un vol, un volet</a>; <a href="#verbs">annuler</a>.</div><div class="orange-note"><strong>December 26 — Rehabe + speaking review:</strong> <a href="#comparisons">aussi / autant / plus… que</a>; <a href="#verb-infinitive">passer du temps à, du vs de, vouloir + infinitive</a>; <a href="#pronouns">reflexive infinitives</a>; <a href="#exceptions">manquer à</a>; <a href="#verbs">savoir vs connaître</a>; <a href="#yen">Y for en Belgique</a>; <a href="#negation">plus (more vs no longer)</a>; <a href="#phrases">se passer bien and new expressions</a>. Revisit il y a vs il y avait and passé composé vs imparfait next session.</div>
 <div class="meta">Concepts that are not natural yet. Review these repeatedly until they become automatic.</div>
 <div class="orange-note">
@@ -488,8 +521,8 @@
 <strong>How to use this section</strong><br/><br/>
       If I ask a question about a French structure, repeatedly make the same mistake, or something clearly does not feel intuitive, add it here. This section is cumulative across days so I can review all of my weak/non-natural patterns in one place.
     </div>
-</section></details>
-<details class="study-fold"><summary>🔴 Recurring Error Patterns</summary><section id="recurring-errors" class="day">
+</section>
+<section id="recurring-errors" class="day">
 <h2>🔴 Recurring Error Patterns</h2>
 <div class="meta">Mistakes that repeatedly appear in spontaneous French. Review these until the correct form becomes automatic.</div>
 <div class="red-note">
@@ -526,7 +559,7 @@
       More natural: <span class="fr">Mes parents me rendront encore visite.</span><br/>
       Less natural: <span class="fr">Mes parents me rendront visite encore.</span>
 </div>
-</section></details></div></section>
+</section></div></div>
 
 
 </div>
@@ -658,7 +691,7 @@
 <tr><td>attendre + direct object</td><td>wait for</td><td>Je n’attends pas janvier pour commencer.</td></tr>
 <tr><td>se coucher / dormir</td><td>go to bed / sleep</td><td>Je me couche tôt. / Je dors huit heures.</td></tr>
 <tr><td>prendre du temps</td><td>take time</td><td>Ça prend beaucoup de temps de trouver un travail.</td></tr></tbody></table></div><div class="orange-note">Je ne connais pas quoi faire ✗ → Je ne sais pas quoi faire ✓. Savoir is not limited to facts; it can mean knowing what/how to do something.</div></section>
-<section class="day study-resource-group"><h2>Verb distinctions — earlier reference notes</h2><div class="study-folds"><details class="study-fold"><summary>🔀 Confusing verb pairs — verbs that look similar in English</summary><section class="day" id="confusing-verb-pairs-dec12">
+<div class="study-resource-group"><h2 class="study-group-heading">Verb distinctions — earlier reference notes</h2><div class="study-reference-list"><section class="day" id="confusing-verb-pairs-dec12">
   <h2>🔀 Confusing verb pairs — verbs that look similar in English</h2>
   <div class="meta">Added Dec 12, 2026 • Keep these contrasts separate when speaking</div>
 
@@ -756,8 +789,8 @@
     <span class="fr">regarder</span> vs <span class="fr">voir</span><br>
     <span class="fr">écouter</span> vs <span class="fr">entendre</span>
   </div>
-</section></details>
-<details class="study-fold"><summary>Movement verbs — similar meanings, useful contrasts</summary><section class="day" id="movement-verb-contrasts">
+</section>
+<section class="day" id="movement-verb-contrasts">
 <h2>Movement verbs — similar meanings, useful contrasts</h2>
 <div class="orange-note">
 <strong>These verbs overlap a lot. Learn them in contrasts instead of as isolated vocabulary.</strong>
@@ -841,7 +874,7 @@
 <span class="fr">sortir</span> = <strong>go out</strong><br/>
 <span class="fr">partir</span> = <strong>leave / depart</strong>
 </div>
-</section></details></div></section>
+</section></div></div>
 
 
 </div>
@@ -877,7 +910,7 @@
 <tr><td>Donc / c’est pour ça que</td><td>So / that’s why</td><td>Give a consequence.</td></tr>
 <tr><td>Enfin</td><td>Finally</td><td>Introduce the last point or step.</td></tr>
 <tr><td>Dans l’ensemble</td><td>Overall</td><td>Summarize an opinion.</td></tr></tbody></table></div><h3>Sample passage — Le tennis et la salle de sport</h3><div class="note" style="line-height:1.8"><p>La semaine dernière, j’ai joué au tennis avec mon ami. Avant, je jouais plus souvent au tennis, mais je n’y joue plus autant qu’avant. Il y a plusieurs raisons.</p><p><strong style="color:#245c9a">D’abord</strong>, mon joueur préféré, Roger Federer, a arrêté de jouer au tennis. <strong style="color:#245c9a">Donc</strong>, je ne suis plus aussi motivé qu’avant.</p><p><strong style="color:#245c9a">Ensuite</strong>, je pense que le tennis est un bon moyen de s’amuser, mais je préfère aller à la salle de sport <strong style="color:#245c9a">parce que</strong> c’est plus structuré, on peut progresser et développer sa discipline.</p><p><strong style="color:#245c9a">Puis</strong>, le tennis nécessite plus de planification et de préparation. <strong style="color:#245c9a">Comme</strong> je vis dans l’État de Washington, où il pleut beaucoup, on ne peut souvent jouer qu’à l’intérieur. Il faut <strong style="color:#245c9a">donc</strong> réserver un court à l’avance. <strong style="color:#245c9a">Par contre</strong>, on peut aller à la salle de sport quand on veut.</p><p><strong style="color:#245c9a">Enfin</strong>, le tennis est surtout une activité cardiovasculaire, <strong style="color:#245c9a">tandis qu’</strong>à la salle de sport, on peut travailler différents groupes musculaires.</p><p><strong style="color:#245c9a">Dans l’ensemble</strong>, le tennis est très spécial pour moi. J’aime y jouer pour m’amuser et passer du temps avec mes amis, tandis que la salle de sport fait partie de ma routine quotidienne. C’est une question d’équilibre.</p></div><details class="pronoun-exercise"><summary>English meaning</summary><p>Last week I played tennis with my friend. I used to play more often, but I don’t play as much as before. First, my favorite player Roger Federer stopped playing, so I’m less motivated. Next, tennis is a good way to have fun, but I prefer the gym because it is more structured and helps me make progress and develop discipline. Then, tennis requires more planning. Since it rains a lot in Washington, we often have to play indoors and reserve a court in advance. On the other hand, we can go to the gym whenever we want. Finally, tennis is mainly cardio, whereas at the gym we can work different muscle groups. Overall, tennis is special to me; I enjoy it for fun and time with friends, while the gym is part of my daily routine. It’s a matter of balance.</p></details><div class="orange-note"><strong>Speaking exercise:</strong> Use d’abord, ensuite, puis, par contre, enfin and dans l’ensemble when comparing two activities. Tell the story in your own words instead of memorizing the passage.</div><p class="small">For plus de, aussi… que and ne… plus autant que, see <a href="#comparisons">Les Comparatifs</a>.</p></section>
-<section class="day study-resource-group"><h2>Avoir expressions — useful spoken French</h2><div class="study-folds"><details class="study-fold"><summary>Avoir expressions — English “to be”, French “avoir”</summary><section id="avoir-expressions" class="day">
+<div class="study-resource-group"><h2 class="study-group-heading">Avoir expressions — useful spoken French</h2><div class="study-reference-list"><section id="avoir-expressions" class="day">
 <h2>Avoir expressions — English “to be”, French “avoir”</h2>
 <div class="orange-note">
 <strong>Important:</strong> English often uses <em>to be</em>, but French uses a fixed
@@ -912,7 +945,7 @@
     English <strong>“to be”</strong> does not always become <span class="fr">être</span> in French.<br/>
     If French has a fixed <span class="fr">avoir</span> expression, use <span class="fr">avoir</span>.
   </div>
-</section></details></div></section>
+</section></div></div>
 
 </div></div><div aria-labelledby="nouns-tab" class="tab-panel" hidden="" id="nouns-panel" role="tabpanel"><div class="wrap"><section class="day"><h2>🧠 Common Nouns</h2><div class="meta">A growing list of nouns and everyday words you’ve paused on, mixed up, or had to look up.</div><div class="orange-note"><strong>Useful contrasts:</strong><br/><span class="fr">un livre</span> = book   •   <span class="fr">un cahier</span> = workbook / notebook<br/><span class="fr">un ballon</span> = larger inflated ball   •   <span class="fr">une balle</span> = smaller ball</div><div class="bank-tools"><input aria-label="Search nouns…" id="nouns-search" placeholder="Search nouns…" type="search"/><select aria-label="Filter nouns" id="nouns-filter"><option value="">All groups</option><option value="school">School</option><option value="language">Language</option><option value="sports">Sports</option><option value="everyday">Everyday</option><option value="people">People</option><option value="work">Work</option><option value="places">Places</option><option value="food">Food</option></select></div><table class="bank-table"><thead><tr><th>French</th><th>English</th><th>Group</th></tr></thead><tbody><tr class="noun-row" data-group="school" data-search="un livre book school"><td><span class="fr">un livre</span></td><td>book</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="school" data-search="un cahier workbook / notebook school"><td><span class="fr">un cahier</span></td><td>workbook / notebook</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="school" data-search="une question question school"><td><span class="fr">une question</span></td><td>question</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="school" data-search="un exercice exercise school"><td><span class="fr">un exercice</span></td><td>exercise</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="language" data-search="un mot word language"><td><span class="fr">un mot</span></td><td>word</td><td><span class="verb-tag">Language</span></td></tr><tr class="noun-row" data-group="language" data-search="des mots words language"><td><span class="fr">des mots</span></td><td>words</td><td><span class="verb-tag">Language</span></td></tr><tr class="noun-row" data-group="language" data-search="le français french language"><td><span class="fr">le français</span></td><td>French</td><td><span class="verb-tag">Language</span></td></tr><tr class="noun-row" data-group="sports" data-search="un ballon large / inflated sports ball sports"><td><span class="fr">un ballon</span></td><td>large / inflated sports ball</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="sports" data-search="une balle small / harder ball sports"><td><span class="fr">une balle</span></td><td>small / harder ball</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="sports" data-search="un volant shuttlecock sports"><td><span class="fr">un volant</span></td><td>shuttlecock</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="sports" data-search="une raquette racket sports"><td><span class="fr">une raquette</span></td><td>racket</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="everyday" data-search="le temps time everyday"><td><span class="fr">le temps</span></td><td>time</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="les affaires things / belongings everyday"><td><span class="fr">les affaires</span></td><td>things / belongings</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="l’humeur mood everyday"><td><span class="fr">l’humeur</span></td><td>mood</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un cadeau gift everyday"><td><span class="fr">un cadeau</span></td><td>gift</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="les clés keys everyday"><td><span class="fr">les clés</span></td><td>keys</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="la porte door everyday"><td><span class="fr">la porte</span></td><td>door</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un téléphone phone everyday"><td><span class="fr">un téléphone</span></td><td>phone</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="people" data-search="un voisin / une voisine neighbor people"><td><span class="fr">un voisin / une voisine</span></td><td>neighbor</td><td><span class="verb-tag">People</span></td></tr><tr class="noun-row" data-group="work" data-search="une réunion meeting work"><td><span class="fr">une réunion</span></td><td>meeting</td><td><span class="verb-tag">Work</span></td></tr><tr class="noun-row" data-group="work" data-search="le travail work work"><td><span class="fr">le travail</span></td><td>work</td><td><span class="verb-tag">Work</span></td></tr><tr class="noun-row" data-group="places" data-search="une île island places"><td><span class="fr">une île</span></td><td>island</td><td><span class="verb-tag">Places</span></td></tr><tr class="noun-row" data-group="places" data-search="un désert desert places"><td><span class="fr">un désert</span></td><td>desert</td><td><span class="verb-tag">Places</span></td></tr><tr class="noun-row" data-group="food" data-search="un dessert dessert food"><td><span class="fr">un dessert</span></td><td>dessert</td><td><span class="verb-tag">Food</span></td></tr><tr class="noun-row" data-group="everyday" data-search="l’argent de poche pocket money / allowance everyday"><td><span class="fr">l’argent de poche</span></td><td>pocket money / allowance</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un vol des vols flight travel avion les vols ont été annulés"><td><span class="fr">un vol (des vols)</span></td><td>flight (air travel); also theft in another context</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un volet des volets installment instalment film movie sequel part shutter"><td><span class="fr">un volet (des volets)</span></td><td>part / installment (of a film series); also a window shutter</td><td><span class="verb-tag">Everyday</span></td></tr></tbody></table></section></div></div>
 <div aria-labelledby="listening-tab" class="tab-panel" hidden id="listening-panel" role="tabpanel">
@@ -1017,7 +1050,7 @@
 <section class="day"><h2>06 · Placement & combinations — reference</h2><div class="listen-examples"><table><thead><tr><th>Construction</th><th>Example</th></tr></thead><tbody><tr><td>Présent</td><td>Je le regarde.</td></tr><tr><td>Passé composé</td><td>Je l’ai regardé.</td></tr><tr><td>Imparfait</td><td>Je le regardais.</td></tr><tr><td>Futur proche / infinitive</td><td>Je vais le regarder. Je veux lui parler.</td></tr><tr><td>Futur simple</td><td>Je lui parlerai.</td></tr><tr><td>Negative</td><td>Je ne lui parle pas. Je ne l’ai pas vu.</td></tr><tr><td>Affirmative imperative</td><td>Parle-lui ! Donne-le-moi !</td></tr><tr><td>Negative imperative</td><td>Ne lui parle pas !</td></tr></tbody></table></div><p><b>Normal order before the verb:</b> me / te / se / nous / vous → le / la / les → lui / leur → y → en.</p><div class="listen-examples"><table><thead><tr><th>Original</th><th>Pronouns</th></tr></thead><tbody><tr><td>Je donne le livre à Rehabe.</td><td>Je le lui donne.</td></tr><tr><td>J’envoie les photos à mes parents.</td><td>Je les leur envoie.</td></tr><tr><td>Je donne des cookies à mes collègues.</td><td>Je leur en donne.</td></tr></tbody></table></div><div class="orange-note">With avoir in passé composé, a preceding COD generally triggers agreement: J’ai acheté les chaussures → Je les ai achetées. A COI does not: Je lui ai parlé.</div></section>
 <section class="day"><h2>07 · Practice — reveal the answers after speaking</h2><h3>COD / COI</h3><div><details class="pronoun-exercise"><summary>1. Je parle à Rehabe.</summary><p><strong>Je lui parle.</strong></p></details><details class="pronoun-exercise"><summary>2. J’écoute Rehabe.</summary><p><strong>Je l’écoute.</strong></p></details><details class="pronoun-exercise"><summary>3. J’appelle mes parents.</summary><p><strong>Je les appelle.</strong></p></details><details class="pronoun-exercise"><summary>4. J’écris à mes collègues.</summary><p><strong>Je leur écris.</strong></p></details><details class="pronoun-exercise"><summary>5. J’aide mon père.</summary><p><strong>Je l’aide.</strong></p></details><details class="pronoun-exercise"><summary>6. Je réponds à mon ami.</summary><p><strong>Je lui réponds.</strong></p></details><details class="pronoun-exercise"><summary>7. Je remercie Rehabe.</summary><p><strong>Je la remercie.</strong></p></details><details class="pronoun-exercise"><summary>8. Je donne des cookies à mes collègues.</summary><p><strong>Je leur donne des cookies.</strong></p></details></div><h3>Toniques — translation</h3><div><details class="pronoun-exercise"><summary>1. I want to travel with them (masculine/mixed).</summary><p><strong>Je veux voyager avec eux.</strong></p></details><details class="pronoun-exercise"><summary>2. This gift is for her.</summary><p><strong>Ce cadeau est pour elle.</strong></p></details><details class="pronoun-exercise"><summary>3. He wants to play tennis with me.</summary><p><strong>Il veut jouer au tennis avec moi.</strong></p></details><details class="pronoun-exercise"><summary>4. They are coming to my place tomorrow.</summary><p><strong>Ils viennent chez moi demain.</strong></p></details><details class="pronoun-exercise"><summary>5. I can’t do it without you.</summary><p><strong>Je ne peux pas le faire sans toi.</strong></p></details><details class="pronoun-exercise"><summary>6. I often think about them (feminine).</summary><p><strong>Je pense souvent à elles.</strong></p></details><details class="pronoun-exercise"><summary>7. Do you want to come with us?</summary><p><strong>Tu veux venir avec nous ?</strong></p></details><details class="pronoun-exercise"><summary>8. I am going to his place tonight.</summary><p><strong>Je vais chez lui ce soir. / J’irai chez lui ce soir.</strong></p></details></div><h3>Réfléchis — next practice</h3><div><details class="pronoun-exercise"><summary>1. I wake up at six every morning.</summary><p><strong>Je me réveille à six heures tous les matins.</strong></p></details><details class="pronoun-exercise"><summary>2. She gets ready for work.</summary><p><strong>Elle se prépare pour le travail.</strong></p></details><details class="pronoun-exercise"><summary>3. We went to bed late yesterday.</summary><p><strong>Nous nous sommes couchés tard hier. (couchées if all feminine)</strong></p></details><details class="pronoun-exercise"><summary>4. They are going to rest tomorrow.</summary><p><strong>Ils vont se reposer demain.</strong></p></details><details class="pronoun-exercise"><summary>5. I feel better today.</summary><p><strong>Je me sens mieux aujourd’hui.</strong></p></details><details class="pronoun-exercise"><summary>6. I remember that day.</summary><p><strong>Je me souviens de ce jour-là.</strong></p></details><details class="pronoun-exercise"><summary>7. Before, I used to wake up at seven.</summary><p><strong>Avant, je me réveillais à sept heures.</strong></p></details><details class="pronoun-exercise"><summary>8. You should rest.</summary><p><strong>Tu devrais te reposer.</strong></p></details></div></section>
 <section class="day"><h2>08 · Session results and corrections</h2><p class="meta">December 20, 2026</p><div class="listen-examples"><table><thead><tr><th>Exercise</th><th>Result</th></tr></thead><tbody><tr><td>COD / COI selection</td><td>5 / 6; one additional spelling error</td></tr><tr><td>Tonique expressions</td><td>7 / 7</td></tr><tr><td>Tonique sentences</td><td>8 / 8 pronoun choices; vocabulary, preposition and conjugation still to reinforce</td></tr></tbody></table></div><div class="listen-examples"><table><thead><tr><th>Original</th><th>Corrected</th><th>Focus</th></tr></thead><tbody><tr><td>Je la parle.</td><td>Je lui parle.</td><td>COI, not COD</td></tr><tr><td>Je l’aid.</td><td>Je l’aide.</td><td>Conjugation</td></tr><tr><td>Je veux travailler avec eux.</td><td>Je veux voyager avec eux.</td><td>Work vs. travel</td></tr><tr><td>Ils sont venir chez moi.</td><td>Ils viennent chez moi demain.</td><td>Venir; present with future meaning</td></tr><tr><td>Je pense souvent d’elles.</td><td>Je pense souvent à elles.</td><td>Penser à vs. de</td></tr><tr><td>Tu aimerais aller avec nous ?</td><td>Tu veux venir avec nous ?</td><td>Meaning of original prompt; aller vs. venir</td></tr></tbody></table></div><div class="orange-note"><strong>Next practice:</strong> réfléchis, y, en, placement and double pronouns have reference material here but are not yet assessed. Keep daily avec / sans / pour / chez drills.</div></section>
-<section class="day study-resource-group"><h2>Imperative + pronouns — class reference</h2><div class="study-folds"><details class="study-fold"><summary>🟠 Imperative + pronouns — Oct 2</summary><section class="day" id="imperative-pronouns-oct2">
+<div class="study-resource-group"><h2 class="study-group-heading">Imperative + pronouns — class reference</h2><div class="study-reference-list"><section class="day" id="imperative-pronouns-oct2">
 <h2>🟠 Imperative + pronouns — Oct 2</h2>
 <div class="meta">From Exercise 10: giving advice and understanding <span class="fr">vous</span> in different roles.</div>
 <div class="orange-note">
@@ -1041,7 +1074,7 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <strong>English:</strong> Use ChatGPT to help you remember things.<br/><br/>
 <strong>Contrast:</strong> <span class="fr">Je veux vous aider.</span> = I want to help you. Here <span class="fr">vous</span> is the direct object of <span class="fr">aider</span>.
 </div>
-</section></details></div></section>
+</section></div></div>
 
 </div></div>
 <div aria-labelledby="exceptions-tab" class="tab-panel" hidden id="exceptions-panel" role="tabpanel"><div class="wrap"><header><h1>Exceptions</h1><p class="subtitle">Special verb constructions and patterns to remember</p></header><section class="day"><h2>01 · Penser à vs. penser de</h2><div class="listen-examples"><table><thead><tr><th>Construction</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td>penser à</td><td>to think about / have in mind</td><td>Je pense souvent à mes parents. → Je pense souvent à eux.</td></tr><tr><td>penser de</td><td>to have an opinion about</td><td>Qu’est-ce que tu penses de Rehabe ? → Qu’est-ce que tu penses d’elle ?</td></tr></tbody></table></div><div class="orange-note"><strong>Exception to the usual COI pattern:</strong> penser à + person retains à + stressed pronoun. Je pense à elle, not Je lui pense. With a thing, use y: Je pense à mon avenir → J’y pense.</div></section>
@@ -1145,7 +1178,7 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <details class="pronoun-exercise"><summary>3. I haven't spoken to her yet.</summary><p><strong>Je ne lui ai pas encore parlé.</strong></p></details>
 <details class="pronoun-exercise"><summary>4. I haven't played tennis for six months.</summary><p><strong>Je n’ai pas joué au tennis depuis six mois.</strong></p></details>
 </section>
-<section class="day study-resource-group"><h2>Earlier mnemonics & class exercises</h2><div class="study-folds"><details class="study-fold"><summary>🔴 VERY IMPORTANT — NAPP cheat code</summary><section class="day" id="nap-negative-passe-compose">
+<div class="study-resource-group"><h2 class="study-group-heading">Earlier mnemonics & class exercises</h2><div class="study-reference-list"><section class="day" id="nap-negative-passe-compose">
 <div class="red-note" style="font-size: 1.08rem; line-height: 1.75; border-width: 2px; padding: 18px 20px;">
 <div style="font-size: 1.22rem; font-weight: 800; margin-bottom: 10px;">🔴 VERY IMPORTANT — NAPP cheat code</div>
 <strong>Negative passé composé:</strong><br/><br/>
@@ -1157,8 +1190,8 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <strong>Memory:</strong> NAPP = <strong>Ne + Auxiliary + Pas + Past Participle</strong>.<br/><span class="fr">ne ... pas</span> wraps around the <strong>auxiliary</strong>,
     not around the past participle.
   </div>
-</section></details>
-<details class="study-fold"><summary>Negation — core negative words</summary><section id="past-negation-examples" class="day"><h2>Negation — core negative words</h2><p>Earlier example sentences remain available for revision.</p><details class="pronoun-exercise"><summary>Previous example sentences</summary><table>
+</section>
+<section id="past-negation-examples" class="day"><h2>Negation — core negative words</h2><p>Earlier example sentences remain available for revision.</p><details class="pronoun-exercise"><summary>Previous example sentences</summary><table>
 <thead><tr><th>French</th><th>English</th></tr></thead>
 <tbody>
 <tr><td><strong>Je ne travaille pas aujourd’hui.</strong></td><td>I’m not working today.</td></tr>
@@ -1176,8 +1209,8 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <tr><td><strong>rien</strong></td><td><span class="fr">ne + aux + rien + participe passé</span></td><td><strong>Je n’ai rien mangé.</strong></td><td>I ate nothing / did not eat anything.</td></tr>
 <tr><td><strong>personne</strong></td><td><span class="fr">ne + aux + participe passé + personne</span></td><td><strong>Je n’ai vu personne.</strong></td><td>I saw nobody / did not see anyone.</td></tr>
 </tbody>
-</table></details></section></details>
-<details class="study-fold"><summary>Negation practice — Exercise 9</summary><section class="day" id="negation-exercise-9-oct14">
+</table></details></section>
+<section class="day" id="negation-exercise-9-oct14">
 <h2>Negation practice — Exercise 9</h2>
 <div class="meta">Défi 2 • activities you no longer do, have never done, should do, or are advised to do</div>
 <div class="orange-note">
@@ -1205,7 +1238,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="small">The opposite of “always” is “never.”</span><br/><br/>
 <strong>Memory:</strong> <span class="fr">still → ne ... plus</span> • <span class="fr">always → ne ... jamais</span>
 </div>
-</section></details></div></section>
+</section></div></div>
 
 </div></div>
 <div aria-labelledby="passe-compose-tab" class="tab-panel" hidden id="passe-compose-panel" role="tabpanel"><div class="wrap">
@@ -1228,7 +1261,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <div class="note"><p class="small" style="margin:0 0 10px">I haven't seen him for six months.</p><div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px"><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e9edf3;color:#334155;font-size:1.2rem;font-weight:750">Je</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#334155;max-width:132px">Sujet / subject</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#fce8e8;color:#991b1b;font-size:1.2rem;font-weight:750">ne</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#991b1b;max-width:132px">Négation / negation</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#f0eaf7;color:#76459c;font-size:1.2rem;font-weight:750">l’</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#76459c;max-width:132px">COD / direct object</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e5edfa;color:#245c9a;font-size:1.2rem;font-weight:750">ai</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#245c9a;max-width:132px">Auxiliaire / auxiliary</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#fce8e8;color:#991b1b;font-size:1.2rem;font-weight:750">pas</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#991b1b;max-width:132px">Négation / negation</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e5f3ea;color:#176c48;font-size:1.2rem;font-weight:750">vu</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#176c48;max-width:132px">Participe passé / past participle</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#f3f4f6;color:#475569;font-size:1.2rem;font-weight:750">depuis six mois</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#475569;max-width:132px">Complément de temps / time</div></div></div></div>
 <p class="small">See <strong>La Négation</strong> for the placement rules and exceptions.</p>
 </section>
-<section class="day study-resource-group"><h2>Tense choice & conjugation — additional references</h2><div class="study-folds"><details class="study-fold"><summary>🔴 VERY IMPORTANT — Tense-building memory map</summary><section class="day" id="tense-memory-map">
+<div class="study-resource-group"><h2 class="study-group-heading">Tense choice & conjugation — additional references</h2><div class="study-reference-list"><section class="day" id="tense-memory-map">
 <div class="red-note" style="font-size: 1.06rem; line-height: 1.75; border-width: 2px; padding: 18px 20px;">
 <div style="font-size: 1.25rem; font-weight: 800; margin-bottom: 10px;">🔴 VERY IMPORTANT — Tense-building memory map</div>
 <strong>Think of imparfait and futur simple as their own separate systems.</strong><br/>
@@ -1249,8 +1282,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">je pourrai</span> = futur simple → <strong>pourr- + -ai</strong><br/>
 <span class="fr">je pourrais</span> = conditionnel → <strong>pourr- + -ais</strong>
 </div>
-</section></details>
-<details class="study-fold"><summary>RED — être + adjective vs passé composé</summary><section id="etre-adjective" class="day">
+</section>
+<section id="etre-adjective" class="day">
 <h2>RED — être + adjective vs passé composé</h2>
 <div class="red-note">
 <strong>Important:</strong> <span class="fr">J’étais fatigué</span> is NOT passé composé.<br/><br/>
@@ -1275,8 +1308,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     Every normal verb can be put into passé composé. Most use <strong>avoir</strong>; some movement/change verbs and reflexive verbs use <strong>être</strong>.<br/><br/>
     But a past idea is not automatically passé composé. French can use <strong>être + adjective</strong> to describe a past state.
   </div>
-</section></details>
-<details class="study-fold"><summary>Imparfait — être and avoir</summary><section id="imparfait-etre-avoir" class="day">
+</section>
+<section id="imparfait-etre-avoir" class="day">
 <h2>Imparfait — être and avoir</h2>
 <div class="orange-note">
 <strong>Rule to remember:</strong><br/>
@@ -1333,8 +1366,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">J’étais fatigué.</span> = I was tired.<br/>
 <span class="fr">J’avais beaucoup de travail.</span> = I had a lot of work.
   </div>
-</section></details>
-<details class="study-fold"><summary>RED — Imparfait decision flow: action vs state</summary><section id="imparfait-decision" class="day">
+</section>
+<section id="imparfait-decision" class="day">
 <h2>RED — Imparfait decision flow: action vs state</h2>
 <div class="red-note">
 <strong>Mental flow:</strong><br/><br/>
@@ -1374,8 +1407,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     Decide the underlying meaning first:
     <strong>action/process, adjective/state, or fixed avoir-expression.</strong>
 </div>
-</section></details>
-<details class="study-fold"><summary>September restart — past tense quick reference</summary><section class="day" id="restart-sep-13">
+</section>
+<section class="day" id="restart-sep-13">
 <h2>September restart — past tense quick reference</h2>
 <div class="meta">Review after a short break • passé composé vs imparfait • auxiliary choice • reflexive verbs</div>
 <h3>Passé composé vs imparfait — one-view table</h3>
@@ -1473,8 +1506,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">J’habite ici depuis deux ans.</span><br/>
     = I’ve been living here for two years.
   </div>
-</section></details>
-<details class="study-fold"><summary>Special Verbs — One-View Reference</summary><section id="special-verbs" class="day">
+</section>
+<section id="special-verbs" class="day">
 <h2>Special Verbs — One-View Reference</h2>
 <div class="meta">Vouloir • Pouvoir • Devoir • Être • Avoir</div>
 <div class="note"><strong>Core meanings</strong><br/><span class="fr">vouloir</span> = to want<br/><span class="fr">pouvoir</span> = can / to be able to<br/><span class="fr">devoir</span> = must / to have to<br/><span class="fr">être</span> = to be<br/><span class="fr">avoir</span> = to have</div>
@@ -1660,7 +1693,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
   Do not assume every English “would” = <span class="fr">voudrais</span>.<br/>
   The safe pattern here is: <strong>would like → je voudrais</strong>.
 </div>
-</section></details></div></section>
+</section></div></div>
 
 </div></div>
 
@@ -1774,7 +1807,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td>Je passe <strong>peu de temps</strong> à étudier.</td><td>I spend little time studying.</td></tr>
 <tr><td>Je ne passe pas <strong>de temps</strong> à étudier.</td><td>I don’t spend any time studying.</td></tr>
 <tr><td>Je passe <strong>une heure</strong> à étudier.</td><td>I spend an hour studying.</td></tr></tbody></table></div><div class="red-note">Je passe temps / Je passe de temps ✗ → Je passe du temps ✓. Je voudrais à me coucher ✗ → Je voudrais me coucher ✓. See <a href="#pronouns">Les Pronoms</a> for reflexive pronouns before infinitives.</div></section>
-<section class="day study-resource-group"><h2>Practice giving advice</h2><div class="study-folds"><details class="study-fold"><summary>Exercise 12 — Giving advice to M. Kloss</summary><section class="learning-card orange" id="exercise-12-giving-advice-m-kloss"><h2>Exercise 12 — Giving advice to M. Kloss</h2><p>Useful pattern: <strong>Je recommande à M. Kloss de + infinitif</strong>. For negative advice: <strong>de ne pas + infinitif</strong>.</p><ul><li><strong>Je recommande à M. Kloss de se coucher plus tôt.</strong> — I recommend that Mr. Kloss go to bed earlier.</li><li><strong>Je recommande à M. Kloss de ne pas mettre son téléphone dans la machine à laver.</strong> — I recommend that he not put his phone in the washing machine.</li><li><strong>Je recommande à M. Kloss de partir de chez lui plus tôt.</strong> — I recommend that he leave home earlier.</li><li><strong>Je recommande à M. Kloss de ne pas boire de café quand il travaille.</strong> — I recommend that he not drink coffee when he works.</li><li><strong>Je recommande à M. Kloss de ne pas garer sa voiture dehors.</strong> — I recommend that he not park his car outside.</li></ul><p>Key corrections: <code>de ne bois pas</code> ❌ → <code>de ne pas boire</code> ✅; <code>partir chez lui</code> ❌ → <code>partir de chez lui</code> ✅.</p><p>New verb: <strong>garer</strong> = to park. Example: <code>garer sa voiture</code> = to park one's car.</p><p>Reflexive connection: <strong>se coucher</strong> stays <strong>se coucher</strong> here because the person doing the action is M. Kloss / <em>il</em>.</p></section></details></div></section>
+<div class="study-resource-group"><h2 class="study-group-heading">Practice giving advice</h2><div class="study-reference-list"><section class="learning-card orange" id="exercise-12-giving-advice-m-kloss"><h2>Exercise 12 — Giving advice to M. Kloss</h2><p>Useful pattern: <strong>Je recommande à M. Kloss de + infinitif</strong>. For negative advice: <strong>de ne pas + infinitif</strong>.</p><ul><li><strong>Je recommande à M. Kloss de se coucher plus tôt.</strong> — I recommend that Mr. Kloss go to bed earlier.</li><li><strong>Je recommande à M. Kloss de ne pas mettre son téléphone dans la machine à laver.</strong> — I recommend that he not put his phone in the washing machine.</li><li><strong>Je recommande à M. Kloss de partir de chez lui plus tôt.</strong> — I recommend that he leave home earlier.</li><li><strong>Je recommande à M. Kloss de ne pas boire de café quand il travaille.</strong> — I recommend that he not drink coffee when he works.</li><li><strong>Je recommande à M. Kloss de ne pas garer sa voiture dehors.</strong> — I recommend that he not park his car outside.</li></ul><p>Key corrections: <code>de ne bois pas</code> ❌ → <code>de ne pas boire</code> ✅; <code>partir chez lui</code> ❌ → <code>partir de chez lui</code> ✅.</p><p>New verb: <strong>garer</strong> = to park. Example: <code>garer sa voiture</code> = to park one's car.</p><p>Reflexive connection: <strong>se coucher</strong> stays <strong>se coucher</strong> here because the person doing the action is M. Kloss / <em>il</em>.</p></section></div></div>
 
 
 </div></div>
@@ -1892,7 +1925,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td>ne… plus aussi + adjective + que</td><td>Je ne suis plus aussi motivé qu’avant.</td><td>I’m no longer as motivated as before.</td></tr></tbody></table></div></section>
 
 </div></div>
-<div aria-labelledby="foundations-tab" class="tab-panel" hidden id="foundations-panel" role="tabpanel"><div class="wrap"><header><h1>Grammar Foundations</h1><p class="subtitle">Sentence building, agreement, questions and automaticity</p></header><section class="day"><h2>Quick automaticity — days &amp; numbers</h2><p>Say the days in order, then recall them randomly: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Thursday = tennis (jeudi); Saturday = samedi (“same day” memory cue). For numbers 21–40, count aloud and then recall randomly.</p><p><a href="#foundations/french-numbers">Open French Numbers · 1–100</a></p></section><section class="day study-resource-group"><h2>Questions & sentence structure</h2><div class="study-folds"><details class="study-fold"><summary>❓ Question framing — quick reference</summary><section class="day" id="question-framing">
+<div aria-labelledby="foundations-tab" class="tab-panel" hidden id="foundations-panel" role="tabpanel"><div class="wrap"><header><h1>Grammar Foundations</h1><p class="subtitle">Sentence building, agreement, questions and automaticity</p></header><section class="day"><h2>Quick automaticity — days &amp; numbers</h2><p>Say the days in order, then recall them randomly: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Thursday = tennis (jeudi); Saturday = samedi (“same day” memory cue). For numbers 21–40, count aloud and then recall randomly.</p><p><a href="#foundations/french-numbers">Open French Numbers · 1–100</a></p></section><div class="study-resource-group"><h2 class="study-group-heading">Questions & sentence structure</h2><div class="study-reference-list"><section class="day" id="question-framing">
 <h2>❓ Question framing — quick reference</h2>
 <div class="meta">Use these patterns to build questions naturally and safely.</div>
 <h3>1) Yes / no questions</h3>
@@ -2001,8 +2034,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     • <span class="fr">combien de + noun</span>: <span class="fr">combien de jours</span>, <span class="fr">combien d’heures</span>.<br/>
     • In casual speech, you can often keep statement order and raise your voice: <span class="fr">Tu habites où ?</span>
 </div>
-</section></details>
-<details class="study-fold"><summary>Questions — Core Question Words</summary><section id="question-words" class="day">
+</section>
+<section id="question-words" class="day">
 <h2>Questions — Core Question Words</h2>
 <div class="orange-note">
 <strong>Core question words</strong><br/><br/>
@@ -2024,8 +2057,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">où</span> = where (with accent)<br/>
 <span class="fr">ou</span> = or
   </div>
-</section></details>
-<details class="study-fold"><summary>Relative pronouns — qui vs que</summary><section id="relative-pronouns" class="day">
+</section>
+<section id="relative-pronouns" class="day">
 <h2>Relative pronouns — qui vs que</h2>
 <div class="note">
 <strong>Core rule</strong><br/><br/>
@@ -2077,7 +2110,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <strong>Que before a vowel:</strong><br/>
 <span class="fr">que elle</span> ❌ → <span class="fr">qu’elle</span> ✅
   </div>
-</section></details></div></section><section class="day study-resource-group"><h2>Adjectives, possessives & agreement</h2><div class="study-folds"><details class="study-fold"><summary>Adjectives — vocabulary and agreement</summary><section id="adjective-agreement" class="day">
+</section></div></div><div class="study-resource-group"><h2 class="study-group-heading">Adjectives, possessives & agreement</h2><div class="study-reference-list"><section id="adjective-agreement" class="day">
 <h2>Adjectives — vocabulary and agreement</h2>
 <div class="orange-note">
 <strong>Core idea:</strong><br/>
@@ -2140,8 +2173,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td><strong>Cette voiture est mauvaise.</strong></td><td>This car is bad.</td></tr>
 </tbody>
 </table>
-</section></details>
-<details class="study-fold"><summary>Adjectives — plural agreement</summary><section id="adjective-plurals" class="day">
+</section>
+<section id="adjective-plurals" class="day">
 <h2>Adjectives — plural agreement</h2>
 <div class="orange-note">
 <strong>Core pattern:</strong><br/>
@@ -2205,8 +2238,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">Cette idée est intéressante.</span><br/>
 <span class="fr">mauvais</span> = bad (masculine singular)
   </div>
-</section></details>
-<details class="study-fold"><summary>Possessive adjectives</summary><section id="possessive-adjectives" class="day">
+</section>
+<section id="possessive-adjectives" class="day">
 <h2>Possessive adjectives</h2>
 <div class="orange-note">
 <strong>Core forms:</strong><br/>
@@ -2255,8 +2288,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <strong>Memory rule:</strong><br/>
     Feminine noun + vowel sound → <strong>mon / ton / son</strong>
 </div>
-</section></details>
-<details class="study-fold"><summary>Adjective note — heureux</summary><section id="heureux" class="day">
+</section>
+<section id="heureux" class="day">
 <h2>Adjective note — heureux</h2>
 <div class="orange-note">
 <strong>heureux = happy</strong><br/><br/>
@@ -2281,8 +2314,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td><strong>Ils étaient heureux.</strong></td><td>They were happy.</td></tr>
 </tbody>
 </table>
-</section></details>
-<details class="study-fold"><summary>Possessives vs direct / indirect object pronouns</summary><section class="day" id="possessive-object-pronoun-tables">
+</section>
+<section class="day" id="possessive-object-pronoun-tables">
 <h2>Possessives vs direct / indirect object pronouns</h2>
 <div class="orange-note">
 <strong>Keep possessives and object pronouns in separate tables.</strong>
@@ -2319,7 +2352,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">leurs parents</span> = <strong>their parents</strong> → possessive adjective<br/>
 <span class="fr">Je leur parle.</span> = <strong>I speak to them</strong> → indirect object pronoun
   </div>
-</section></details></div></section><section class="day study-resource-group"><h2>Core memory & glossary</h2><div class="study-folds"><details class="study-fold"><summary>Automaticity — French Numbers</summary><section id="french-numbers" class="day">
+</section></div></div><div class="study-resource-group"><h2 class="study-group-heading">Core memory & glossary</h2><div class="study-reference-list"><section id="french-numbers" class="day">
 <h2>Automaticity — French Numbers</h2>
 <div class="meta">Memorization and fluency focus • number patterns from 1 to 100</div>
 <h3>Core number structure</h3>
@@ -2378,8 +2411,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <strong>80s = 4 × 20</strong><br/>
 <strong>90s = 80 + teens</strong>
 </div>
-</section></details>
-<details class="study-fold"><summary>Quick grammar glossary</summary><section class="day" id="quick-grammar-glossary">
+</section>
+<section class="day" id="quick-grammar-glossary">
 <h2>Quick grammar glossary</h2>
 <div class="orange-note">
 <strong>Use this as a fast reference for the technical terms we keep using.</strong>
@@ -2528,8 +2561,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">Je leur parle.</span> = <strong>I speak to them</strong> → indirect object pronoun<br/><br/>
     Same-looking word, different grammatical job.
   </div>
-</section></details></div></section></div></div>
-<div aria-labelledby="history-tab" class="tab-panel" hidden id="history-panel" role="tabpanel"><div class="wrap"><header><h1>Study History</h1><p class="subtitle">Dated practice and original corrections · expand only what you want to revisit</p></header><section class="day"><h2>August 2026 — 6 entries</h2><p class="meta">Your chronological record from the original journal. For a lesson by topic, use the Overview instead.</p><details class="study-fold"><summary>Day 1 — August 16, 2026</summary><section id="august-16" class="day">
+</section></div></div></div></div>
+<div aria-labelledby="history-tab" class="tab-panel" hidden id="history-panel" role="tabpanel"><div class="wrap"><header><h1>Study History</h1><p class="subtitle">Dated practice and original corrections</p></header><div class="study-resource-group"><h2 class="study-group-heading">August 2026 — 6 entries</h2><section id="august-16" class="day">
 <h2>Day 1 — August 16, 2026</h2>
 <div class="meta">Focus: restart after a break • passé composé • listening • connectors • speaking</div>
 <h3>1. Baseline writing — key corrections</h3>
@@ -2645,8 +2678,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <li>Speak for 2 minutes using <em>d’abord</em>, <em>ensuite</em>, <em>mais surtout</em>, and <em>donc</em>.</li>
 </ol>
 <p class="small">Day 1 goal: restart French, reactivate old knowledge, and establish a daily rhythm.</p>
-</section></details>
-<details class="study-fold"><summary>Day 2 — August 17, 2026</summary><section id="august-17" class="day">
+</section>
+<section id="august-17" class="day">
 <h2>Day 2 — August 17, 2026</h2>
 <div class="meta">Focus: recall from Day 1 • reinforcing time expressions • future tense</div>
 <h3>1. Important recall correction</h3>
@@ -2705,8 +2738,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">j’étudierai</span> instead of <span class="fr">je vais étudier</span><br/>
 <span class="fr">je me coucherai</span> instead of <span class="fr">je vais me coucher</span>
 </div>
-</section></details>
-<details class="study-fold"><summary>Day 3 — August 18, 2026</summary><section id="august-18" class="day">
+</section>
+<section id="august-18" class="day">
 <h2>Day 3 — August 18, 2026</h2>
 <div class="meta">Focus: recall • identifying recurring production errors • object pronouns next</div>
 <h3>Recall corrections</h3>
@@ -2722,8 +2755,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td>J'espere que mes parents me rendront visite encore</td><td class="fr">J’espère que mes parents me rendront encore visite.</td><td>More natural position of encore.</td></tr>
 </tbody>
 </table>
-</section></details>
-<details class="study-fold"><summary>Day 3 — August 18, 2026 — Closing</summary><section id="august-18-closing" class="day"><h2>Day 3 — August 18, 2026 — Closing</h2>
+</section>
+<section id="august-18-closing" class="day"><h2>Day 3 — August 18, 2026 — Closing</h2>
 <h3>Final speaking — Les personnes importantes dans ma vie</h3>
 <div class="note">
 <strong>What I said</strong><br/><br/>
@@ -2760,8 +2793,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <li>5 futur simple sentences.</li>
 <li>One short 2-minute speaking exercise.</li>
 </ol>
-</section></details>
-<details class="study-fold"><summary>Day 4 — August 19, 2026 — Morning</summary><section id="august-19" class="day">
+</section>
+<section id="august-19" class="day">
 <h2>Day 4 — August 19, 2026 — Morning</h2>
 <div class="meta">15-minute retrieval session • past vs future • time expressions • spontaneous speaking</div>
 <h3>Speaking — Ce que je ferai aujourd’hui</h3>
@@ -2789,8 +2822,8 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <strong>Important:</strong> <em>rentrer</em> can use <strong>être</strong> in the passé composé when used for returning home/place:<br/>
 <span class="fr">Je suis rentré chez moi.</span>
 </div>
-</section></details>
-<details class="study-fold"><summary>Day 5 — August 21, 2026</summary><section id="august-21" class="day">
+</section>
+<section id="august-21" class="day">
 <h2>Day 5 — August 21, 2026</h2>
 <div class="meta">Automaticity • numbers • à vs de vs no preposition</div>
 <h3>Verb patterns: à / de / no preposition</h3>
@@ -2839,7 +2872,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">J’essaie de pratiquer tous les jours.</span> ✅<br/>
       Learn <strong>essayer de</strong> as one chunk.
     </div>
-</section></details></section><section class="day"><h2>Later study milestones</h2><p>September past-tense restart: <a href="#passe-compose/restart-sep-13">past-tense reference</a>.</p><p>October class exercises: <a href="#pronouns/imperative-pronouns-oct2">imperative + pronouns</a> and <a href="#negation/negation-exercise-9-oct14">negation exercise</a>.</p><p>December speaking opportunities and Rehabe class learnings: <a href="#opportunities">Revision · Opportunities</a> and <a href="#phrases/connecteurs-speaking">tennis conversation</a>.</p><p class="small">These are links to the existing materials, not newly invented daily entries.</p></section></div></div>
+</section></div><section class="day"><h2>Later study milestones</h2><p>September past-tense restart: <a href="#passe-compose/restart-sep-13">past-tense reference</a>.</p><p>October class exercises: <a href="#pronouns/imperative-pronouns-oct2">imperative + pronouns</a> and <a href="#negation/negation-exercise-9-oct14">negation exercise</a>.</p><p>December speaking opportunities and Rehabe class learnings: <a href="#opportunities">Revision · Opportunities</a> and <a href="#phrases/connecteurs-speaking">tennis conversation</a>.</p><p class="small">These are links to the existing materials, not newly invented daily entries.</p></section></div></div>
 <script>
 (function() {
   const tabs = {
@@ -2926,11 +2959,10 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
       const words = section.querySelector('section') ? label : section.textContent;
       if (existing) existing.keywords += ' ' + words;
       else searchIndex.push({ label: tab.textContent + ' · ' + label, key, sub: section.id, keywords: label + ' ' + words });
-      if (!section.closest('.study-fold')) links.push({ label, id: section.id });
+      links.push({ label, id: section.id });
     });
     if (links.length < 2) return;
-    const toc = document.createElement('details'); toc.className = 'study-toc'; toc.open = true;
-    const summary = document.createElement('summary'); summary.textContent = 'In this section'; toc.appendChild(summary);
+    const toc = document.createElement('nav'); toc.className = 'study-toc'; toc.setAttribute('aria-label','Section links');
     links.forEach(({label,id}) => {
       const link = document.createElement('a'); link.href = '#' + key + '/' + id; link.textContent = label; toc.appendChild(link);
     });
@@ -2945,7 +2977,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     const q = normalize(search.value);
     results.replaceChildren();
     results.hidden = !q;
-    if (!q) { count.textContent = 'Type to search the lesson index.'; return; }
+    if (!q) { count.textContent = ''; return; }
     const tokens = q.split(/\s+/);
     const matches = searchIndex.map(item => {
       const label = normalize(item.label);
@@ -2969,8 +3001,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     const comfortable = controls.filter(x => x.value === 'comfortable').length;
     const assessed = controls.filter(x => x.value !== '').length;
     document.getElementById('study-comfortable').textContent = comfortable + ' / ' + controls.length;
-    document.getElementById('study-meter-fill').style.width = (comfortable / (controls.length || 1) * 100) + '%';
-    document.getElementById('study-stat-caption').textContent = assessed + ' of ' + controls.length + ' areas self-assessed · coverage is not a TEF score.';
+    document.getElementById('study-stat-caption').textContent = assessed + ' of ' + controls.length + ' topics rated. Saved in this browser.';
   }
   controls.forEach(control => {
     const key = control.dataset.topicStatus;
