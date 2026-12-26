@@ -521,3 +521,23 @@ The full corrected practice passages are retained here for assistant reference. 
 </div>
 </section>
 ```
+
+
+## Alliance Française A2.2 transcript source map - December 26, 2026
+
+Eight user-uploaded speech-to-text transcripts were used to expand the topic-based website. The transcript files remain the source artifacts from the current chat; this note preserves provenance and class coverage without turning the study reference into a chronological transcript dump. Some auto-transcribed lines are highly unreliable or include unrelated speech, so only clear rules, coherent explanations and reconstructable examples were normalized. The new lesson text is not a verbatim transcript.
+
+| Class | Class focus retained in the reference | Where to find it |
+| --- | --- | --- |
+| October 3 (Class 3) | Three advice strategies, imperative, negative infinitive, partitives, entrer dans / sortir de; sport as social integration, équipe, milieu défavorisé | Conseils & Impératif; Verbe + Infinitif; La Négation; Common Phrases |
+| October 10 (Class 4) | Imagine a week without internet, conditional formation and differences from future, être / avoir / pouvoir / devoir; ne...plus / jamais; listening repetition | Le Conditionnel; La Négation; Listening |
+| October 17 (class review) | Cause / consequence / purpose; possessions mon / ma / son / sa; quartier versus voisinage, public figures supporting causes | Connecteurs; Les Pronoms; Common Phrases |
+| October 24 (lecture) | Pour versus afin de, education and baccalauréat, alternance and internship, future time, souhaiter / espérer, pronunciation | Éducation & Travail; Time & Duration; Verbe + Infinitif; Listening |
+| October 31 (Class 7) | Si + présent with future or present results, real conditions; education of girls and inclusion vocabulary | Les phrases avec si; Éducation & Travail |
+| November 7 (Class 8) | Quand + futur, conditional/imparfait preview; venir de / être en train de / être sur le point de / aller; movement with être, gourmand and idioms | Les phrases avec si; Phases d'une action; Passé Composé; Common Phrases |
+| November 21 (Class 10) | Emotional adjectives, nuance of content / heureux / comblé, débordé and épuisé; feelings versus states; how to advise | Adjectives; Conseils & Impératif; Avoir expressions |
+| December 5 | Obligations, prohibitions, francophonie, direct and indirect reported statements, ce que / ce qui, indirect open and yes/no questions, interviews | Obligations & Interdictions; Discours rapporté; Questions indirectes; Éducation & Travail |
+
+**Individual observations from these recordings:** November 7 has an explicitly labeled Aftab exchange distinguishing <em>si j'étais gourmand</em> (imparfait in an imagined condition) from a passé composé attempt, and another about <em>écouter</em> taking a direct rather than indirect object. Treat these as historical classroom opportunities for retrieval, not a December 26 error diagnosis. For the other files, speaker labels are often generic or corrupted, so do not attribute an utterance to Aftab without reliable support.
+
+**Source coverage versus retention:** The new tabs document what was presented in class. HOLIDAY_STUDY_PLAN_2026.md sets up delayed, unprompted practice. STUDY_PROGRESS.md is authoritative for observed successes and ongoing weaknesses. As the seven days proceed, replace weak explanations in the existing subject lesson rather than accumulating extra sections, and preserve this provenance note.
