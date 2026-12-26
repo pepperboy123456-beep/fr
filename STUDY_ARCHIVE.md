@@ -440,3 +440,84 @@ Original dated study notes and Opportunities before the December 26, 2026 topic-
 <section id="opportunities-dec20" class="day" data-date-entry="opportunities-dec20"><h2>🧠 Opportunities · December 20</h2><div class="orange-note"><strong>Pronouns and verb constructions:</strong> review these correct forms in spontaneous speech.</div><div class="listen-examples"><table><thead><tr><th>Opportunity</th><th>Correct usage</th></tr></thead><tbody><tr><td>COI lui (him/her)</td><td>Je lui parle.</td></tr><tr><td>Penser à + tonique</td><td>Je pense souvent à elles.</td></tr><tr><td>Verb conjugation: aider</td><td>Je l’aide.</td></tr><tr><td>Venir: present vs. past vs. future</td><td>Ils viennent demain. Ils sont venus hier. Ils vont venir demain.</td></tr><tr><td>Aller vs. venir</td><td>Tu veux venir avec nous ? Tu veux aller au cinéma avec nous ?</td></tr><tr><td>Voyager vs. travailler</td><td>Je veux voyager avec eux.</td></tr><tr><td>Automaticity: tonique</td><td>avec moi, toi, lui, elle, nous, vous, eux, elles</td></tr></tbody></table></div></section></div></div>
 
 ```
+
+
+## Speaking Practice reference before the December 26 tab removal
+
+The full corrected practice passages are retained here for assistant reference. Reusable constructions and corrections have been integrated into the relevant lessons on the website.
+
+```html
+<section class="day" id="august-16"><h2>Les vacances en famille</h2>
+<p class="fr" lang="fr">
+      Ma famille, ma mère et mon père, sont venus de Malaisie pour me rendre visite cet été.
+      C’était très sympa. C’était la première fois qu’ils me rendaient visite en été.
+      La dernière fois, ils m’avaient rendu visite en hiver et en automne.
+      Nous avons fait beaucoup de choses pendant leur visite.
+      Nous avons fait beaucoup de randonnées et beaucoup de promenades.
+      Nous sommes allés dans une ferme de moutons.
+      </p><p class="fr" lang="fr">Nous avons mangé beaucoup de nourriture saine.
+      Ma mère a préparé beaucoup de plats sains, comme du poulet, des légumes et des sandwichs.
+      Ensuite, nous sommes allés faire du shopping.
+      </p><p class="fr" lang="fr">Mon père m’a aidé avec beaucoup de choses pour ma voiture, qui avait besoin de réparations.
+      Nous avons tous acheté de nouvelles chaussures Nike, et nous les avons beaucoup aimées.
+      J’espère qu’ils me rendront visite dans trois mois.
+      J’espère que nous ferons beaucoup de choses pendant leur prochaine visite.
+    </p>
+<h3>Corrections de la rédaction</h3>
+<table>
+<thead><tr><th>What I said</th><th>Better French</th><th>Meaning / pattern</th></tr></thead>
+<tbody>
+<tr><td>Je [feel] que [knowing] Francais m'aide...</td><td class="fr">Je pense que connaître le français m’aidera à m’installer au Canada.</td><td>I think knowing French will help me settle in Canada.</td></tr>
+<tr><td>c'est un langue tres bon</td><td class="fr">c’est une très belle langue</td><td><em>langue</em> is feminine; <em>belle</em> sounds natural here.</td></tr>
+<tr><td>Je suis apprendre le francais...</td><td class="fr">J’ai appris le français...</td><td>Past action → passé composé.</td></tr>
+<tr><td>Je [took] a longue [break]</td><td class="fr">J’ai fait une longue pause.</td><td><em>faire une pause</em> = take a break.</td></tr>
+<tr><td>vivre et travailler dans le Canada</td><td class="fr">vivre et travailler au Canada</td><td>Use <em>au Canada</em>.</td></tr>
+<tr><td>Mes parents ma visite...</td><td class="fr">Mes parents m’ont rendu visite...</td><td><em>rendre visite à quelqu’un</em> = visit someone.</td></tr>
+<tr><td>nous [spent] beaucoup de qualite time...</td><td class="fr">nous avons passé beaucoup de temps ensemble</td><td><em>passer du temps</em> = spend time.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="day" id="august-17"><h2>Ma semaine idéale</h2>
+<table>
+<thead><tr><th>What I said</th><th>Better French</th><th>Key point</th></tr></thead>
+<tbody>
+<tr><td>Ma semaine idéale est, quelque, qui est productive.</td><td class="fr">Ma semaine idéale est une semaine productive.</td><td>Use a simple noun phrase: <em>une semaine productive</em>.</td></tr>
+<tr><td>Pendant le weekdays...</td><td class="fr">Pendant la semaine...</td><td><em>pendant la semaine</em> = during the week.</td></tr>
+<tr><td>je vais à la bureau</td><td class="fr">j’irai au bureau</td><td><em>bureau</em> is masculine; <em>à + le = au</em>.</td></tr>
+<tr><td>je vais étudier le français pour deux heures</td><td class="fr">j’étudierai le français pendant deux heures</td><td>Use <em>pendant</em> for duration.</td></tr>
+<tr><td>Friday, je vais me coucher tôt.</td><td class="fr">Vendredi, je me coucherai tôt.</td><td>Use French day names; futur simple practice.</td></tr>
+<tr><td>samedi, je me réveillerai tôt et aller à South Lake Union...</td><td class="fr">Samedi, je me réveillerai tôt et j’irai à South Lake Union...</td><td>Both future actions need conjugated future verbs.</td></tr>
+<tr><td>pour la cours à l'Alliance française</td><td class="fr">pour mon cours à l’Alliance Française</td><td><em>cours</em> is masculine: <em>le cours</em>.</td></tr>
+<tr><td>aller à la maison tôt</td><td class="fr">je rentrerai tôt à la maison</td><td><em>rentrer à la maison</em> is more natural for “go back home.”</td></tr>
+<tr><td>à dimanche</td><td class="fr">dimanche</td><td>No <em>à</em> before a day used this way.</td></tr>
+<tr><td>je will get ready pour la semaine prochaine</td><td class="fr">je me préparerai pour la semaine suivante</td><td><em>se préparer</em> = to get ready.</td></tr>
+</tbody>
+</table>
+<div class="note">
+<strong>Corrected speaking version</strong><br/><br/>
+<span class="fr">Ma semaine idéale est une semaine productive. Pendant la semaine, je voudrais me réveiller tôt. Ensuite, j’irai à la salle de sport. Après, j’irai au bureau pour travailler. Et le soir, j’étudierai le français pendant deux heures.</span><br/><br/>
+<span class="fr">Vendredi, je me coucherai tôt. Samedi, je me réveillerai tôt et j’irai à South Lake Union pour mon cours à l’Alliance Française. Après, j’irai à Flow Fitness pour faire du sport. Ensuite, je ferai une promenade à South Lake Union et je rentrerai tôt à la maison.</span><br/><br/>
+<span class="fr">Dimanche, j’aurai mon cours d’italki avec Rehabe. J’aurai aussi ma séance de coaching avec Sona. Ensuite, je me préparerai pour la semaine suivante.</span>
+</div>
+</section>
+
+<section class="day" id="august-18-closing"><h2>Les personnes importantes dans ma vie</h2><div class="speaking-compare"><div><h3>What I said</h3><p lang="fr">Les personnes importantes dans ma vie sont mes parents. Ma mère et mon père vivent en Malaisie. Ma mère s'occupe de la maison et mon père étudie dans l'université Malaya, en Malaisie, depuis six mois. Je leur téléphone tous les jours et nous parlons tous les jours. Je les vois chaque année. Ils me visitent le mois dernier, cet été. J'aime beaucoup de passer du temps avec eux. J'espère qu'ils me rendent visite dans trois ou quatre mois en novembre.</p></div><div><h3>Corrected version</h3><p lang="fr">Les personnes importantes dans ma vie sont mes parents. Ma mère et mon père vivent en Malaisie. Ma mère s’occupe de la maison et mon père étudie à l’Université de Malaya depuis six mois. Je leur téléphone tous les jours et nous parlons tous les jours. Je les vois chaque année. Ils m’ont rendu visite le mois dernier, cet été. J’aime beaucoup passer du temps avec eux. J’espère qu’ils me rendront visite dans trois ou quatre mois, en novembre.</p></div></div><table>
+<thead><tr><th>What I said</th><th>Better French</th><th>Pattern</th></tr></thead>
+<tbody>
+<tr><td>mon père étudie dans l'université Malaya</td><td class="fr">mon père étudie à l’Université de Malaya</td><td>Use <em>à</em> for an institution such as a university.</td></tr>
+<tr><td>Ils me visitent le mois dernier</td><td class="fr">Ils m’ont rendu visite le mois dernier.</td><td>Past event → passé composé; visit a person → <em>rendre visite à</em>.</td></tr>
+<tr><td>J'aime beaucoup de passer du temps avec eux.</td><td class="fr">J’aime beaucoup passer du temps avec eux.</td><td><em>aimer + infinitive</em>, no <em>de</em>.</td></tr>
+<tr><td>J'espère qu'ils me rendent visite...</td><td class="fr">J’espère qu’ils me rendront visite...</td><td>Future event after <em>j’espère que</em> → futur simple.</td></tr>
+</tbody>
+</table></section>
+
+<section class="day" id="august-19"><h2>Ce que je ferai aujourd’hui</h2>
+<div class="note">
+<strong>Corrected version</strong><br/><br/>
+<span class="fr">Aujourd’hui, c’est mercredi. Ce matin, je suis allé à la salle de sport pour faire une courte séance. Après, je suis rentré chez moi. Ensuite, j’ai pratiqué le français pendant quinze minutes.</span><br/><br/>
+<span class="fr">Après, je commencerai à travailler. Je travaillerai chez moi pendant une demi-heure, puis j’irai au bureau. Aujourd’hui, j’ai fait une présentation pour mon équipe pendant la réunion de la SAS Dev Team.</span><br/><br/>
+<span class="fr">J’aurai aussi une réunion avec Reed pour notre entretien individuel. Après, je travaillerai jusqu’à 19 heures. Ensuite, j’étudierai le français et je rentrerai chez moi. Voilà, c’est mon plan pour aujourd’hui.</span>
+</div>
+</section>
+```
