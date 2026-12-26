@@ -279,122 +279,31 @@
 .date-index a[aria-current="page"]{font-weight:700;color:var(--text)}
 .conjugation-choice{margin:12px 0;font-size:.9rem}
 .conjugation-choice select{font:inherit;border:1px solid #d1d5db;border-radius:5px;padding:7px 9px;background:#fff;color:var(--text)}
+
+.assistant-notes-nav{background:#edf0f2;border:1px solid #d8dde1;border-radius:5px;padding:7px 9px;margin:5px 0 12px}
+.assistant-notes-nav .study-nav-label{color:#52616d;font-weight:600}
+.assistant-notes-nav .tab-btn{background:#f8f9fa;color:#42515b;border-color:#d2d8dc}
+.assistant-notes-nav .tab-btn.active{background:#52616d;color:white;border-color:#52616d}
 </style>
 </head>
 <body>
 <div class="wrap" style="padding-bottom:0;">
-<div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF</a><span>25 sections</span></div><div class="study-nav-group"><div class="study-nav-label">Study</div><div class="tab-nav" role="tablist" aria-label="Study"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button><button aria-controls="reinforcement-panel" aria-selected="false" class="tab-btn" id="reinforcement-tab" role="tab" type="button">Needs Reinforcement</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Opportunities</button><button aria-controls="errors-panel" aria-selected="false" class="tab-btn" id="errors-tab" role="tab" type="button">Recurring Errors</button><button aria-controls="history-panel" aria-selected="false" class="tab-btn" id="history-tab" role="tab" type="button">Study History</button></div></div><div class="study-nav-group"><div class="study-nav-label">Sentence basics</div><div class="tab-nav" role="tablist" aria-label="Sentence basics"><button aria-controls="questions-panel" aria-selected="false" class="tab-btn" id="questions-tab" role="tab" type="button">Questions</button><button aria-controls="relative-pronouns-panel" aria-selected="false" class="tab-btn" id="relative-pronouns-tab" role="tab" type="button">Relative Pronouns</button><button aria-controls="adjectives-panel" aria-selected="false" class="tab-btn" id="adjectives-tab" role="tab" type="button">Adjectives</button><button aria-controls="possessives-panel" aria-selected="false" class="tab-btn" id="possessives-tab" role="tab" type="button">Possessives</button><button aria-controls="numbers-days-panel" aria-selected="false" class="tab-btn" id="numbers-days-tab" role="tab" type="button">Numbers &amp; Days</button><button aria-controls="grammar-terms-panel" aria-selected="false" class="tab-btn" id="grammar-terms-tab" role="tab" type="button">Grammar Terms</button></div></div><div class="study-nav-group"><div class="study-nav-label">Verb tenses</div><div class="tab-nav" role="tablist" aria-label="Verb tenses"><button aria-controls="conjugation-panel" aria-selected="false" class="tab-btn" id="conjugation-tab" role="tab" type="button">Conjugation</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Passé Composé</button><button aria-controls="imparfait-panel" aria-selected="false" class="tab-btn" id="imparfait-tab" role="tab" type="button">Imparfait</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div></div>
-<div id="last-updated" style="margin:8px 0 0;font-size:.85rem;color:var(--muted);">Last edited: December 26, 2026 at 11:46 AM PST</div>
+<div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF</a><span>25 sections</span></div><div class="study-nav-group assistant-notes-nav"><div class="study-nav-label">Assistant notes</div><div class="tab-nav" role="tablist" aria-label="Assistant notes"><button aria-controls="reinforcement-panel" aria-selected="false" class="tab-btn" id="reinforcement-tab" role="tab" type="button">Needs Reinforcement</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Opportunities</button><button aria-controls="errors-panel" aria-selected="false" class="tab-btn" id="errors-tab" role="tab" type="button">Recurring Errors</button></div></div><div class="study-nav-group"><div class="study-nav-label">Reference</div><div class="tab-nav" role="tablist" aria-label="Reference"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button></div></div><div class="study-nav-group"><div class="study-nav-label">Sentence basics</div><div class="tab-nav" role="tablist" aria-label="Sentence basics"><button aria-controls="questions-panel" aria-selected="false" class="tab-btn" id="questions-tab" role="tab" type="button">Questions</button><button aria-controls="relative-pronouns-panel" aria-selected="false" class="tab-btn" id="relative-pronouns-tab" role="tab" type="button">Relative Pronouns</button><button aria-controls="adjectives-panel" aria-selected="false" class="tab-btn" id="adjectives-tab" role="tab" type="button">Adjectives</button><button aria-controls="possessives-panel" aria-selected="false" class="tab-btn" id="possessives-tab" role="tab" type="button">Possessives</button><button aria-controls="numbers-days-panel" aria-selected="false" class="tab-btn" id="numbers-days-tab" role="tab" type="button">Numbers &amp; Days</button><button aria-controls="grammar-terms-panel" aria-selected="false" class="tab-btn" id="grammar-terms-tab" role="tab" type="button">Grammar Terms</button></div></div><div class="study-nav-group"><div class="study-nav-label">Verb tenses</div><div class="tab-nav" role="tablist" aria-label="Verb tenses"><button aria-controls="conjugation-panel" aria-selected="false" class="tab-btn" id="conjugation-tab" role="tab" type="button">Conjugation</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Passé Composé</button><button aria-controls="imparfait-panel" aria-selected="false" class="tab-btn" id="imparfait-tab" role="tab" type="button">Imparfait</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="speaking-panel" aria-selected="false" class="tab-btn" id="speaking-tab" role="tab" type="button">Speaking Practice</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div></div>
+<div id="last-updated" style="margin:8px 0 0;font-size:.85rem;color:var(--muted);">Last edited: December 26, 2026 at 11:55 AM PST</div>
 </div>
-<div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel"><header class="study-overview-title"><h1>Overview</h1></header><div class="study-search"><label for="study-search">Search lessons</label><input id="study-search" type="search" placeholder="Search grammar, vocabulary or a French phrase"><p id="study-search-count" class="small" aria-live="polite"></p><div id="study-search-results" class="study-results" hidden></div></div><p class="small"><a href="#reinforcement">Needs Reinforcement</a> · <a href="#opportunities">Opportunities</a> · <a href="#errors">Recurring Errors</a> · <a href="#history">Study History</a></p></div>
-<div aria-labelledby="opportunities-tab" class="tab-panel" hidden id="opportunities-panel" role="tabpanel"><div class="wrap"><header><h1>Opportunities</h1></header><nav class="study-toc date-index" aria-label="Choose date"><a href="#opportunities/things-to-reinforce-tab-dec13" data-date-link="things-to-reinforce-tab-dec13">December 13</a><a href="#opportunities/opportunities-dec20" data-date-link="opportunities-dec20">December 20</a></nav><section class="day" id="things-to-reinforce-tab-dec13" data-date-entry="things-to-reinforce-tab-dec13" hidden>
-  <h2>🧠 Opportunities</h2>
-  <div class="meta">Added December 13, 2026 • Correct forms only</div>
-
-  <div class="orange-note">
-    <strong>Goal:</strong> Focus on useful French patterns and how to use them naturally in speaking.
-  </div>
-
-  <table>
-    <thead>
-      <tr><th>Opportunity</th><th>Correct usage</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><span class="fr">le matin</span></td><td><span class="fr">Le matin, j’ai étudié et j’ai eu un cours avec Rehabe.</span></td></tr>
-      <tr><td>Repeat the auxiliary when the verbs need it</td><td><span class="fr">J’ai étudié et j’ai eu un cours avec Rehabe.</span></td></tr>
-      <tr><td><span class="fr">aller à la salle de sport</span></td><td><span class="fr">Après, je suis allé à la salle de sport.</span></td></tr>
-      <tr><td><span class="fr">être à environ une heure de chez moi</span></td><td><span class="fr">Tacoma est à environ une heure de chez moi en voiture.</span></td></tr>
-      <tr><td><span class="fr">nous sommes allés</span></td><td><span class="fr">Mes parents et moi, nous sommes allés à Tacoma.</span></td></tr>
-      <tr><td><span class="fr">retourner chez nous</span></td><td><span class="fr">Enfin, nous sommes retournés chez nous.</span></td></tr>
-      <tr><td><span class="fr">avoir un cours en ligne</span></td><td><span class="fr">Mon père a eu son cours en ligne.</span></td></tr>
-      <tr><td><span class="fr">regarder Netflix</span></td><td><span class="fr">Ma mère et moi, nous avons regardé Netflix.</span></td></tr>
-      <tr><td><span class="fr">rejoindre quelqu’un</span></td><td><span class="fr">Mon père nous a rejoints plus tard.</span></td></tr>
-      <tr><td><span class="fr">parler longtemps</span></td><td><span class="fr">J’ai parlé longtemps en français.</span></td></tr>
-      <tr><td><span class="fr">réussir à + infinitif</span></td><td><span class="fr">J’ai réussi à parler longtemps en français.</span></td></tr>
-      <tr><td><span class="fr">mon français s’améliore</span></td><td><span class="fr">Rehabe m’a dit que mon français s’améliore.</span></td></tr>
-      <tr><td><span class="fr">faire des progrès</span></td><td><span class="fr">Je fais beaucoup de progrès en français.</span></td></tr>
-      <tr><td><span class="fr">j’espère pouvoir + infinitif</span></td><td><span class="fr">J’espère pouvoir améliorer mon français.</span></td></tr>
-      <tr><td><span class="fr">continuer à + infinitif</span></td><td><span class="fr">J’espère continuer à améliorer mon français.</span></td></tr>
-    
-      <tr><td><span class="fr">aimer beaucoup + nom</span></td><td><span class="fr">J’aime beaucoup Tacoma.</span></td></tr>
-      <tr><td><span class="fr">avoir des souvenirs</span></td><td><span class="fr">J’ai beaucoup de souvenirs à Tacoma.</span></td></tr>
-      <tr><td><span class="fr">se sentir + adjectif</span></td><td><span class="fr">Je me sens très nostalgique quand je pense à Tacoma.</span></td></tr>
-      <tr><td><span class="fr">où + lieu</span></td><td><span class="fr">Nous avons visité l’appartement où j’ai vécu pendant deux ans.</span></td></tr>
-      <tr><td><span class="fr">pendant + durée</span></td><td><span class="fr">J’ai vécu à Tacoma pendant deux ans.</span></td></tr>
-      <tr><td><span class="fr">se promener</span></td><td><span class="fr">Nous nous sommes promenés dans le centre-ville de Tacoma.</span></td></tr>
-      <tr><td><span class="fr">au + lieu / commerce</span></td><td><span class="fr">Nous avons bu du café au Starbucks de l’université.</span></td></tr>
-      <tr><td><span class="fr">passer du temps à + infinitif</span></td><td><span class="fr">J’ai passé beaucoup de temps à étudier.</span></td></tr>
-      <tr><td><span class="fr">quand + imparfait</span></td><td><span class="fr">Quand j’étais étudiant, j’étudiais souvent là-bas.</span></td></tr>
-      <tr><td><span class="fr">faire ses courses</span></td><td><span class="fr">Je faisais mes courses au Walmart.</span></td></tr>
-      <tr><td><span class="fr">rentrer vers + heure</span></td><td><span class="fr">Nous sommes rentrés vers six heures.</span></td></tr>
-      <tr><td><span class="fr">cours / courses</span></td><td><span class="fr">J’ai un cours de français. Je fais mes courses.</span></td></tr>
-
-      <tr><td><span class="fr">être spécial(e) pour quelqu’un</span></td><td><span class="fr">Tacoma est spéciale pour moi.</span></td></tr>
-      <tr><td><span class="fr">il n’y a pas beaucoup de choses à faire</span></td><td><span class="fr">Il n’y a pas beaucoup de choses à faire à Tacoma.</span></td></tr>
-      <tr><td><span class="fr">où + infinitif</span></td><td><span class="fr">Il n’y a pas beaucoup de bureaux où travailler.</span></td></tr>
-      <tr><td><span class="fr">un chapitre de ma vie</span></td><td><span class="fr">C’était un bon chapitre de ma vie.</span></td></tr>
-      <tr><td><span class="fr">avoir de la chance de pouvoir + infinitif</span></td><td><span class="fr">J’ai de la chance de pouvoir visiter Tacoma de temps en temps.</span></td></tr>
-      <tr><td><span class="fr">de temps en temps</span></td><td><span class="fr">Je retourne à Tacoma de temps en temps.</span></td></tr>
-
-      <tr>
-        <td><span class="fr">ça fait + durée + que + présent</span></td>
-        <td><span class="fr">Ça fait dix ans que je bois du café.</span></td>
-      </tr>
-      <tr>
-        <td><span class="fr">dont</span> avec <span class="fr">parler de</span></td>
-        <td><span class="fr">Le film dont je t’ai parlé était très bien.</span></td>
-      </tr>
-      <tr>
-        <td><span class="fr">depuis + durée</span> pour une situation qui continue</td>
-        <td><span class="fr">Je bois du café depuis dix ans.</span></td>
-      </tr>
-      <tr><td><span class="fr">passé composé pour une action terminée</span></td><td><span class="fr">Hier, j’ai joué au tennis.</span></td></tr>
-      <tr><td><span class="fr">imparfait pour un état ou une habitude</span></td><td><span class="fr">Il faisait froid et j’étais fatigué.</span></td></tr>
-      <tr><td><span class="fr">ne… plus</span></td><td><span class="fr">Je ne regarde plus cette série.</span></td></tr>
-      <tr><td><span class="fr">ne… rien</span></td><td><span class="fr">Il n’a rien à faire.</span></td></tr>
-      <tr><td><span class="fr">ne… jamais</span></td><td><span class="fr">Je ne fais jamais ça.</span></td></tr>
-      <tr><td><span class="fr">ne… personne</span></td><td><span class="fr">Il n’y avait personne.</span></td></tr>
-      <tr><td><span class="fr">pronom réfléchi avant un infinitif</span></td><td><span class="fr">Je dois me souvenir de cette règle.</span></td></tr>
-      <tr><td><span class="fr">pronom réfléchi au passé composé</span></td><td><span class="fr">Nous nous sommes promenés dans le centre-ville.</span></td></tr>
-      <tr><td><span class="fr">se souvenir de + nom</span></td><td><span class="fr">Je me souviens de ce film.</span></td></tr>
-      <tr><td><span class="fr">se rappeler + complément direct</span></td><td><span class="fr">Je me rappelle ce film.</span></td></tr>
-      <tr><td><span class="fr">y = à + lieu</span></td><td><span class="fr">Je n’y suis pas allé.</span></td></tr>
-      <tr><td><span class="fr">en = de + chose / quantité</span></td><td><span class="fr">Qu’est-ce que tu en penses ?</span></td></tr>
-      <tr><td><span class="fr">COD : le / la / les</span></td><td><span class="fr">Je l’ai regardé hier.</span></td></tr>
-      <tr><td><span class="fr">COI : lui / leur</span></td><td><span class="fr">Je lui ai parlé du film.</span></td></tr>
-      <tr><td><span class="fr">il y a + durée = ago</span></td><td><span class="fr">J’ai vu ce film il y a deux ans.</span></td></tr>
-      <tr><td><span class="fr">dans + durée = in (future)</span></td><td><span class="fr">Je pars dans deux semaines.</span></td></tr>
-      <tr><td><span class="fr">futur proche : aller + infinitif</span></td><td><span class="fr">Je vais faire plus d’efforts.</span></td></tr>
-      <tr><td><span class="fr">futur simple</span></td><td><span class="fr">Je ferai plus d’efforts.</span></td></tr>
-      <tr><td><span class="fr">venir de + infinitif</span></td><td><span class="fr">Je viens de manger.</span></td></tr>
-      <tr><td><span class="fr">venir de à l’imparfait</span></td><td><span class="fr">Je venais de me réveiller quand tu as appelé.</span></td></tr>
-      <tr><td><span class="fr">entendre parler de</span></td><td><span class="fr">J’ai entendu parler de cette série.</span></td></tr>
-      <tr><td><span class="fr">être en train de + infinitif</span></td><td><span class="fr">Je suis en train d’apprendre plusieurs verbes.</span></td></tr>
-      <tr><td><span class="fr">avoir besoin de + nom</span></td><td><span class="fr">J’ai besoin d’un abonnement.</span></td></tr>
-      <tr><td><span class="fr">c’est pour ça que</span></td><td><span class="fr">J’étais fatigué, c’est pour ça que je suis rentré tôt.</span></td></tr>
-      <tr><td><span class="fr">j’ai l’impression que</span></td><td><span class="fr">J’ai l’impression que mon français s’améliore.</span></td></tr>
-      <tr><td><span class="fr">avoir hâte de + infinitif</span></td><td><span class="fr">J’ai hâte de vivre là-bas.</span></td></tr>
-      <tr><td><span class="fr">avoir hâte que + subjonctif</span></td><td><span class="fr">J’ai hâte que septembre arrive.</span></td></tr>
-      <tr><td><span class="fr">ce qui = sujet</span></td><td><span class="fr">Ce qui est drôle, c’est que tout le monde le regarde.</span></td></tr>
-      <tr><td><span class="fr">ce que = complément</span></td><td><span class="fr">Je veux savoir ce qu’ils pensent de moi.</span></td></tr>
-      <tr><td><span class="fr">depuis combien de temps</span></td><td><span class="fr">Tu fais du tennis depuis combien de temps ?</span></td></tr>
-      <tr><td><span class="fr">avant… mais maintenant…</span></td><td><span class="fr">Avant, je préférais les films, mais maintenant je préfère les séries.</span></td></tr>
-      <tr><td><span class="fr">il y avait + nom</span></td><td><span class="fr">Il y avait beaucoup de gens.</span></td></tr>
-      <tr><td><span class="fr">ne… pas encore</span></td><td><span class="fr">Je ne l’ai pas encore regardé.</span></td></tr>
-      <tr><td><span class="fr">ça dépend de + nom</span></td><td><span class="fr">Ça dépend de l’assurance.</span></td></tr>
-      <tr><td><span class="fr">faire attention à ce que</span></td><td><span class="fr">Ils font attention à ce qu’ils mangent.</span></td></tr>
-      <tr><td><span class="fr">chez + personne</span></td><td><span class="fr">Je vais chez lui.</span></td></tr>
-      <tr><td><span class="fr">au fait</span></td><td><span class="fr">Au fait, tu as vu ce film ?</span></td></tr>
-      <tr><td><span class="fr">on verra</span></td><td><span class="fr">On verra ce qu’il va se passer.</span></td></tr>
-</tbody>
-  </table>
-
-  <div class="orange-note">
-    <strong>High-value speaking chunk:</strong><br/>
-    <span class="fr">C’était un bon chapitre de ma vie.</span>
-  </div>
-</section>
-<section id="opportunities-dec20" class="day" data-date-entry="opportunities-dec20"><h2>🧠 Opportunities · December 20</h2><div class="orange-note"><strong>Pronouns and verb constructions:</strong> review these correct forms in spontaneous speech.</div><div class="listen-examples"><table><thead><tr><th>Opportunity</th><th>Correct usage</th></tr></thead><tbody><tr><td>COI lui (him/her)</td><td>Je lui parle.</td></tr><tr><td>Penser à + tonique</td><td>Je pense souvent à elles.</td></tr><tr><td>Verb conjugation: aider</td><td>Je l’aide.</td></tr><tr><td>Venir: present vs. past vs. future</td><td>Ils viennent demain. Ils sont venus hier. Ils vont venir demain.</td></tr><tr><td>Aller vs. venir</td><td>Tu veux venir avec nous ? Tu veux aller au cinéma avec nous ?</td></tr><tr><td>Voyager vs. travailler</td><td>Je veux voyager avec eux.</td></tr><tr><td>Automaticity: tonique</td><td>avec moi, toi, lui, elle, nous, vous, eux, elles</td></tr></tbody></table></div></section></div></div>
+<div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel"><header class="study-overview-title"><h1>Overview</h1></header><div class="study-search"><label for="study-search">Search lessons</label><input id="study-search" type="search" placeholder="Search grammar, vocabulary or a French phrase"><p id="study-search-count" class="small" aria-live="polite"></p><div id="study-search-results" class="study-results" hidden></div></div></div>
+<div aria-labelledby="opportunities-tab" class="tab-panel" hidden id="opportunities-panel" role="tabpanel"><div class="wrap"><header><h1>Opportunities</h1><p class="subtitle">Assistant notes · December 13 and 20, 2026</p></header><section class="day" id="things-to-reinforce-tab-dec13"><h2>Speaking patterns</h2><div class="listen-examples"><table><thead><tr><th>Area</th><th>Reference</th></tr></thead><tbody><tr><td>6 recorded patterns</td><td><a href="#passe-compose">Passé composé</a></td></tr>
+<tr><td>21 recorded pattern</td><td><a href="#phrases">Common phrases</a></td></tr>
+<tr><td>10 recorded patterns</td><td><a href="#verb-infinitive">Verb constructions</a></td></tr>
+<tr><td>10 recorded patterns</td><td><a href="#pronouns">Pronouns</a></td></tr>
+<tr><td>6 recorded patterns</td><td><a href="#relative-pronouns">Relative pronouns</a></td></tr>
+<tr><td>7 recorded patterns</td><td><a href="#duration">Time &amp; duration</a></td></tr>
+<tr><td>3 recorded patterns</td><td><a href="#yen">Y / EN</a></td></tr>
+<tr><td>4 recorded patterns</td><td><a href="#imparfait">Imparfait</a></td></tr>
+<tr><td>5 recorded patterns</td><td><a href="#negation">Negation</a></td></tr>
+<tr><td>5 recorded patterns</td><td><a href="#verbs">Verb Bank</a></td></tr>
+<tr><td>3 recorded patterns</td><td><a href="#conjugation">Conjugation</a></td></tr>
+<tr><td>1 recorded patterns</td><td><a href="#exceptions">Exceptions</a></td></tr></tbody></table></div></section><section class="day" id="opportunities-dec20"><h2>December 20 — pronouns and verb patterns</h2><p>COI, penser à + tonique, aider, venir vs aller, voyager vs travailler, and tonic pronouns. The corrected examples are now in <a href="#pronouns">Les Pronoms</a>, <a href="#exceptions">Exceptions</a>, <a href="#verbs">Verb Bank</a> and <a href="#conjugation">Conjugation</a>.</p></section></div></div>
 <div aria-labelledby="reinforcement-tab" class="tab-panel" hidden id="reinforcement-panel" role="tabpanel"><div class="wrap"><header><h1>Needs Reinforcement</h1></header><section class="day"><h2>Topics to review</h2><p class="meta">December 26, 2026</p><table><thead><tr><th>Priority</th><th>What to practise</th><th>Reference</th></tr></thead><tbody><tr><td>Next lesson</td><td>Plus de, aussi… que, ne… plus autant qu’avant</td><td><a href="#comparisons">Les Comparatifs</a></td></tr><tr><td>High</td><td>Y / EN before auxiliary, after ne</td><td><a href="#yen">Y &amp; EN</a></td></tr><tr><td>High</td><td>Il y a vs depuis; passé composé vs imparfait</td><td><a href="#duration">Time &amp; Duration</a> · <a href="#imparfait/restart-sep-13">Tense choice</a></td></tr><tr><td>High</td><td>Je dois me coucher; manquer à; savoir vs connaître</td><td><a href="#pronouns">Pronouns</a> · <a href="#exceptions">Exceptions</a> · <a href="#verbs">Verb Bank</a></td></tr><tr><td>Review</td><td>Passer du temps à; negation with personne / aucun; COD vs COI</td><td><a href="#verb-infinitive">Verb patterns</a> · <a href="#negation">Negation</a> · <a href="#pronouns">Pronouns</a></td></tr><tr><td>Daily</td><td>Numbers 21–40, weekdays, retell the tennis topic, voice listening</td><td><a href="#numbers-days/french-numbers">Numbers</a> · <a href="#phrases/connecteurs-speaking">Speaking</a> · <a href="#listening">Listening</a></td></tr></tbody></table></section>
 <section id="reinforcement-history" class="day">
 <h2>🟠 Needs Reinforcement</h2><div class="orange-note"><strong>December 26 — follow-up:</strong> <a href="#comparisons">plus de vs plus… que vs ne… plus autant qu’avant</a> (future lesson); <a href="#phrases">il fait très froid and connecteurs speaking practice</a>; <a href="#nouns">un vol, un volet</a>; <a href="#verbs">annuler</a>.</div><div class="orange-note"><strong>December 26 — Rehabe + speaking review:</strong> <a href="#comparisons">aussi / autant / plus… que</a>; <a href="#verb-infinitive">passer du temps à, du vs de, vouloir + infinitive</a>; <a href="#pronouns">reflexive infinitives</a>; <a href="#exceptions">manquer à</a>; <a href="#verbs">savoir vs connaître</a>; <a href="#yen">Y for en Belgique</a>; <a href="#negation">plus (more vs no longer)</a>; <a href="#phrases">se passer bien and new expressions</a>. Revisit il y a vs il y avait and passé composé vs imparfait next session.</div>
@@ -550,7 +459,22 @@
       More natural: <span class="fr">Mes parents me rendront encore visite.</span><br/>
       Less natural: <span class="fr">Mes parents me rendront visite encore.</span>
 </div>
-</section></div></div>
+</section>
+<section class="day" id="august-18"><h2>Earlier recall mistakes — assistant notes</h2>
+<table>
+<thead><tr><th>What I said</th><th>Better French</th><th>Pattern</th></tr></thead>
+<tbody>
+<tr><td>Je etudierai le francais tous les jours</td><td class="fr">J’étudierai le français tous les jours.</td><td>je + vowel → j’</td></tr>
+<tr><td>J'irai a l'alliance francaise a Septembre</td><td class="fr">J’irai à l’Alliance Française en septembre.</td><td>à + place; en + month</td></tr>
+<tr><td>J'ai etudie le francais pendant un an</td><td class="fr">J’ai commencé à apprendre le français il y a un an.</td><td>“ago” → il y a + completed past event</td></tr>
+<tr><td>Je vais aller au bureau</td><td class="fr">Je vais au bureau.</td><td>For “I am going to the office,” simple aller is enough.</td></tr>
+<tr><td>Je pourrai parler mieux au francais</td><td class="fr">Je pourrai mieux parler français.</td><td>No “au” before français after parler.</td></tr>
+<tr><td>Nous sommes alles un match de baseball</td><td class="fr">Nous sommes allés voir un match de baseball.</td><td>aller voir + something</td></tr>
+<tr><td>J'espere que mes parents me rendront visite encore</td><td class="fr">J’espère que mes parents me rendront encore visite.</td><td>More natural position of encore.</td></tr>
+</tbody>
+</table>
+</section>
+</div></div>
 <div aria-labelledby="verbs-tab" class="tab-panel" hidden="" id="verb-bank-panel" role="tabpanel">
 <div class="wrap">
 <section class="day">
@@ -861,7 +785,13 @@
 <span class="fr">sortir</span> = <strong>go out</strong><br/>
 <span class="fr">partir</span> = <strong>leave / depart</strong>
 </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">se souvenir de + nom</span></td><td><span class="fr">Je me souviens de ce film.</span></td></tr>
+<tr><td><span class="fr">se rappeler + complément direct</span></td><td><span class="fr">Je me rappelle ce film.</span></td></tr>
+<tr><td><span class="fr">entendre parler de</span></td><td><span class="fr">J’ai entendu parler de cette série.</span></td></tr>
+<tr><td>Aller vs. venir</td><td>Tu veux venir avec nous ? Tu veux aller au cinéma avec nous ?</td></tr>
+<tr><td>Voyager vs. travailler</td><td>Je veux voyager avec eux.</td></tr></tbody></table></div></section>
+</div></div>
 
 
 </div>
@@ -932,7 +862,44 @@
     English <strong>“to be”</strong> does not always become <span class="fr">être</span> in French.<br/>
     If French has a fixed <span class="fr">avoir</span> expression, use <span class="fr">avoir</span>.
   </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">le matin</span></td><td><span class="fr">Le matin, j’ai étudié et j’ai eu un cours avec Rehabe.</span></td></tr>
+<tr><td><span class="fr">aller à la salle de sport</span></td><td><span class="fr">Après, je suis allé à la salle de sport.</span></td></tr>
+<tr><td><span class="fr">être à environ une heure de chez moi</span></td><td><span class="fr">Tacoma est à environ une heure de chez moi en voiture.</span></td></tr>
+<tr><td><span class="fr">avoir un cours en ligne</span></td><td><span class="fr">Mon père a eu son cours en ligne.</span></td></tr>
+<tr><td><span class="fr">parler longtemps</span></td><td><span class="fr">J’ai parlé longtemps en français.</span></td></tr>
+<tr><td><span class="fr">mon français s’améliore</span></td><td><span class="fr">Rehabe m’a dit que mon français s’améliore.</span></td></tr>
+<tr><td><span class="fr">faire des progrès</span></td><td><span class="fr">Je fais beaucoup de progrès en français.</span></td></tr>
+<tr><td><span class="fr">aimer beaucoup + nom</span></td><td><span class="fr">J’aime beaucoup Tacoma.</span></td></tr>
+<tr><td><span class="fr">avoir des souvenirs</span></td><td><span class="fr">J’ai beaucoup de souvenirs à Tacoma.</span></td></tr>
+<tr><td><span class="fr">faire ses courses</span></td><td><span class="fr">Je faisais mes courses au Walmart.</span></td></tr>
+<tr><td><span class="fr">cours / courses</span></td><td><span class="fr">J’ai un cours de français. Je fais mes courses.</span></td></tr>
+<tr><td><span class="fr">être spécial(e) pour quelqu’un</span></td><td><span class="fr">Tacoma est spéciale pour moi.</span></td></tr>
+<tr><td><span class="fr">il n’y a pas beaucoup de choses à faire</span></td><td><span class="fr">Il n’y a pas beaucoup de choses à faire à Tacoma.</span></td></tr>
+<tr><td><span class="fr">un chapitre de ma vie</span></td><td><span class="fr">C’était un bon chapitre de ma vie.</span></td></tr>
+<tr><td><span class="fr">de temps en temps</span></td><td><span class="fr">Je retourne à Tacoma de temps en temps.</span></td></tr>
+<tr><td><span class="fr">c’est pour ça que</span></td><td><span class="fr">J’étais fatigué, c’est pour ça que je suis rentré tôt.</span></td></tr>
+<tr><td><span class="fr">j’ai l’impression que</span></td><td><span class="fr">J’ai l’impression que mon français s’améliore.</span></td></tr>
+<tr><td><span class="fr">avant… mais maintenant…</span></td><td><span class="fr">Avant, je préférais les films, mais maintenant je préfère les séries.</span></td></tr>
+<tr><td><span class="fr">ça dépend de + nom</span></td><td><span class="fr">Ça dépend de l’assurance.</span></td></tr>
+<tr><td><span class="fr">au fait</span></td><td><span class="fr">Au fait, tu as vu ce film ?</span></td></tr>
+<tr><td><span class="fr">on verra</span></td><td><span class="fr">On verra ce qu’il va se passer.</span></td></tr></tbody></table></div></section>
+<section class="day"><h2>Everyday expressions</h2><div class="listen-examples"><table><thead><tr><th>French</th><th>English / note</th></tr></thead><tbody><tr><td>mais surtout</td><td>but above all / mostly</td></tr>
+<tr><td>finalement</td><td>finally / in the end</td></tr>
+<tr><td>pendant que…</td><td>while…</td></tr>
+<tr><td>quand…</td><td>when…</td></tr>
+<tr><td>faire une pause</td><td>to take a break</td></tr>
+<tr><td>faire une promenade / une randonnée</td><td>to go for a walk / hike</td></tr>
+<tr><td>passer du temps avec quelqu’un</td><td>to spend time with someone</td></tr>
+<tr><td>nous avons tous…</td><td>we all…</td></tr>
+<tr><td>pratiquer le français</td><td>to practice French</td></tr>
+<tr><td>rentrer chez moi</td><td>to go back home</td></tr>
+<tr><td>voilà</td><td>there you go / that's it</td></tr>
+<tr><td>parler français</td><td>to speak French (no au)</td></tr>
+<tr><td>j’espère que…</td><td>I hope that…</td></tr>
+<tr><td>aller voir…</td><td>to go see…</td></tr></tbody></table></div></section>
+
+</div></div>
 
 </div></div><div aria-labelledby="nouns-tab" class="tab-panel" hidden="" id="nouns-panel" role="tabpanel"><div class="wrap"><section class="day"><h2>🧠 Common Nouns</h2><div class="meta">A growing list of nouns and everyday words you’ve paused on, mixed up, or had to look up.</div><div class="orange-note"><strong>Useful contrasts:</strong><br/><span class="fr">un livre</span> = book   •   <span class="fr">un cahier</span> = workbook / notebook<br/><span class="fr">un ballon</span> = larger inflated ball   •   <span class="fr">une balle</span> = smaller ball</div><div class="bank-tools"><input aria-label="Search nouns…" id="nouns-search" placeholder="Search nouns…" type="search"/><select aria-label="Filter nouns" id="nouns-filter"><option value="">All groups</option><option value="school">School</option><option value="language">Language</option><option value="sports">Sports</option><option value="everyday">Everyday</option><option value="people">People</option><option value="work">Work</option><option value="places">Places</option><option value="food">Food</option></select></div><table class="bank-table"><thead><tr><th>French</th><th>English</th><th>Group</th></tr></thead><tbody><tr class="noun-row" data-group="school" data-search="un livre book school"><td><span class="fr">un livre</span></td><td>book</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="school" data-search="un cahier workbook / notebook school"><td><span class="fr">un cahier</span></td><td>workbook / notebook</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="school" data-search="une question question school"><td><span class="fr">une question</span></td><td>question</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="school" data-search="un exercice exercise school"><td><span class="fr">un exercice</span></td><td>exercise</td><td><span class="verb-tag">School</span></td></tr><tr class="noun-row" data-group="language" data-search="un mot word language"><td><span class="fr">un mot</span></td><td>word</td><td><span class="verb-tag">Language</span></td></tr><tr class="noun-row" data-group="language" data-search="des mots words language"><td><span class="fr">des mots</span></td><td>words</td><td><span class="verb-tag">Language</span></td></tr><tr class="noun-row" data-group="language" data-search="le français french language"><td><span class="fr">le français</span></td><td>French</td><td><span class="verb-tag">Language</span></td></tr><tr class="noun-row" data-group="sports" data-search="un ballon large / inflated sports ball sports"><td><span class="fr">un ballon</span></td><td>large / inflated sports ball</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="sports" data-search="une balle small / harder ball sports"><td><span class="fr">une balle</span></td><td>small / harder ball</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="sports" data-search="un volant shuttlecock sports"><td><span class="fr">un volant</span></td><td>shuttlecock</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="sports" data-search="une raquette racket sports"><td><span class="fr">une raquette</span></td><td>racket</td><td><span class="verb-tag">Sports</span></td></tr><tr class="noun-row" data-group="everyday" data-search="le temps time everyday"><td><span class="fr">le temps</span></td><td>time</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="les affaires things / belongings everyday"><td><span class="fr">les affaires</span></td><td>things / belongings</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="l’humeur mood everyday"><td><span class="fr">l’humeur</span></td><td>mood</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un cadeau gift everyday"><td><span class="fr">un cadeau</span></td><td>gift</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="les clés keys everyday"><td><span class="fr">les clés</span></td><td>keys</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="la porte door everyday"><td><span class="fr">la porte</span></td><td>door</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un téléphone phone everyday"><td><span class="fr">un téléphone</span></td><td>phone</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="people" data-search="un voisin / une voisine neighbor people"><td><span class="fr">un voisin / une voisine</span></td><td>neighbor</td><td><span class="verb-tag">People</span></td></tr><tr class="noun-row" data-group="work" data-search="une réunion meeting work"><td><span class="fr">une réunion</span></td><td>meeting</td><td><span class="verb-tag">Work</span></td></tr><tr class="noun-row" data-group="work" data-search="le travail work work"><td><span class="fr">le travail</span></td><td>work</td><td><span class="verb-tag">Work</span></td></tr><tr class="noun-row" data-group="places" data-search="une île island places"><td><span class="fr">une île</span></td><td>island</td><td><span class="verb-tag">Places</span></td></tr><tr class="noun-row" data-group="places" data-search="un désert desert places"><td><span class="fr">un désert</span></td><td>desert</td><td><span class="verb-tag">Places</span></td></tr><tr class="noun-row" data-group="food" data-search="un dessert dessert food"><td><span class="fr">un dessert</span></td><td>dessert</td><td><span class="verb-tag">Food</span></td></tr><tr class="noun-row" data-group="everyday" data-search="l’argent de poche pocket money / allowance everyday"><td><span class="fr">l’argent de poche</span></td><td>pocket money / allowance</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un vol des vols flight travel avion les vols ont été annulés"><td><span class="fr">un vol (des vols)</span></td><td>flight (air travel); also theft in another context</td><td><span class="verb-tag">Everyday</span></td></tr><tr class="noun-row" data-group="everyday" data-search="un volet des volets installment instalment film movie sequel part shutter"><td><span class="fr">un volet (des volets)</span></td><td>part / installment (of a film series); also a window shutter</td><td><span class="verb-tag">Everyday</span></td></tr></tbody></table></section></div></div>
 <div aria-labelledby="listening-tab" class="tab-panel" hidden id="listening-panel" role="tabpanel">
@@ -981,6 +948,20 @@
 <ol><li><strong>First listen · 2 minutes:</strong> Play at normal speed, without subtitles. Write the gist and what was confusing.</li><li><strong>Dictée · 4 minutes:</strong> Replay in short segments and write what you think you heard, even if incomplete.</li><li><strong>Compare · 3 minutes:</strong> Read the transcript. Label each missed part: vocabulary, grammar, speed, segmentation, sound change or expression.</li><li><strong>Notice · 3 minutes:</strong> Underline dropped vowels, missing <em>ne</em>, liaisons, enchaînements and common chunks.</li><li><strong>Replay · 3 minutes:</strong> Listen again at full speed without the transcript. Aim to recognize the phrase automatically.</li></ol>
 <div class="orange-note"><strong>Key diagnostic question:</strong> If I can understand the transcript instantly, why couldn't I understand the audio? If the words are known, train <em>recognition of sounds and chunks</em>, not just vocabulary.</div>
 </section>
+<section class="day"><h2>Vocabulary — neighborhood listening passage</h2>
+<div>
+<span class="pill">un quartier = a neighborhood</span>
+<span class="pill">pendant trois ans = for three years</span>
+<span class="pill">les passants = passersby</span>
+<span class="pill">ça s’est gentrifié = it became gentrified</span>
+<span class="pill">une rue commerçante = a shopping street</span>
+<span class="pill">j’en fais partie = I’m part of it</span>
+<span class="pill">c’est très vivant = it’s very lively</span>
+<span class="pill">moins qu’ailleurs = less/fewer than elsewhere</span>
+<span class="pill">une vie de quartier = neighborhood feel</span>
+</div>
+</section>
+
 </div></div>
 <div aria-labelledby="pronouns-tab" class="tab-panel" hidden id="pronouns-panel" role="tabpanel"><div class="wrap"><header><h1>Les Pronoms</h1><p class="subtitle">December 20, 2026 · A2 reference, practice and progress</p></header>
 <section class="day" id="pronoun-decision-tree">
@@ -1061,7 +1042,20 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <strong>English:</strong> Use ChatGPT to help you remember things.<br/><br/>
 <strong>Contrast:</strong> <span class="fr">Je veux vous aider.</span> = I want to help you. Here <span class="fr">vous</span> is the direct object of <span class="fr">aider</span>.
 </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">se sentir + adjectif</span></td><td><span class="fr">Je me sens très nostalgique quand je pense à Tacoma.</span></td></tr>
+<tr><td><span class="fr">se promener</span></td><td><span class="fr">Nous nous sommes promenés dans le centre-ville de Tacoma.</span></td></tr>
+<tr><td><span class="fr">pronom réfléchi avant un infinitif</span></td><td><span class="fr">Je dois me souvenir de cette règle.</span></td></tr>
+<tr><td><span class="fr">pronom réfléchi au passé composé</span></td><td><span class="fr">Nous nous sommes promenés dans le centre-ville.</span></td></tr>
+<tr><td><span class="fr">COD : le / la / les</span></td><td><span class="fr">Je l’ai regardé hier.</span></td></tr>
+<tr><td><span class="fr">COI : lui / leur</span></td><td><span class="fr">Je lui ai parlé du film.</span></td></tr>
+<tr><td><span class="fr">chez + personne</span></td><td><span class="fr">Je vais chez lui.</span></td></tr>
+<tr><td>Automaticity: tonique</td><td>avec moi, toi, lui, elle, nous, vous, eux, elles</td></tr></tbody></table></div></section>
+<section class="day"><h2>Rendre visite à quelqu’un</h2><p>Rendre visite à quelqu’un = to visit someone. It is not reflexive.</p><div class="listen-examples"><table><thead><tr><th>Full sentence</th><th>With indirect object pronoun</th></tr></thead><tbody><tr><td>Mes parents rendront visite à Aftab.</td><td>Mes parents me rendront visite.</td></tr>
+<tr><td>Mes parents m’ont rendu visite.</td><td>My parents visited me.</td></tr>
+<tr><td>Mes parents me rendront encore visite.</td><td>My parents will visit me again.</td></tr></tbody></table></div></section>
+
+</div></div>
 
 </div></div>
 <div aria-labelledby="exceptions-tab" class="tab-panel" hidden id="exceptions-panel" role="tabpanel"><div class="wrap"><header><h1>Exceptions</h1><p class="subtitle">Special verb constructions and patterns to remember</p></header><section class="day"><h2>01 · Penser à vs. penser de</h2><div class="listen-examples"><table><thead><tr><th>Construction</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td>penser à</td><td>to think about / have in mind</td><td>Je pense souvent à mes parents. → Je pense souvent à eux.</td></tr><tr><td>penser de</td><td>to have an opinion about</td><td>Qu’est-ce que tu penses de Rehabe ? → Qu’est-ce que tu penses d’elle ?</td></tr></tbody></table></div><div class="orange-note"><strong>Exception to the usual COI pattern:</strong> penser à + person retains à + stressed pronoun. Je pense à elle, not Je lui pense. With a thing, use y: Je pense à mon avenir → J’y pense.</div></section>
@@ -1081,6 +1075,8 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <tr><td>Ma famille <strong>me</strong> manque.</td><td>I miss my family.</td></tr>
 <tr><td>Mes parents <strong>me</strong> manquent.</td><td>I miss my parents.</td></tr>
 <tr><td>Ses amis <strong>lui</strong> manquent.</td><td>He/she misses his/her friends.</td></tr></tbody></table></div><p>Memory: Mes parents me manquent literally follows the structure “My parents are missing from me.” The verb agrees with the subject: ma famille manque, mes parents manquent.</p></section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td>Penser à + tonique</td><td>Je pense souvent à elles.</td></tr></tbody></table></div></section>
+
 
 
 </div></div>
@@ -1091,6 +1087,23 @@ Examples: <span class="fr">Travaillez dur.</span> = Work hard. · <span class="f
 <section class="day"><h2>05 · Ça fait… que — how long it has been</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 95" width="100%" style="max-width:650px;height:auto;display:block" role="img" aria-label="Ongoing from past through today"><path d="M25 45 H515" stroke="#d1d5db" stroke-width="2"/><path d="M425 34 V57" stroke="#374151" stroke-width="2"/><text x="425" y="80" text-anchor="middle" font-size="15" fill="#374151">Aujourd’hui</text><g fill="#245c9a" stroke="#245c9a"><path d="M90 45 H502 L492 38 M502 45 L492 52" fill="none" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="45" r="5"/><text x="240" y="24" font-size="17" text-anchor="middle" stroke="none">deux ans</text></g></svg><div class="listen-examples"><table><thead><tr><th>Depuis</th><th>Ça fait… que</th><th>English</th></tr></thead><tbody><tr><td>J’étudie le français depuis deux ans.</td><td>Ça fait deux ans que j’étudie le français.</td><td>I have been studying French for two years.</td></tr><tr><td>J’attends mon ami depuis vingt minutes.</td><td>Ça fait vingt minutes que j’attends mon ami.</td><td>I have been waiting for my friend for twenty minutes.</td></tr><tr><td>Je n’ai pas joué au tennis depuis six mois.</td><td>Ça fait six mois que je n’ai pas joué au tennis.</td><td>I haven’t played tennis for six months.</td></tr></tbody></table></div><p class="small">With a past reference point: Ça faisait six mois que je n’avais pas joué au tennis. — It had been six months since I had played tennis.</p></section>
 <section class="day"><h2>06 · Needs Reinforcement — tense with depuis</h2><div class="orange-note"><strong>Today’s practice:</strong> all 12 choices of time expression were correct (some voice transcription was unclear). The main opportunity is choosing the right tense with depuis.</div><div class="listen-examples"><table><thead><tr><th>Instead of</th><th>Prefer</th><th>Why</th></tr></thead><tbody><tr><td>J’ai étudié le français depuis un an.</td><td>J’étudie le français depuis un an.</td><td>Ongoing affirmative action → présent.</td></tr><tr><td>J’ai habité à Seattle depuis 2016.</td><td>J’habite à Seattle depuis 2016.</td><td>Still living there → présent.</td></tr><tr><td>Je ne joue pas le tennis depuis six mois.</td><td>Je n’ai pas joué au tennis depuis six mois.</td><td>No instance of an activity during this period → negative passé composé is natural; jouer à + sport.</td></tr><tr><td>J’attends pour mon ami.</td><td>J’attends mon ami. / Je l’attends.</td><td>Attendre takes a direct object.</td></tr></tbody></table></div><p class="small">A negative present with depuis is also possible for an ongoing state or habit, e.g. Je ne travaille plus ici depuis janvier. Negative passé composé is not a universal rule.</p></section>
 <section class="day"><h2>07 · Exercises — translate before revealing</h2><details class="pronoun-exercise"><summary>1. I have been working at Microsoft since 2018.</summary><p><strong>Je travaille chez Microsoft depuis 2018.</strong></p></details><details class="pronoun-exercise"><summary>2. I played tennis for two hours yesterday.</summary><p><strong>J’ai joué au tennis pendant deux heures hier.</strong></p></details><details class="pronoun-exercise"><summary>3. My parents arrived three weeks ago.</summary><p><strong>Mes parents sont arrivés il y a trois semaines.</strong></p></details><details class="pronoun-exercise"><summary>4. I have been learning French for a year.</summary><p><strong>J’apprends le français depuis un an.</strong></p></details><details class="pronoun-exercise"><summary>5. I bought my shoes five days ago.</summary><p><strong>J’ai acheté mes chaussures il y a cinq jours.</strong></p></details><details class="pronoun-exercise"><summary>6. I lived in Tacoma for two years.</summary><p><strong>J’ai habité à Tacoma pendant deux ans.</strong></p></details><details class="pronoun-exercise"><summary>7. I am going to study French for three hours tomorrow.</summary><p><strong>Je vais étudier le français pendant trois heures demain.</strong></p></details><details class="pronoun-exercise"><summary>8. It snowed for two days last week.</summary><p><strong>Il a neigé pendant deux jours la semaine dernière.</strong></p></details><details class="pronoun-exercise"><summary>9. I have been waiting for my friend for twenty minutes.</summary><p><strong>J’attends mon ami depuis vingt minutes.</strong></p></details><details class="pronoun-exercise"><summary>10. I haven’t played tennis for six months.</summary><p><strong>Je n’ai pas joué au tennis depuis six mois.</strong></p></details><details class="pronoun-exercise"><summary>11. I started learning French a year ago.</summary><p><strong>J’ai commencé à apprendre le français il y a un an.</strong></p></details><details class="pronoun-exercise"><summary>12. I have been living in Seattle since 2016.</summary><p><strong>J’habite à Seattle depuis 2016.</strong></p></details><h3>Follow-up: tense, negation and pronouns</h3><details class="pronoun-exercise"><summary>1. I have been studying French for two years.</summary><p><strong>J’étudie le français depuis deux ans. / Ça fait deux ans que j’étudie le français.</strong></p></details><details class="pronoun-exercise"><summary>2. I have been living in Redmond since 2018.</summary><p><strong>J’habite à Redmond depuis 2018.</strong></p></details><details class="pronoun-exercise"><summary>3. I have been waiting for my parents for thirty minutes.</summary><p><strong>J’attends mes parents depuis trente minutes.</strong></p></details><details class="pronoun-exercise"><summary>4. I haven’t watched a movie for two weeks.</summary><p><strong>Je n’ai pas regardé de film depuis deux semaines.</strong></p></details><details class="pronoun-exercise"><summary>5. I haven’t seen him for three years.</summary><p><strong>Je ne l’ai pas vu depuis trois ans.</strong></p></details></section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">pendant + durée</span></td><td><span class="fr">J’ai vécu à Tacoma pendant deux ans.</span></td></tr>
+<tr><td><span class="fr">rentrer vers + heure</span></td><td><span class="fr">Nous sommes rentrés vers six heures.</span></td></tr>
+<tr><td><span class="fr">ça fait + durée + que + présent</span></td><td><span class="fr">Ça fait dix ans que je bois du café.</span></td></tr>
+<tr><td><span class="fr">depuis + durée</span> pour une situation qui continue</td><td><span class="fr">Je bois du café depuis dix ans.</span></td></tr>
+<tr><td><span class="fr">il y a + durée = ago</span></td><td><span class="fr">J’ai vu ce film il y a deux ans.</span></td></tr>
+<tr><td><span class="fr">dans + durée = in (future)</span></td><td><span class="fr">Je pars dans deux semaines.</span></td></tr>
+<tr><td><span class="fr">depuis combien de temps</span></td><td><span class="fr">Tu fais du tennis depuis combien de temps ?</span></td></tr></tbody></table></div></section>
+<section class="day"><h2>Time expressions — sentence recall</h2><div class="listen-examples"><table><thead><tr><th>Expression</th><th>Example</th></tr></thead><tbody><tr><td>depuis</td><td>J’apprends le français depuis septembre 2025.</td></tr>
+<tr><td>pendant</td><td>J’ai étudié le français pendant un an.</td></tr>
+<tr><td>il y a</td><td>J’ai commencé à apprendre le français il y a un an.</td></tr>
+<tr><td>ça fait… que</td><td>Ça fait un an que j’apprends le français.</td></tr>
+<tr><td>ce matin</td><td>Ce matin, je suis allé à la salle de sport.</td></tr>
+<tr><td>une demi-heure</td><td>Je travaillerai chez moi pendant une demi-heure.</td></tr>
+<tr><td>jusqu’à</td><td>Je travaillerai jusqu’à 19 heures. — until 7 p.m.</td></tr>
+<tr><td>dans</td><td>J’espère qu’ils me rendront visite dans trois ou quatre mois.</td></tr></tbody></table></div></section>
+
+
 </div></div>
 <div aria-labelledby="negation-tab" class="tab-panel" hidden id="negation-panel" role="tabpanel"><div class="wrap">
 <header><h1>La Négation</h1><p class="subtitle">Meaning, placement, exceptions and speaking practice</p></header>
@@ -1225,7 +1238,13 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="small">The opposite of “always” is “never.”</span><br/><br/>
 <strong>Memory:</strong> <span class="fr">still → ne ... plus</span> • <span class="fr">always → ne ... jamais</span>
 </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">ne… plus</span></td><td><span class="fr">Je ne regarde plus cette série.</span></td></tr>
+<tr><td><span class="fr">ne… rien</span></td><td><span class="fr">Il n’a rien à faire.</span></td></tr>
+<tr><td><span class="fr">ne… jamais</span></td><td><span class="fr">Je ne fais jamais ça.</span></td></tr>
+<tr><td><span class="fr">ne… personne</span></td><td><span class="fr">Il n’y avait personne.</span></td></tr>
+<tr><td><span class="fr">ne… pas encore</span></td><td><span class="fr">Je ne l’ai pas encore regardé.</span></td></tr></tbody></table></div></section>
+</div></div>
 
 </div></div>
 <div aria-labelledby="passe-compose-tab" class="tab-panel" hidden id="passe-compose-panel" role="tabpanel"><div class="wrap"><header><h1>Passé Composé</h1></header><nav class="study-toc" aria-label="Related topics"><a href="#imparfait/restart-sep-13">Passé composé vs imparfait</a><a href="#conjugation">Conjugation tables</a></nav><section class="day"><h2>01 · The basic structure</h2>
@@ -1245,7 +1264,44 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <div class="note"><p class="small" style="margin:0 0 10px">I didn't see anybody yesterday.</p><div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px"><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e9edf3;color:#334155;font-size:1.2rem;font-weight:750">Je</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#334155;max-width:132px">Sujet / subject</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#fce8e8;color:#991b1b;font-size:1.2rem;font-weight:750">n’</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#991b1b;max-width:132px">Négation / negation</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e5edfa;color:#245c9a;font-size:1.2rem;font-weight:750">ai</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#245c9a;max-width:132px">Auxiliaire / auxiliary</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e5f3ea;color:#176c48;font-size:1.2rem;font-weight:750">vu</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#176c48;max-width:132px">Participe passé / past participle</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#fce8e8;color:#991b1b;font-size:1.2rem;font-weight:750">personne</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#991b1b;max-width:132px">Objet négatif / negative object</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#f3f4f6;color:#475569;font-size:1.2rem;font-weight:750">hier</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#475569;max-width:132px">Complément de temps / time</div></div></div></div>
 <div class="note"><p class="small" style="margin:0 0 10px">I haven't seen him for six months.</p><div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px"><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e9edf3;color:#334155;font-size:1.2rem;font-weight:750">Je</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#334155;max-width:132px">Sujet / subject</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#fce8e8;color:#991b1b;font-size:1.2rem;font-weight:750">ne</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#991b1b;max-width:132px">Négation / negation</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#f0eaf7;color:#76459c;font-size:1.2rem;font-weight:750">l’</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#76459c;max-width:132px">COD / direct object</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e5edfa;color:#245c9a;font-size:1.2rem;font-weight:750">ai</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#245c9a;max-width:132px">Auxiliaire / auxiliary</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#fce8e8;color:#991b1b;font-size:1.2rem;font-weight:750">pas</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#991b1b;max-width:132px">Négation / negation</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#e5f3ea;color:#176c48;font-size:1.2rem;font-weight:750">vu</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#176c48;max-width:132px">Participe passé / past participle</div></div><div style="flex:0 1 auto;min-width:0;text-align:center"><div style="padding:8px 12px;border-radius:8px;background:#f3f4f6;color:#475569;font-size:1.2rem;font-weight:750">depuis six mois</div><div style="font-size:.76rem;line-height:1.3;margin-top:6px;color:#475569;max-width:132px">Complément de temps / time</div></div></div></div>
 <p class="small">See <strong>La Négation</strong> for the placement rules and exceptions.</p>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td>Repeat the auxiliary when the verbs need it</td><td><span class="fr">J’ai étudié et j’ai eu un cours avec Rehabe.</span></td></tr>
+<tr><td><span class="fr">nous sommes allés</span></td><td><span class="fr">Mes parents et moi, nous sommes allés à Tacoma.</span></td></tr>
+<tr><td><span class="fr">retourner chez nous</span></td><td><span class="fr">Enfin, nous sommes retournés chez nous.</span></td></tr>
+<tr><td><span class="fr">regarder Netflix</span></td><td><span class="fr">Ma mère et moi, nous avons regardé Netflix.</span></td></tr>
+<tr><td><span class="fr">rejoindre quelqu’un</span></td><td><span class="fr">Mon père nous a rejoints plus tard.</span></td></tr>
+<tr><td><span class="fr">passé composé pour une action terminée</span></td><td><span class="fr">Hier, j’ai joué au tennis.</span></td></tr></tbody></table></div></section>
+<section class="day"><h2>Passé composé — additional examples</h2>
+<div class="note">
+<strong>Most verbs:</strong> avoir + past participle<br/>
+<span class="fr">Nous avons mangé. Nous avons regardé. Nous avons parlé.</span><br/><br/>
+<strong>Aller:</strong> être + allé<br/>
+<span class="fr">Nous sommes allés voir un match de baseball.</span>
+</div>
+<div>
+<span class="pill">manger → mangé</span>
+<span class="pill">regarder → regardé</span>
+<span class="pill">passer → passé</span>
+<span class="pill">faire → fait</span>
+<span class="pill">boire → bu</span>
+<span class="pill">aller → allé</span>
+<span class="pill">acheter → acheté</span>
+<span class="pill">parler → parlé</span>
+</div>
+<h3>Translation examples</h3>
+<table>
+<thead><tr><th>English</th><th>Correct French</th></tr></thead>
+<tbody>
+<tr><td>We spent a lot of time together.</td><td class="fr">Nous avons passé beaucoup de temps ensemble.</td></tr>
+<tr><td>We drank a lot of coffee.</td><td class="fr">Nous avons bu beaucoup de café.</td></tr>
+<tr><td>We went on many walks.</td><td class="fr">Nous avons fait beaucoup de promenades.</td></tr>
+<tr><td>We watched a baseball game.</td><td class="fr">Nous avons regardé un match de baseball.</td></tr>
+<tr><td>I bought shoes for my parents.</td><td class="fr">J’ai acheté des chaussures pour mes parents.</td></tr>
+</tbody>
+</table>
+<p>Past vs future: <strong>Je suis rentré chez moi</strong> — I returned home; <strong>Je rentrerai chez moi</strong> — I will return home. Rentrer in the sense of returning home/place uses être in passé composé.</p></section>
+
+</div></div>
 <div aria-labelledby="imparfait-tab" class="tab-panel" hidden id="imparfait-panel" role="tabpanel"><div class="wrap"><header><h1>Imparfait</h1></header><section id="etre-adjective" class="day">
 <h2>RED — être + adjective vs passé composé</h2>
 <div class="red-note">
@@ -1469,7 +1525,12 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">J’habite ici depuis deux ans.</span><br/>
     = I’ve been living here for two years.
   </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">quand + imparfait</span></td><td><span class="fr">Quand j’étais étudiant, j’étudiais souvent là-bas.</span></td></tr>
+<tr><td><span class="fr">imparfait pour un état ou une habitude</span></td><td><span class="fr">Il faisait froid et j’étais fatigué.</span></td></tr>
+<tr><td><span class="fr">venir de à l’imparfait</span></td><td><span class="fr">Je venais de me réveiller quand tu as appelé.</span></td></tr>
+<tr><td><span class="fr">il y avait + nom</span></td><td><span class="fr">Il y avait beaucoup de gens.</span></td></tr></tbody></table></div></section>
+</div></div>
 <div aria-labelledby="conjugation-tab" class="tab-panel" hidden id="conjugation-panel" role="tabpanel"><div class="wrap"><header><h1>Conjugation</h1></header><nav class="study-toc" aria-label="Conjugation topics"><a href="#conjugation/special-verbs">Special verbs</a><a href="#conjugation/tense-memory-map">Tense-building memory map</a></nav>
 <section id="special-verbs" class="day">
 <h2>Special Verbs — One-View Reference</h2>
@@ -1679,7 +1740,15 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">je pourrai</span> = futur simple → <strong>pourr- + -ai</strong><br/>
 <span class="fr">je pourrais</span> = conditionnel → <strong>pourr- + -ais</strong>
 </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">futur proche : aller + infinitif</span></td><td><span class="fr">Je vais faire plus d’efforts.</span></td></tr>
+<tr><td><span class="fr">futur simple</span></td><td><span class="fr">Je ferai plus d’efforts.</span></td></tr>
+<tr><td>Venir: present vs. past vs. future</td><td>Ils viennent demain. Ils sont venus hier. Ils vont venir demain.</td></tr></tbody></table></div></section>
+<section class="day"><h2>Futur simple — narration</h2><p><strong>Je pourrai</strong> (I will be able to), <strong>je voudrai</strong> (I will want), <strong>je devrai</strong> (I will have to). When narrating in futur simple, conjugate both actions: Je vivrai et travaillerai au Canada.</p><p>Before a vowel, je contracts: <strong>J’étudierai</strong>, not Je étudierai.</p><div class="listen-examples"><table><thead><tr><th>Futur proche</th><th>Futur simple</th></tr></thead><tbody><tr><td>Je vais aller</td><td>J’irai</td></tr>
+<tr><td>Je vais étudier</td><td>J’étudierai</td></tr>
+<tr><td>Je vais me coucher</td><td>Je me coucherai</td></tr></tbody></table></div><p>Both tenses are valid. For a future event: <strong>J’espère qu’ils me rendront visite.</strong></p></section>
+
+</div></div>
 <div aria-labelledby="yen-tab" class="tab-panel" hidden id="yen-panel" role="tabpanel"><div class="wrap">
 <header><h1>Les pronoms Y &amp; EN</h1><p class="subtitle">Choose the pronoun by the French construction, not by the English translation.</p></header>
 <section class="day"><h2>01 · Choose the right pronoun</h2>
@@ -1757,6 +1826,12 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td>au (most masculine countries starting with a consonant)</td><td>au Canada, au Japon</td></tr>
 <tr><td>aux (plural countries)</td><td>aux États-Unis, aux Pays-Bas</td></tr>
 <tr><td>à (cities, generally)</td><td>à Seattle, à Montréal</td></tr></tbody></table></div><p class="small">Some country names have exceptional usage. Learn the examples as chunks.</p></section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">au + lieu / commerce</span></td><td><span class="fr">Nous avons bu du café au Starbucks de l’université.</span></td></tr>
+<tr><td><span class="fr">y = à + lieu</span></td><td><span class="fr">Je n’y suis pas allé.</span></td></tr>
+<tr><td><span class="fr">en = de + chose / quantité</span></td><td><span class="fr">Qu’est-ce que tu en penses ?</span></td></tr></tbody></table></div></section>
+<section class="day"><h2>Places — institutions and seasons</h2><p>Étudier <strong>à l’Université de Malaya</strong>, aller <strong>à l’Alliance Française</strong>, vivre et travailler <strong>au Canada</strong>. Use en with months: en septembre; en été, en hiver, en automne.</p></section>
+
+
 </div></div>
 
 <div aria-labelledby="verb-infinitive-tab" class="tab-panel" hidden id="verb-infinitive-panel" role="tabpanel"><div class="wrap">
@@ -1790,7 +1865,34 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td>Je passe <strong>peu de temps</strong> à étudier.</td><td>I spend little time studying.</td></tr>
 <tr><td>Je ne passe pas <strong>de temps</strong> à étudier.</td><td>I don’t spend any time studying.</td></tr>
 <tr><td>Je passe <strong>une heure</strong> à étudier.</td><td>I spend an hour studying.</td></tr></tbody></table></div><div class="red-note">Je passe temps / Je passe de temps ✗ → Je passe du temps ✓. Je voudrais à me coucher ✗ → Je voudrais me coucher ✓. See <a href="#pronouns">Les Pronoms</a> for reflexive pronouns before infinitives.</div></section>
-<div class="study-resource-group"><h2 class="study-group-heading">Practice giving advice</h2><div class="study-reference-list"><section class="learning-card orange" id="exercise-12-giving-advice-m-kloss"><h2>Exercise 12 — Giving advice to M. Kloss</h2><p>Useful pattern: <strong>Je recommande à M. Kloss de + infinitif</strong>. For negative advice: <strong>de ne pas + infinitif</strong>.</p><ul><li><strong>Je recommande à M. Kloss de se coucher plus tôt.</strong> — I recommend that Mr. Kloss go to bed earlier.</li><li><strong>Je recommande à M. Kloss de ne pas mettre son téléphone dans la machine à laver.</strong> — I recommend that he not put his phone in the washing machine.</li><li><strong>Je recommande à M. Kloss de partir de chez lui plus tôt.</strong> — I recommend that he leave home earlier.</li><li><strong>Je recommande à M. Kloss de ne pas boire de café quand il travaille.</strong> — I recommend that he not drink coffee when he works.</li><li><strong>Je recommande à M. Kloss de ne pas garer sa voiture dehors.</strong> — I recommend that he not park his car outside.</li></ul><p>Key corrections: <code>de ne bois pas</code> ❌ → <code>de ne pas boire</code> ✅; <code>partir chez lui</code> ❌ → <code>partir de chez lui</code> ✅.</p><p>New verb: <strong>garer</strong> = to park. Example: <code>garer sa voiture</code> = to park one's car.</p><p>Reflexive connection: <strong>se coucher</strong> stays <strong>se coucher</strong> here because the person doing the action is M. Kloss / <em>il</em>.</p></section></div></div>
+<div class="study-resource-group"><h2 class="study-group-heading">Practice giving advice</h2><div class="study-reference-list"><section class="learning-card orange" id="exercise-12-giving-advice-m-kloss"><h2>Exercise 12 — Giving advice to M. Kloss</h2><p>Useful pattern: <strong>Je recommande à M. Kloss de + infinitif</strong>. For negative advice: <strong>de ne pas + infinitif</strong>.</p><ul><li><strong>Je recommande à M. Kloss de se coucher plus tôt.</strong> — I recommend that Mr. Kloss go to bed earlier.</li><li><strong>Je recommande à M. Kloss de ne pas mettre son téléphone dans la machine à laver.</strong> — I recommend that he not put his phone in the washing machine.</li><li><strong>Je recommande à M. Kloss de partir de chez lui plus tôt.</strong> — I recommend that he leave home earlier.</li><li><strong>Je recommande à M. Kloss de ne pas boire de café quand il travaille.</strong> — I recommend that he not drink coffee when he works.</li><li><strong>Je recommande à M. Kloss de ne pas garer sa voiture dehors.</strong> — I recommend that he not park his car outside.</li></ul><p>Key corrections: <code>de ne bois pas</code> ❌ → <code>de ne pas boire</code> ✅; <code>partir chez lui</code> ❌ → <code>partir de chez lui</code> ✅.</p><p>New verb: <strong>garer</strong> = to park. Example: <code>garer sa voiture</code> = to park one's car.</p><p>Reflexive connection: <strong>se coucher</strong> stays <strong>se coucher</strong> here because the person doing the action is M. Kloss / <em>il</em>.</p></section>
+<section class="day"><h2>Examples from conversation</h2><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">réussir à + infinitif</span></td><td><span class="fr">J’ai réussi à parler longtemps en français.</span></td></tr>
+<tr><td><span class="fr">j’espère pouvoir + infinitif</span></td><td><span class="fr">J’espère pouvoir améliorer mon français.</span></td></tr>
+<tr><td><span class="fr">continuer à + infinitif</span></td><td><span class="fr">J’espère continuer à améliorer mon français.</span></td></tr>
+<tr><td><span class="fr">passer du temps à + infinitif</span></td><td><span class="fr">J’ai passé beaucoup de temps à étudier.</span></td></tr>
+<tr><td><span class="fr">avoir de la chance de pouvoir + infinitif</span></td><td><span class="fr">J’ai de la chance de pouvoir visiter Tacoma de temps en temps.</span></td></tr>
+<tr><td><span class="fr">venir de + infinitif</span></td><td><span class="fr">Je viens de manger.</span></td></tr>
+<tr><td><span class="fr">être en train de + infinitif</span></td><td><span class="fr">Je suis en train d’apprendre plusieurs verbes.</span></td></tr>
+<tr><td><span class="fr">avoir besoin de + nom</span></td><td><span class="fr">J’ai besoin d’un abonnement.</span></td></tr>
+<tr><td><span class="fr">avoir hâte de + infinitif</span></td><td><span class="fr">J’ai hâte de vivre là-bas.</span></td></tr>
+<tr><td><span class="fr">avoir hâte que + subjonctif</span></td><td><span class="fr">J’ai hâte que septembre arrive.</span></td></tr></tbody></table></div></section>
+<section class="day" id="august-21"><h2>Practice — à, de or no preposition</h2>
+<table>
+<thead><tr><th>Sentence</th><th>Correct pattern</th></tr></thead>
+<tbody>
+<tr><td>Je commence ___ travailler.</td><td class="fr">Je commence à travailler.</td></tr>
+<tr><td>J’aime ___ apprendre le français.</td><td class="fr">J’aime apprendre le français.</td></tr>
+<tr><td>Je parle ___ ma mère.</td><td class="fr">Je parle à ma mère.</td></tr>
+<tr><td>J’arrête ___ travailler.</td><td class="fr">J’arrête de travailler.</td></tr>
+<tr><td>Je veux ___ améliorer mon français.</td><td class="fr">Je veux améliorer mon français.</td></tr>
+<tr><td>J’ai besoin ___ temps.</td><td class="fr">J’ai besoin de temps.</td></tr>
+<tr><td>Je vais ___ l’Alliance Française.</td><td class="fr">Je vais à l’Alliance Française.</td></tr>
+<tr><td>J’essaie ___ pratiquer tous les jours.</td><td class="fr">J’essaie de pratiquer tous les jours.</td></tr>
+</tbody>
+</table>
+<p>Also: <strong>J’aime beaucoup passer du temps avec eux</strong> (no de); <strong>Je veux améliorer mon français</strong> (no de); <strong>J’essaie de pratiquer tous les jours.</strong></p><p>Parler à + person, aller à + place, avoir besoin de + noun, aimer/vouloir/pouvoir + infinitive. Nous sommes allés voir un match de baseball.</p></section>
+
+</div></div>
 
 
 </div></div>
@@ -2093,7 +2195,14 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <strong>Que before a vowel:</strong><br/>
 <span class="fr">que elle</span> ❌ → <span class="fr">qu’elle</span> ✅
   </div>
-</section></div></div>
+</section>
+<section class="day"><h2>Examples from conversation</h2><p><strong>Où</strong> refers to a place (or time); <strong>dont</strong> replaces a complement introduced by de; <strong>ce qui</strong> is the subject of its clause, and <strong>ce que</strong> is its direct object when there is no explicit antecedent.</p><div class="listen-examples"><table><thead><tr><th>Pattern</th><th>French example</th></tr></thead><tbody><tr><td><span class="fr">où + lieu</span></td><td><span class="fr">Nous avons visité l’appartement où j’ai vécu pendant deux ans.</span></td></tr>
+<tr><td><span class="fr">où + infinitif</span></td><td><span class="fr">Il n’y a pas beaucoup de bureaux où travailler.</span></td></tr>
+<tr><td><span class="fr">dont</span> avec <span class="fr">parler de</span></td><td><span class="fr">Le film dont je t’ai parlé était très bien.</span></td></tr>
+<tr><td><span class="fr">ce qui = sujet</span></td><td><span class="fr">Ce qui est drôle, c’est que tout le monde le regarde.</span></td></tr>
+<tr><td><span class="fr">ce que = complément</span></td><td><span class="fr">Je veux savoir ce qu’ils pensent de moi.</span></td></tr>
+<tr><td><span class="fr">faire attention à ce que</span></td><td><span class="fr">Ils font attention à ce qu’ils mangent.</span></td></tr></tbody></table></div></section>
+</div></div>
 <div aria-labelledby="adjectives-tab" class="tab-panel" hidden id="adjectives-panel" role="tabpanel"><div class="wrap"><header><h1>Adjectives</h1></header><section id="adjective-agreement" class="day">
 <h2>Adjectives — vocabulary and agreement</h2>
 <div class="orange-note">
@@ -2548,91 +2657,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     Same-looking word, different grammatical job.
   </div>
 </section></div></div>
-<div aria-labelledby="history-tab" class="tab-panel" hidden id="history-panel" role="tabpanel"><div class="wrap"><header><h1>Study History</h1></header><nav class="study-toc date-index" aria-label="Study entries" data-history-nav hidden><a href="#history" data-date-link="">All dates</a><a href="#history/august-16" data-date-link="august-16">Aug 16</a><a href="#history/august-17" data-date-link="august-17">Aug 17</a><a href="#history/august-18" data-date-link="august-18">Aug 18</a><a href="#history/august-18-closing" data-date-link="august-18-closing">Aug 18 · Closing</a><a href="#history/august-19" data-date-link="august-19">Aug 19</a><a href="#history/august-21" data-date-link="august-21">Aug 21</a></nav><section class="day" id="history-index" data-history-index><h2>August 2026</h2><table><thead><tr><th>Date</th><th>Focus</th></tr></thead><tbody><tr><td><a href="#history/august-16">Aug 16</a></td><td>Restart, past tense, listening and speaking</td></tr><tr><td><a href="#history/august-17">Aug 17</a></td><td>Recall, time expressions and future tense</td></tr><tr><td><a href="#history/august-18">Aug 18</a></td><td>Recall and recurring errors</td></tr><tr><td><a href="#history/august-18-closing">Aug 18 · Closing</a></td><td>Speaking about family</td></tr><tr><td><a href="#history/august-19">Aug 19</a></td><td>Speaking, past and future</td></tr><tr><td><a href="#history/august-21">Aug 21</a></td><td>Numbers and verb constructions</td></tr></tbody></table></section>
-<section id="august-16" class="day" data-date-entry="august-16" hidden>
-<h2>Day 1 — August 16, 2026</h2>
-<div class="meta">Focus: restart after a break • passé composé • listening • connectors • speaking</div>
-<h3>1. Baseline writing — key corrections</h3>
-<table>
-<thead><tr><th>What I said</th><th>Better French</th><th>Meaning / pattern</th></tr></thead>
-<tbody>
-<tr><td>Je [feel] que [knowing] Francais m'aide...</td><td class="fr">Je pense que connaître le français m’aidera à m’installer au Canada.</td><td>I think knowing French will help me settle in Canada.</td></tr>
-<tr><td>c'est un langue tres bon</td><td class="fr">c’est une très belle langue</td><td><em>langue</em> is feminine; <em>belle</em> sounds natural here.</td></tr>
-<tr><td>Je suis apprendre le francais...</td><td class="fr">J’ai appris le français...</td><td>Past action → passé composé.</td></tr>
-<tr><td>Je [took] a longue [break]</td><td class="fr">J’ai fait une longue pause.</td><td><em>faire une pause</em> = take a break.</td></tr>
-<tr><td>vivre et travailler dans le Canada</td><td class="fr">vivre et travailler au Canada</td><td>Use <em>au Canada</em>.</td></tr>
-<tr><td>Mes parents ma visite...</td><td class="fr">Mes parents m’ont rendu visite...</td><td><em>rendre visite à quelqu’un</em> = visit someone.</td></tr>
-<tr><td>nous [spent] beaucoup de qualite time...</td><td class="fr">nous avons passé beaucoup de temps ensemble</td><td><em>passer du temps</em> = spend time.</td></tr>
-</tbody>
-</table>
-<h3>2. Passé composé patterns</h3>
-<div class="note">
-<strong>Most verbs:</strong> avoir + past participle<br/>
-<span class="fr">Nous avons mangé. Nous avons regardé. Nous avons parlé.</span><br/><br/>
-<strong>Aller:</strong> être + allé<br/>
-<span class="fr">Nous sommes allés voir un match de baseball.</span>
-</div>
-<div>
-<span class="pill">manger → mangé</span>
-<span class="pill">regarder → regardé</span>
-<span class="pill">passer → passé</span>
-<span class="pill">faire → fait</span>
-<span class="pill">boire → bu</span>
-<span class="pill">aller → allé</span>
-<span class="pill">acheter → acheté</span>
-<span class="pill">parler → parlé</span>
-</div>
-<h3>3. Sentences practiced</h3>
-<table>
-<thead><tr><th>English</th><th>Correct French</th></tr></thead>
-<tbody>
-<tr><td>We spent a lot of time together.</td><td class="fr">Nous avons passé beaucoup de temps ensemble.</td></tr>
-<tr><td>We drank a lot of coffee.</td><td class="fr">Nous avons bu beaucoup de café.</td></tr>
-<tr><td>We went on many walks.</td><td class="fr">Nous avons fait beaucoup de promenades.</td></tr>
-<tr><td>We watched a baseball game.</td><td class="fr">Nous avons regardé un match de baseball.</td></tr>
-<tr><td>I bought shoes for my parents.</td><td class="fr">J’ai acheté des chaussures pour mes parents.</td></tr>
-</tbody>
-</table>
-<h3>4. Listening — useful phrases</h3>
-<div>
-<span class="pill">un quartier = a neighborhood</span>
-<span class="pill">pendant trois ans = for three years</span>
-<span class="pill">les passants = passersby</span>
-<span class="pill">ça s’est gentrifié = it became gentrified</span>
-<span class="pill">une rue commerçante = a shopping street</span>
-<span class="pill">j’en fais partie = I’m part of it</span>
-<span class="pill">c’est très vivant = it’s very lively</span>
-<span class="pill">moins qu’ailleurs = less/fewer than elsewhere</span>
-<span class="pill">une vie de quartier = neighborhood feel</span>
-</div>
-<h3>5. Connectors for speaking</h3>
-<table>
-<thead><tr><th>French</th><th>English</th></tr></thead>
-<tbody>
-<tr><td class="fr">D’abord</td><td>First</td></tr>
-<tr><td class="fr">Ensuite</td><td>Then / next</td></tr>
-<tr><td class="fr">Après ça</td><td>After that</td></tr>
-<tr><td class="fr">Mais surtout</td><td>But above all / mostly</td></tr>
-<tr><td class="fr">Parce que</td><td>Because</td></tr>
-<tr><td class="fr">Donc</td><td>So</td></tr>
-<tr><td class="fr">Finalement</td><td>Finally</td></tr>
-<tr><td class="fr">Pendant que...</td><td>While...</td></tr>
-<tr><td class="fr">Quand...</td><td>When...</td></tr>
-</tbody>
-</table>
-<h3>6. Time expressions</h3>
-<div class="note">
-<p><strong>depuis</strong> → action still continuing<br/><span class="fr">J’apprends le français depuis septembre 2025.</span></p>
-<p><strong>pendant</strong> → finished duration<br/><span class="fr">J’ai étudié le français pendant un an.</span></p>
-<p><strong>il y a</strong> → ago<br/>
-<span class="fr">J’ai commencé à apprendre le français il y a un an.</span><br/>
-<strong>Key rule:</strong> <em>Il y a + duration</em> points to a completed event in the past, so the action normally needs to be expressed as a completed past action (often in the passé composé).<br/>
-<span class="fr">J’ai commencé à apprendre le français il y a un an.</span> = I started learning French one year ago.<br/>
-<span class="small">Not: “Il y a un an, j’étudie le français” when you mean “I started one year ago.”</span>
-</p>
-<p><strong>ça fait... que</strong> → have been doing something for...<br/><span class="fr">Ça fait un an que j’apprends le français.</span></p>
-</div>
-<h3>7. Final speaking exercise — corrected version</h3>
+<div aria-labelledby="speaking-tab" class="tab-panel" hidden id="speaking-panel" role="tabpanel"><div class="wrap"><header><h1>Speaking Practice</h1></header><section class="day" id="august-16"><h2>Les vacances en famille</h2>
 <p class="fr">
       Ma famille, ma mère et mon père, m’ont rendu visite cet été depuis la Malaisie.
       C’était très sympa. C’était la première fois qu’ils me rendaient visite en été.
@@ -2648,55 +2673,20 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
       J’espère qu’ils me rendront visite dans trois mois.
       J’espère que nous ferons beaucoup de choses pendant leur prochaine visite.
     </p>
-<h3>8. Patterns to remember tomorrow</h3>
-<ul>
-<li><span class="fr">rendre visite à quelqu’un</span> — to visit someone</li>
-<li><span class="fr">passer du temps avec quelqu’un</span> — to spend time with someone</li>
-<li><span class="fr">aller voir...</span> — to go see...</li>
-<li><span class="fr">faire une promenade / faire une randonnée</span></li>
-<li><span class="fr">Nous avons tous...</span> — We all...</li>
-<li><span class="fr">J’espère que + future</span> — I hope that...</li>
-<li><span class="fr">en été / en hiver / en automne</span></li>
-</ul>
-<h3>9. Tomorrow’s 10-minute review</h3>
-<ol>
-<li>Say 5 sentences in passé composé without notes.</li>
-<li>Use <em>depuis</em>, <em>pendant</em>, and <em>il y a</em> once each.</li>
-<li>Speak for 2 minutes using <em>d’abord</em>, <em>ensuite</em>, <em>mais surtout</em>, and <em>donc</em>.</li>
-</ol>
-<p class="small">Day 1 goal: restart French, reactivate old knowledge, and establish a daily rhythm.</p>
-</section>
-<section id="august-17" class="day" data-date-entry="august-17" hidden>
-<h2>Day 2 — August 17, 2026</h2>
-<div class="meta">Focus: recall from Day 1 • reinforcing time expressions • future tense</div>
-<h3>1. Important recall correction</h3>
-<div class="note">
-<strong>Il y a needs a completed past action when you mean “ago.”</strong><br/><br/>
-<span class="fr">J’ai commencé à apprendre le français il y a un an.</span><br/>
-      = I started learning French one year ago.<br/><br/>
-<strong>Why:</strong> <em>il y a un an</em> means <em>one year ago</em>, so it points back to a completed event in the past. That is why <em>j’ai commencé</em> works here.
-    </div>
-<p class="small">This rule is consolidated in <a href="#duration">Time &amp; Duration</a>.</p>
-<div class="note">
-<strong>Why “me rendront visite”?</strong><br/><br/>
-<span class="fr">Mes parents me rendront visite.</span> = My parents will visit me.<br/>
-<strong>rendre visite à quelqu’un</strong> = to visit someone. It is not reflexive.<br/>
-<span class="fr">Mes parents rendront visite à Aftab.</span> → <span class="fr">Mes parents me rendront visite.</span>
-</div>
-<div class="note">
-<strong>pouvoir / vouloir / devoir</strong><br/><br/>
-<span class="fr">pouvoir</span> = can / to be able to → <span class="fr">je pourrai</span> = I will be able to<br/>
-<span class="fr">vouloir</span> = to want → <span class="fr">je voudrai</span> = I will want<br/>
-<span class="fr">devoir</span> = must / to have to → <span class="fr">je devrai</span> = I will have to
-    </div>
-<div class="note">
-<strong>Future form reminder</strong><br/><br/>
-      If two future actions are joined, both verbs normally need the future form:<br/>
-<span class="fr">Je vivrai et travaillerai au Canada.</span><br/><br/>
-      Before a vowel, <span class="fr">je</span> contracts to <span class="fr">j’</span>:<br/>
-<span class="fr">J’étudierai</span>, not <span class="fr">Je étudierai</span>.
-    </div>
-<h3>Speaking — Ma semaine idéale</h3>
+<h3>Corrections de la rédaction</h3>
+<table>
+<thead><tr><th>What I said</th><th>Better French</th><th>Meaning / pattern</th></tr></thead>
+<tbody>
+<tr><td>Je [feel] que [knowing] Francais m'aide...</td><td class="fr">Je pense que connaître le français m’aidera à m’installer au Canada.</td><td>I think knowing French will help me settle in Canada.</td></tr>
+<tr><td>c'est un langue tres bon</td><td class="fr">c’est une très belle langue</td><td><em>langue</em> is feminine; <em>belle</em> sounds natural here.</td></tr>
+<tr><td>Je suis apprendre le francais...</td><td class="fr">J’ai appris le français...</td><td>Past action → passé composé.</td></tr>
+<tr><td>Je [took] a longue [break]</td><td class="fr">J’ai fait une longue pause.</td><td><em>faire une pause</em> = take a break.</td></tr>
+<tr><td>vivre et travailler dans le Canada</td><td class="fr">vivre et travailler au Canada</td><td>Use <em>au Canada</em>.</td></tr>
+<tr><td>Mes parents ma visite...</td><td class="fr">Mes parents m’ont rendu visite...</td><td><em>rendre visite à quelqu’un</em> = visit someone.</td></tr>
+<tr><td>nous [spent] beaucoup de qualite time...</td><td class="fr">nous avons passé beaucoup de temps ensemble</td><td><em>passer du temps</em> = spend time.</td></tr>
+</tbody>
+</table>
+</section><section class="day" id="august-17"><h2>Ma semaine idéale</h2>
 <table>
 <thead><tr><th>What I said</th><th>Better French</th><th>Key point</th></tr></thead>
 <tbody>
@@ -2718,33 +2708,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <span class="fr">Vendredi, je me coucherai tôt. Samedi, je me réveillerai tôt et j’irai à South Lake Union pour mon cours à l’Alliance Française. Après, j’irai à Flow Fitness pour faire du sport. Ensuite, je ferai une promenade à South Lake Union et je rentrerai tôt à la maison.</span><br/><br/>
 <span class="fr">Dimanche, j’aurai mon cours d’italki avec Rehabe. J’aurai aussi ma séance de coaching avec Sona. Ensuite, je me préparerai pour la semaine suivante.</span>
 </div>
-<div class="orange-note">
-<strong>8. Futur proche vs. futur simple — keep the tense consistent when practicing future narration</strong><br/><br/>
-      Both are valid, but for tonight’s futur simple practice, prefer:<br/>
-<span class="fr">j’irai</span> instead of <span class="fr">je vais aller</span><br/>
-<span class="fr">j’étudierai</span> instead of <span class="fr">je vais étudier</span><br/>
-<span class="fr">je me coucherai</span> instead of <span class="fr">je vais me coucher</span>
-</div>
-</section>
-<section id="august-18" class="day" data-date-entry="august-18" hidden>
-<h2>Day 3 — August 18, 2026</h2>
-<div class="meta">Focus: recall • identifying recurring production errors • object pronouns next</div>
-<h3>Recall corrections</h3>
-<table>
-<thead><tr><th>What I said</th><th>Better French</th><th>Pattern</th></tr></thead>
-<tbody>
-<tr><td>Je etudierai le francais tous les jours</td><td class="fr">J’étudierai le français tous les jours.</td><td>je + vowel → j’</td></tr>
-<tr><td>J'irai a l'alliance francaise a Septembre</td><td class="fr">J’irai à l’Alliance Française en septembre.</td><td>à + place; en + month</td></tr>
-<tr><td>J'ai etudie le francais pendant un an</td><td class="fr">J’ai commencé à apprendre le français il y a un an.</td><td>“ago” → il y a + completed past event</td></tr>
-<tr><td>Je vais aller au bureau</td><td class="fr">Je vais au bureau.</td><td>For “I am going to the office,” simple aller is enough.</td></tr>
-<tr><td>Je pourrai parler mieux au francais</td><td class="fr">Je pourrai mieux parler français.</td><td>No “au” before français after parler.</td></tr>
-<tr><td>Nous sommes alles un match de baseball</td><td class="fr">Nous sommes allés voir un match de baseball.</td><td>aller voir + something</td></tr>
-<tr><td>J'espere que mes parents me rendront visite encore</td><td class="fr">J’espère que mes parents me rendront encore visite.</td><td>More natural position of encore.</td></tr>
-</tbody>
-</table>
-</section>
-<section id="august-18-closing" class="day" data-date-entry="august-18-closing" hidden><h2>Day 3 — August 18, 2026 — Closing</h2>
-<h3>Final speaking — Les personnes importantes dans ma vie</h3>
+</section><section class="day" id="august-18-closing"><h2>Les personnes importantes dans ma vie</h2>
 <div class="note">
 <strong>What I said</strong><br/><br/>
 <span class="fr">Les personnes importantes dans ma vie sont mes parents. Ma mère et mon père vivent en Malaisie. Ma mère s'occupe de la maison et mon père étudie dans l'université Malaya, en Malaisie, depuis six mois. Je leur téléphone tous les jours et nous parlons tous les jours. Je les vois chaque année. Ils me visitent le mois dernier, cet été. J'aime beaucoup de passer du temps avec eux. J'espère qu'ils me rendent visite dans trois ou quatre mois en novembre.</span>
@@ -2762,105 +2726,14 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
 <tr><td>J'espère qu'ils me rendent visite...</td><td class="fr">J’espère qu’ils me rendront visite...</td><td>Future event after <em>j’espère que</em> → futur simple.</td></tr>
 </tbody>
 </table>
-<div class="orange-note">
-<strong>9. aimer + infinitive — no “de”</strong><br/><br/>
-<span class="fr">J’aime passer du temps avec eux.</span> ✅<br/>
-<span class="fr">J’aime de passer du temps avec eux.</span> ❌
-    </div>
-<div class="red-note">
-<strong>7. j’espère que + futur simple</strong><br/><br/>
-      This pattern appeared again in spontaneous speech:<br/>
-<span class="fr">J’espère qu’ils me rendront visite.</span> ✅<br/>
-<span class="fr">J’espère qu’ils me rendent visite.</span> ❌ when talking about a future visit.
-    </div>
-<h3>Morning pickup</h3>
-<ol>
-<li>5-minute recall of today’s red/orange patterns.</li>
-<li>5 direct vs. indirect pronoun examples.</li>
-<li>5 futur simple sentences.</li>
-<li>One short 2-minute speaking exercise.</li>
-</ol>
-</section>
-<section id="august-19" class="day" data-date-entry="august-19" hidden>
-<h2>Day 4 — August 19, 2026 — Morning</h2>
-<div class="meta">15-minute retrieval session • past vs future • time expressions • spontaneous speaking</div>
-<h3>Speaking — Ce que je ferai aujourd’hui</h3>
+</section><section class="day" id="august-19"><h2>Ce que je ferai aujourd’hui</h2>
 <div class="note">
 <strong>Corrected version</strong><br/><br/>
 <span class="fr">Aujourd’hui, c’est mercredi. Ce matin, je suis allé à la salle de sport pour faire une courte séance. Après, je suis rentré chez moi. Ensuite, j’ai pratiqué le français pendant quinze minutes.</span><br/><br/>
 <span class="fr">Après, je commencerai à travailler. Je travaillerai chez moi pendant une demi-heure, puis j’irai au bureau. Aujourd’hui, j’ai fait une présentation pour mon équipe pendant la réunion de la SAS Dev Team.</span><br/><br/>
 <span class="fr">J’aurai aussi une réunion avec Reed pour notre entretien individuel. Après, je travaillerai jusqu’à 19 heures. Ensuite, j’étudierai le français et je rentrerai chez moi. Voilà, c’est mon plan pour aujourd’hui.</span>
 </div>
-<h3>Useful words and phrases learned</h3>
-<table>
-<thead><tr><th>French</th><th>English</th><th>Note</th></tr></thead>
-<tbody>
-<tr><td class="fr">ce matin</td><td>this morning</td><td>Useful time marker for daily narration.</td></tr>
-<tr><td class="fr">pratiquer le français</td><td>to practice French</td><td><span class="fr">J’ai pratiqué le français pendant quinze minutes.</span></td></tr>
-<tr><td class="fr">rentrer chez moi</td><td>to return / go back home</td><td>Natural French for “come/go back home.”</td></tr>
-<tr><td class="fr">une demi-heure</td><td>half an hour</td><td><span class="fr">pendant une demi-heure</span></td></tr><tr><td class="fr">jusqu’à 19 heures</td><td>until 7 p.m.</td><td><strong>jusqu’à</strong> = until/up to.</td></tr>
-<tr><td class="fr">Voilà.</td><td>There you go / That’s it.</td><td>Natural way to wrap up an explanation or plan.</td></tr>
-</tbody>
-</table>
-<h3>Past vs future with rentrer</h3>
-<div class="note">
-<span class="fr">Je suis rentré chez moi.</span> = I came/went back home.<br/>
-<span class="fr">Je rentrerai chez moi.</span> = I will come/go back home.<br/><br/>
-<strong>Important:</strong> <em>rentrer</em> can use <strong>être</strong> in the passé composé when used for returning home/place:<br/>
-<span class="fr">Je suis rentré chez moi.</span>
-</div>
-</section>
-<section id="august-21" class="day" data-date-entry="august-21" hidden>
-<h2>Day 5 — August 21, 2026</h2>
-<div class="meta">Automaticity • numbers • à vs de vs no preposition</div>
-<h3>Verb patterns: à / de / no preposition</h3>
-<div class="note">
-<strong>Main idea:</strong> there is some logic, but these are best learned as <strong>verb chunks</strong>.
-      Do not memorize only the verb; memorize the construction that follows it.<br/><br/>
-<strong>à</strong><br/>
-<span class="fr">commencer à + infinitif</span> → start doing<br/>
-<span class="fr">parler à + personne</span> → speak to someone<br/>
-<span class="fr">aller à + lieu</span> → go to a place<br/><br/>
-<strong>de</strong><br/>
-<span class="fr">arrêter de + infinitif</span> → stop doing<br/>
-<span class="fr">essayer de + infinitif</span> → try to do<br/>
-<span class="fr">avoir besoin de + nom</span> → need something<br/><br/>
-<strong>No preposition</strong><br/>
-<span class="fr">aimer + infinitif</span> → like doing<br/>
-<span class="fr">vouloir + infinitif</span> → want to do<br/>
-<span class="fr">pouvoir + infinitif</span> → be able to do<br/><br/>
-
-      Best learning method: learn chunks such as
-      <span class="fr">commencer à travailler</span>,
-      <span class="fr">essayer de pratiquer</span>,
-      <span class="fr">vouloir apprendre</span>.
-    </div>
-<h3>Practice results</h3>
-<table>
-<thead><tr><th>Sentence</th><th>Correct pattern</th></tr></thead>
-<tbody>
-<tr><td>Je commence ___ travailler.</td><td class="fr">Je commence à travailler.</td></tr>
-<tr><td>J’aime ___ apprendre le français.</td><td class="fr">J’aime apprendre le français.</td></tr>
-<tr><td>Je parle ___ ma mère.</td><td class="fr">Je parle à ma mère.</td></tr>
-<tr><td>J’arrête ___ travailler.</td><td class="fr">J’arrête de travailler.</td></tr>
-<tr><td>Je veux ___ améliorer mon français.</td><td class="fr">Je veux améliorer mon français.</td></tr>
-<tr><td>J’ai besoin ___ temps.</td><td class="fr">J’ai besoin de temps.</td></tr>
-<tr><td>Je vais ___ l’Alliance Française.</td><td class="fr">Je vais à l’Alliance Française.</td></tr>
-<tr><td>J’essaie ___ pratiquer tous les jours.</td><td class="fr">J’essaie de pratiquer tous les jours.</td></tr>
-</tbody>
-</table>
-<div class="orange-note">
-<strong>13. vouloir + infinitif — no preposition</strong><br/><br/>
-<span class="fr">Je veux améliorer mon français.</span> ✅<br/>
-      Not <span class="fr">Je veux d’améliorer...</span>
-</div>
-<div class="orange-note">
-<strong>14. essayer de + infinitif</strong><br/><br/>
-<span class="fr">J’essaie de pratiquer tous les jours.</span> ✅<br/>
-      Learn <strong>essayer de</strong> as one chunk.
-    </div>
-</section>
-<section class="day" data-history-index><h2>Later study milestones</h2><p>September past-tense restart: <a href="#imparfait/restart-sep-13">past-tense reference</a>.</p><p>October class exercises: <a href="#pronouns/imperative-pronouns-oct2">imperative + pronouns</a> and <a href="#negation/negation-exercise-9-oct14">negation exercise</a>.</p><p>December speaking opportunities and Rehabe class learnings: <a href="#opportunities">Revision · Opportunities</a> and <a href="#phrases/connecteurs-speaking">tennis conversation</a>.</p><p class="small">These are links to the existing materials, not newly invented daily entries.</p></section></div></div>
+</section><p><a href="#phrases/connecteurs-speaking">Le tennis et la salle de sport — connecteurs et argumentation</a></p></div></div>
 <script>
 (function() {
   const tabs = {
@@ -2868,7 +2741,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     "reinforcement": [document.getElementById('reinforcement-tab'), document.getElementById('reinforcement-panel')],
     "opportunities": [document.getElementById('opportunities-tab'), document.getElementById('opportunities-panel')],
     "errors": [document.getElementById('errors-tab'), document.getElementById('errors-panel')],
-    "history": [document.getElementById('history-tab'), document.getElementById('history-panel')],
+    "speaking": [document.getElementById('speaking-tab'), document.getElementById('speaking-panel')],
     "questions": [document.getElementById('questions-tab'), document.getElementById('questions-panel')],
     "relative-pronouns": [document.getElementById('relative-pronouns-tab'), document.getElementById('relative-pronouns-panel')],
     "adjectives": [document.getElementById('adjectives-tab'), document.getElementById('adjectives-panel')],
@@ -2914,27 +2787,14 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     if (found) return { key: found[0], target };
     if (known(key)) return { key, target: null };
     if (key === 'foundations') return { key: 'journal', target: null };
+    if (key === 'history') return { key: 'speaking', target: null };
     if (key === 'things-to-reinforce-dec13') return { key: 'opportunities', target: document.getElementById('things-to-reinforce-tab-dec13') };
     if (Object.prototype.hasOwnProperty.call(aliases, hash)) return { key: aliases[hash], target: null };
     return { key: 'journal', target: null };
   }
-  function selectDate(key, target) {
-    if (key !== 'history' && key !== 'opportunities') return;
-    const panel = tabs[key][1];
-    const entry = target && target.closest('[data-date-entry]');
-    const choice = entry ? entry.dataset.dateEntry : key === 'opportunities' ? 'opportunities-dec20' : '';
-    panel.querySelectorAll('[data-date-entry]').forEach(el => el.hidden = el.dataset.dateEntry !== choice);
-    panel.querySelectorAll('[data-history-index]').forEach(el => el.hidden = !!choice);
-    panel.querySelectorAll('[data-history-nav]').forEach(el => el.hidden = !choice);
-    panel.querySelectorAll('[data-date-link]').forEach(link => {
-      if (link.dataset.dateLink === choice) link.setAttribute('aria-current','page');
-      else link.removeAttribute('aria-current');
-    });
-  }
   function applyRoute(scrollTop) {
     const { key, target } = route();
     show(key);
-    selectDate(key,target);
     if (target && tabs[key][1].contains(target)) {
       for (let p = target; p && p !== tabs[key][1]; p = p.parentElement) {
         if (p.tagName === 'DETAILS') p.open = true;
@@ -2953,7 +2813,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
   window.addEventListener('hashchange', () => applyRoute(true));
 
   // Reusable section index. Existing explicit IDs remain stable.
-  const searchIndex = [{"label":"Conjugation","key":"conjugation","sub":"","keywords":"passé composé, imparfait, present, future, conditionnel, vouloir pouvoir devoir, auxiliary, irregular Choose the tense naturally and conjugate common verbs."},{"label":"People & object pronouns","key":"pronouns","sub":"","keywords":"COD COI tonique reflexive pronominal imperative me te se lui leur Use direct, indirect, tonic and reflexive forms without translating."},{"label":"Y & EN","key":"yen","sub":"","keywords":"place à de thing quantity country en Belgique negation placement Place Y and EN correctly with compound tenses and negation."},{"label":"Special constructions","key":"exceptions","sub":"","keywords":"penser à de manquer à tenir à s’intéresser Recognize verbs that retain à and reverse the subject with manquer."},{"label":"Negation","key":"negation","sub":"","keywords":"pas jamais plus rien personne aucun ni que pas encore Choose and place negative expressions automatically."},{"label":"Time & duration","key":"duration","sub":"","keywords":"depuis pendant il y a ça fait jusqu’à ago Describe when, duration and ongoing activity."},{"label":"Verb patterns","key":"verb-infinitive","sub":"","keywords":"commencer à décider de réfléchir à passer du temps à infinitif pour Recall the required preposition and use infinitives correctly."},{"label":"Comparisons","key":"comparisons","sub":"","keywords":"plus moins aussi autant meilleur mieux que de Compare qualities, quantities and actions; explain preferences."},{"label":"Sentence basics","key":"journal","sub":"","keywords":"questions qui que adjectives agreement possessives numbers days weekdays Use agreement, questions, numbers and basic sentence structure."},{"label":"Vocabulary","key":"verbs","sub":"","keywords":"nouns vocabulary verbs common words annuler vol volet Recall practical vocabulary in complete sentences."},{"label":"Speaking & connectors","key":"phrases","sub":"","keywords":"connecteurs d’abord ensuite puis enfin tennis sample passage opinions Speak for several minutes with clear sequencing and reasons."},{"label":"Listening","key":"listening","sub":"","keywords":"compréhension orale audio listening barriers voice Understand natural speech and retell what you heard."},{"label":"Common Nouns","key":"nouns","sub":"","keywords":"gender articles vol volet vocabulary"},{"label":"Common Phrases","key":"phrases","sub":"","keywords":"expressions weather everyday speaking"},{"label":"Connecteurs & tennis passage","key":"phrases","sub":"connecteurs-speaking","keywords":"d’abord ensuite puis enfin par contre donc"},{"label":"Needs Reinforcement","key":"reinforcement","sub":"reinforcement-history","keywords":"weakness mistakes review"},{"label":"Recurring Error Patterns","key":"errors","sub":"recurring-errors","keywords":"mistakes correction"},{"label":"🔀 Confusing verb pairs — verbs that look similar in English","key":"verbs","sub":"confusing-verb-pairs-dec12","keywords":" 🔀 Confusing verb pairs — verbs that look similar in English Added Dec 12, 2026 • Keep these contrasts separate when speaking Why this matters: English often uses one broad verb where French distinguishes between an intentional action and a result, or between talking generally and saying something specific. 1. dire vs parler Verb Main idea Typical structure Example dire to say / tell something sp"},{"label":"Movement verbs — similar meanings, useful contrasts","key":"verbs","sub":"movement-verb-contrasts","keywords":" Movement verbs — similar meanings, useful contrasts These verbs overlap a lot. Learn them in contrasts instead of as isolated vocabulary. Verb Core idea French example English venir to come Elle est venue chez moi. She came to my place. revenir to come back Elle est revenue hier. She came back yesterday. rentrer to go/come back home; return inside Je suis rentré chez moi. I went home / came back "},{"label":"Tense-building memory map","key":"conjugation","sub":"tense-memory-map","keywords":" 🔴 VERY IMPORTANT — Tense-building memory map Think of imparfait and futur simple as their own separate systems. Conditionnel is the hybrid: it borrows the stem from the future and the endings from the imparfait . Imparfait = nous-stem + imparfait endings ( -ais, -ais, -ait, -ions, -iez, -aient ) present nous form − -ons Futur simple = future stem + future endings ( -ai, -as, -a, -ons, -ez, -ont "},{"label":"RED — être + adjective vs passé composé","key":"imparfait","sub":"etre-adjective","keywords":" RED — être + adjective vs passé composé Important: J’étais fatigué is NOT passé composé. j’étais = I was → imparfait of être fatigué = tired → an adjective Je suis fatigué. = I am tired. J’étais fatigué. = I was tired. The tense is carried by suis → étais . The adjective fatigué describes the subject. But “fatiguer” is also a real verb: fatiguer = to tire / to make tired. Its passé composé uses a"},{"label":"Imparfait — être and avoir","key":"imparfait","sub":"imparfait-etre-avoir","keywords":" Imparfait — être and avoir Rule to remember: être is the major imparfait exception: use the stem ét- . avoir follows the normal rule: nous avons → av- + imparfait endings. Imparfait endings: -ais, -ais, -ait, -ions, -iez, -aient Être — imparfait French form English meaning French example English translation j’étais I was J’étais fatigué hier. I was tired yesterday. tu étais you were Tu étais très"},{"label":"RED — Imparfait decision flow: action vs state","key":"imparfait","sub":"imparfait-decision","keywords":" RED — Imparfait decision flow: action vs state Mental flow: 1. Action / process? → use ONE imparfait verb Je travaillais. = I was working. Elle étudiait. = She was studying. Nous mangions. = We were eating. Il pleuvait. = It was raining. 2. Description / adjective? → use être in the imparfait + adjective J’étais fatigué. = I was tired. Elle était occupée. = She was busy. Nous étions heureux. = We"},{"label":"September restart — past tense quick reference","key":"imparfait","sub":"restart-sep-13","keywords":" September restart — past tense quick reference Review after a short break • passé composé vs imparfait • auxiliary choice • reflexive verbs Passé composé vs imparfait — one-view table Use Passé composé Imparfait Main idea Completed event / what happened Background, ongoing action, habit, repeated state English clues did, finished, arrived, suddenly... was doing, used to, every day, usually... Exa"},{"label":"Special Verbs — One-View Reference","key":"conjugation","sub":"special-verbs","keywords":" Special Verbs — One-View Reference Vouloir • Pouvoir • Devoir • Être • Avoir Core meanings vouloir = to want pouvoir = can / to be able to devoir = must / to have to être = to be avoir = to have .special-sentence-wrap{overflow-x:auto} .special-sentence-table{width:100%;border-collapse:collapse;table-layout:fixed} .special-sentence-table th,.special-sentence-table td{vertical-align:top;text-align:"},{"label":"🟠 Imperative + pronouns — Oct 2","key":"pronouns","sub":"imperative-pronouns-oct2","keywords":" 🟠 Imperative + pronouns — Oct 2 From Exercise 10: giving advice and understanding vous in different roles. Imperative = command / advice form. French has only tu, nous, vous imperative forms, and the subject pronoun is omitted. Faire : Fais ! · Faisons ! · Faites ! Avoir (irregular): Aie ! · Ayons ! · Ayez ! Être (irregular): Sois ! · Soyons ! · Soyez ! Examples: Travaillez dur. = Work hard. · M"},{"label":"NAPP cheat code","key":"negation","sub":"nap-negative-passe-compose","keywords":" 🔴 VERY IMPORTANT — NAPP cheat code Negative passé composé: NAPP = Ne + Auxiliary + Pas + Past Participle J’ai fini. = I finished. Je n’ai pas fini. = I did not finish. Elle est arrivée. = She arrived. Elle n’est pas arrivée. = She did not arrive. Memory: NAPP = Ne + Auxiliary + Pas + Past Participle . ne ... pas wraps around the auxiliary , not around the past participle. "},{"label":"Negation — core negative words","key":"negation","sub":"past-negation-examples","keywords":" Negation — core negative words Meanings, placement and exceptions: La Négation . Earlier examples remain available for revision. Previous example sentences French English Je ne travaille pas aujourd’hui. I’m not working today. Je ne bois jamais de café. I never drink coffee. Je ne vis plus à Seattle. I don’t live in Seattle anymore. Je ne comprends rien. I understand nothing. Je ne connais person"},{"label":"Negation practice — Exercise 9","key":"negation","sub":"negation-exercise-9-oct14","keywords":" Negation practice — Exercise 9 Défi 2 • activities you no longer do, have never done, should do, or are advised to do Quick placement reminder: One conjugated verb: Je ne joue plus. Passé composé: Je n’ai jamais fait de ski. → ne + auxiliary + jamais + past participle Prompt Example answer Something you did for a long time, but do not do anymore J’ai joué au tennis pendant longtemps, mais je ne j"},{"label":"❓ Question framing — quick reference","key":"questions","sub":"question-framing","keywords":" ❓ Question framing — quick reference Use these patterns to build questions naturally and safely. 1) Yes / no questions Safest neutral pattern: Est-ce que + subject + verb ... ? French does not need a separate “have you” construction like English. In the passé composé, keep the normal statement and put est-ce que in front. Style French English Casual / spoken Tu as fini ton travail ? Have you fini"},{"label":"Quick grammar glossary","key":"grammar-terms","sub":"quick-grammar-glossary","keywords":" Quick grammar glossary Use this as a fast reference for the technical terms we keep using. Term What it means French example English Verb An action or state word. travailler, être, avoir to work, to be, to have Conjugation Changing a verb to match the subject and tense. je travaille → nous travaillons I work → we work Infinitive The dictionary/base form of a verb. travailler to work Past particip"},{"label":"Automaticity — French Numbers","key":"numbers-days","sub":"french-numbers","keywords":" Automaticity — French Numbers Memorization and fluency focus • number patterns from 1 to 100 Core number structure 1–10 un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix 11–16 are special forms to memorize onze, douze, treize, quatorze, quinze, seize 17–19 become logical again dix-sept, dix-huit, dix-neuf 20–69 follow a regular pattern 20 = vingt 30 = trente 40 = quarante 50 = cinquante 6"},{"label":"Relative pronouns — qui vs que","key":"relative-pronouns","sub":"relative-pronouns","keywords":" Relative pronouns — qui vs que Core rule qui = the person/thing does the action → subject que = the person/thing receives the action → object Memory: qui → subject · que → object English Correct French Note The man who works here is nice. L’homme qui travaille ici est gentil. qui because the man does the action travaille . The movie that I am watching is good. Le film que je regarde est bon. que "},{"label":"Questions — Core Question Words","key":"questions","sub":"question-words","keywords":" Questions — Core Question Words Core question words combien = how much / how many comment = how pourquoi = why où = where quand = when qui = who qu’est-ce que = what Useful spoken pattern: question word + subject + verb ? Où tu vis ? = Where do you live? Pourquoi tu étudies le français ? = Why are you learning French? Quand tu vas au Canada ? = When are you going to Canada? Comment tu pratiques l"},{"label":"Adjectives — vocabulary and agreement","key":"adjectives","sub":"adjective-agreement","keywords":" Adjectives — vocabulary and agreement Core idea: Adjectives describe a person or thing and usually agree with the noun in gender and number. Il est fatigué. = He is tired. Elle est fatiguée. = She is tired. English Masculine Feminine tired fatigué fatiguée busy occupé occupée happy / pleased content contente happy heureux heureuse kind / nice gentil gentille interesting intéressant intéressante i"},{"label":"Adjectives — plural agreement","key":"adjectives","sub":"adjective-plurals","keywords":" Adjectives — plural agreement Core pattern: Most adjectives add -s in the plural. masculine singular → masculine plural: occupé → occupés feminine singular → feminine plural: occupée → occupées Form Example Masculine singular Il est occupé. Feminine singular Elle est occupée. Masculine plural Ils sont occupés. Feminine plural Elles sont occupées. Useful irregular-looking plurals: heureux → heureu"},{"label":"Possessive adjectives","key":"possessives","sub":"possessive-adjectives","keywords":" Possessive adjectives Core forms: mon / ma / mes = my ton / ta / tes = your son / sa / ses = his / her notre / nos = our votre / vos = your leur / leurs = their Important rule: The possessive adjective agrees with the thing owned , not the owner. son frère = his brother / her brother sa sœur = his sister / her sister ses parents = his parents / her parents English French my brother mon frère my s"},{"label":"Adjective note — heureux","key":"adjectives","sub":"heureux","keywords":" Adjective note — heureux heureux = happy Masculine singular: heureux Masculine plural: heureux Feminine singular: heureuse Feminine plural: heureuses Memory pattern: heureux, heureux heureuse, heureuses French English Il est heureux. He is happy. Elle est heureuse. She is happy. Ils sont heureux. They are happy. Elles sont heureuses. They are happy. Ils étaient heureux. They were happy. "},{"label":"Possessives vs direct / indirect object pronouns","key":"possessives","sub":"possessive-object-pronoun-tables","keywords":" Possessives vs direct / indirect object pronouns Keep possessives and object pronouns in separate tables. Possessives change based on the noun that follows. Object pronouns replace a person or thing in the sentence. Possessive adjectives Meaning Masculine singular Feminine singular Plural my mon ma mes your ton ta tes his / her son sa ses our notre notre nos your votre votre vos their leur leur l"},{"label":"Avoir expressions — English “to be”, French “avoir”","key":"phrases","sub":"avoir-expressions","keywords":" Avoir expressions — English “to be”, French “avoir” Important: English often uses to be , but French uses a fixed avoir + expression chunk. avoir faim = to be hungry avoir soif = to be thirsty avoir peur = to be afraid avoir chaud = to be hot avoir froid = to be cold avoir sommeil = to be sleepy avoir raison = to be right avoir tort = to be wrong avoir X ans = to be X years old French English J’a"},{"label":"Exercise 12 — Giving advice to M. Kloss","key":"verb-infinitive","sub":"exercise-12-giving-advice-m-kloss","keywords":" Exercise 12 — Giving advice to M. Kloss Useful pattern: Je recommande à M. Kloss de + infinitif . For negative advice: de ne pas + infinitif . Je recommande à M. Kloss de se coucher plus tôt. — I recommend that Mr. Kloss go to bed earlier. Je recommande à M. Kloss de ne pas mettre son téléphone dans la machine à laver. — I recommend that he not put his phone in the washing machine. Je recommande "},{"label":"Day 1 — August 16, 2026","key":"history","sub":"august-16","keywords":" Day 1 — August 16, 2026 Focus: restart after a break • passé composé • listening • connectors • speaking 1. Baseline writing — key corrections What I said Better French Meaning / pattern Je [feel] que [knowing] Francais m'aide... Je pense que connaître le français m’aidera à m’installer au Canada. I think knowing French will help me settle in Canada. c'est un langue tres bon c’est une très belle "},{"label":"Day 2 — August 17, 2026","key":"history","sub":"august-17","keywords":" Day 2 — August 17, 2026 Focus: recall from Day 1 • reinforcing time expressions • future tense 1. Important recall correction Il y a needs a completed past action when you mean “ago.” J’ai commencé à apprendre le français il y a un an. = I started learning French one year ago. Why: il y a un an means one year ago , so it points back to a completed event in the past. That is why j’ai commencé work"},{"label":"Day 3 — August 18, 2026","key":"history","sub":"august-18","keywords":" Day 3 — August 18, 2026 Focus: recall • identifying recurring production errors • object pronouns next Recall corrections What I said Better French Pattern Je etudierai le francais tous les jours J’étudierai le français tous les jours. je + vowel → j’ J'irai a l'alliance francaise a Septembre J’irai à l’Alliance Française en septembre. à + place; en + month J'ai etudie le francais pendant un an J"},{"label":"Day 3 — August 18, 2026 — Closing","key":"history","sub":"august-18-closing","keywords":" Day 3 — August 18, 2026 — Closing Final speaking — Les personnes importantes dans ma vie What I said Les personnes importantes dans ma vie sont mes parents. Ma mère et mon père vivent en Malaisie. Ma mère s'occupe de la maison et mon père étudie dans l'université Malaya, en Malaisie, depuis six mois. Je leur téléphone tous les jours et nous parlons tous les jours. Je les vois chaque année. Ils me"},{"label":"Day 4 — August 19, 2026 — Morning","key":"history","sub":"august-19","keywords":" Day 4 — August 19, 2026 — Morning 15-minute retrieval session • past vs future • time expressions • spontaneous speaking Speaking — Ce que je ferai aujourd’hui Corrected version Aujourd’hui, c’est mercredi. Ce matin, je suis allé à la salle de sport pour faire une courte séance. Après, je suis rentré chez moi. Ensuite, j’ai pratiqué le français pendant quinze minutes. Après, je commencerai à trav"},{"label":"Day 5 — August 21, 2026","key":"history","sub":"august-21","keywords":" Day 5 — August 21, 2026 Automaticity • numbers • à vs de vs no preposition Verb patterns: à / de / no preposition Main idea: there is some logic, but these are best learned as verb chunks . Do not memorize only the verb; memorize the construction that follows it. à commencer à + infinitif → start doing parler à + personne → speak to someone aller à + lieu → go to a place de arrêter de + infinitif"},{"label":"Questions","key":"questions","sub":"","keywords":"est-ce que inversion question words"},{"label":"Relative Pronouns","key":"relative-pronouns","sub":"","keywords":"qui que"},{"label":"Adjectives","key":"adjectives","sub":"","keywords":"gender plural agreement heureux"},{"label":"Possessives","key":"possessives","sub":"","keywords":"mon ma mes son sa ses leur leurs"},{"label":"Numbers & Days","key":"numbers-days","sub":"","keywords":"weekday automaticity vingt trente"},{"label":"Grammar Terms","key":"grammar-terms","sub":"","keywords":"glossary grammar definitions"},{"label":"Passé Composé","key":"passe-compose","sub":"","keywords":"auxiliary past participle completed past"},{"label":"Imparfait","key":"imparfait","sub":"","keywords":"background habit past tense"},{"label":"Needs Reinforcement","key":"reinforcement","sub":"","keywords":"weakness revision mistakes"},{"label":"Recurring Errors","key":"errors","sub":"","keywords":"correction mistakes"}];
+  const searchIndex = [{"label":"Conjugation","key":"conjugation","sub":"","keywords":"passé composé, imparfait, present, future, conditionnel, vouloir pouvoir devoir, auxiliary, irregular Choose the tense naturally and conjugate common verbs."},{"label":"People & object pronouns","key":"pronouns","sub":"","keywords":"COD COI tonique reflexive pronominal imperative me te se lui leur Use direct, indirect, tonic and reflexive forms without translating."},{"label":"Y & EN","key":"yen","sub":"","keywords":"place à de thing quantity country en Belgique negation placement Place Y and EN correctly with compound tenses and negation."},{"label":"Special constructions","key":"exceptions","sub":"","keywords":"penser à de manquer à tenir à s’intéresser Recognize verbs that retain à and reverse the subject with manquer."},{"label":"Negation","key":"negation","sub":"","keywords":"pas jamais plus rien personne aucun ni que pas encore Choose and place negative expressions automatically."},{"label":"Time & duration","key":"duration","sub":"","keywords":"depuis pendant il y a ça fait jusqu’à ago Describe when, duration and ongoing activity."},{"label":"Verb patterns","key":"verb-infinitive","sub":"","keywords":"commencer à décider de réfléchir à passer du temps à infinitif pour Recall the required preposition and use infinitives correctly."},{"label":"Comparisons","key":"comparisons","sub":"","keywords":"plus moins aussi autant meilleur mieux que de Compare qualities, quantities and actions; explain preferences."},{"label":"Sentence basics","key":"journal","sub":"","keywords":"questions qui que adjectives agreement possessives numbers days weekdays Use agreement, questions, numbers and basic sentence structure."},{"label":"Vocabulary","key":"verbs","sub":"","keywords":"nouns vocabulary verbs common words annuler vol volet Recall practical vocabulary in complete sentences."},{"label":"Speaking & connectors","key":"phrases","sub":"","keywords":"connecteurs d’abord ensuite puis enfin tennis sample passage opinions Speak for several minutes with clear sequencing and reasons."},{"label":"Listening","key":"listening","sub":"","keywords":"compréhension orale audio listening barriers voice Understand natural speech and retell what you heard."},{"label":"Common Nouns","key":"nouns","sub":"","keywords":"gender articles vol volet vocabulary"},{"label":"Common Phrases","key":"phrases","sub":"","keywords":"expressions weather everyday speaking"},{"label":"Connecteurs & tennis passage","key":"phrases","sub":"connecteurs-speaking","keywords":"d’abord ensuite puis enfin par contre donc"},{"label":"Needs Reinforcement","key":"reinforcement","sub":"reinforcement-history","keywords":"weakness mistakes review"},{"label":"Recurring Error Patterns","key":"errors","sub":"recurring-errors","keywords":"mistakes correction"},{"label":"🔀 Confusing verb pairs — verbs that look similar in English","key":"verbs","sub":"confusing-verb-pairs-dec12","keywords":" 🔀 Confusing verb pairs — verbs that look similar in English Added Dec 12, 2026 • Keep these contrasts separate when speaking Why this matters: English often uses one broad verb where French distinguishes between an intentional action and a result, or between talking generally and saying something specific. 1. dire vs parler Verb Main idea Typical structure Example dire to say / tell something sp"},{"label":"Movement verbs — similar meanings, useful contrasts","key":"verbs","sub":"movement-verb-contrasts","keywords":" Movement verbs — similar meanings, useful contrasts These verbs overlap a lot. Learn them in contrasts instead of as isolated vocabulary. Verb Core idea French example English venir to come Elle est venue chez moi. She came to my place. revenir to come back Elle est revenue hier. She came back yesterday. rentrer to go/come back home; return inside Je suis rentré chez moi. I went home / came back "},{"label":"Tense-building memory map","key":"conjugation","sub":"tense-memory-map","keywords":" 🔴 VERY IMPORTANT — Tense-building memory map Think of imparfait and futur simple as their own separate systems. Conditionnel is the hybrid: it borrows the stem from the future and the endings from the imparfait . Imparfait = nous-stem + imparfait endings ( -ais, -ais, -ait, -ions, -iez, -aient ) present nous form − -ons Futur simple = future stem + future endings ( -ai, -as, -a, -ons, -ez, -ont "},{"label":"RED — être + adjective vs passé composé","key":"imparfait","sub":"etre-adjective","keywords":" RED — être + adjective vs passé composé Important: J’étais fatigué is NOT passé composé. j’étais = I was → imparfait of être fatigué = tired → an adjective Je suis fatigué. = I am tired. J’étais fatigué. = I was tired. The tense is carried by suis → étais . The adjective fatigué describes the subject. But “fatiguer” is also a real verb: fatiguer = to tire / to make tired. Its passé composé uses a"},{"label":"Imparfait — être and avoir","key":"imparfait","sub":"imparfait-etre-avoir","keywords":" Imparfait — être and avoir Rule to remember: être is the major imparfait exception: use the stem ét- . avoir follows the normal rule: nous avons → av- + imparfait endings. Imparfait endings: -ais, -ais, -ait, -ions, -iez, -aient Être — imparfait French form English meaning French example English translation j’étais I was J’étais fatigué hier. I was tired yesterday. tu étais you were Tu étais très"},{"label":"RED — Imparfait decision flow: action vs state","key":"imparfait","sub":"imparfait-decision","keywords":" RED — Imparfait decision flow: action vs state Mental flow: 1. Action / process? → use ONE imparfait verb Je travaillais. = I was working. Elle étudiait. = She was studying. Nous mangions. = We were eating. Il pleuvait. = It was raining. 2. Description / adjective? → use être in the imparfait + adjective J’étais fatigué. = I was tired. Elle était occupée. = She was busy. Nous étions heureux. = We"},{"label":"September restart — past tense quick reference","key":"imparfait","sub":"restart-sep-13","keywords":" September restart — past tense quick reference Review after a short break • passé composé vs imparfait • auxiliary choice • reflexive verbs Passé composé vs imparfait — one-view table Use Passé composé Imparfait Main idea Completed event / what happened Background, ongoing action, habit, repeated state English clues did, finished, arrived, suddenly... was doing, used to, every day, usually... Exa"},{"label":"Special Verbs — One-View Reference","key":"conjugation","sub":"special-verbs","keywords":" Special Verbs — One-View Reference Vouloir • Pouvoir • Devoir • Être • Avoir Core meanings vouloir = to want pouvoir = can / to be able to devoir = must / to have to être = to be avoir = to have .special-sentence-wrap{overflow-x:auto} .special-sentence-table{width:100%;border-collapse:collapse;table-layout:fixed} .special-sentence-table th,.special-sentence-table td{vertical-align:top;text-align:"},{"label":"🟠 Imperative + pronouns — Oct 2","key":"pronouns","sub":"imperative-pronouns-oct2","keywords":" 🟠 Imperative + pronouns — Oct 2 From Exercise 10: giving advice and understanding vous in different roles. Imperative = command / advice form. French has only tu, nous, vous imperative forms, and the subject pronoun is omitted. Faire : Fais ! · Faisons ! · Faites ! Avoir (irregular): Aie ! · Ayons ! · Ayez ! Être (irregular): Sois ! · Soyons ! · Soyez ! Examples: Travaillez dur. = Work hard. · M"},{"label":"NAPP cheat code","key":"negation","sub":"nap-negative-passe-compose","keywords":" 🔴 VERY IMPORTANT — NAPP cheat code Negative passé composé: NAPP = Ne + Auxiliary + Pas + Past Participle J’ai fini. = I finished. Je n’ai pas fini. = I did not finish. Elle est arrivée. = She arrived. Elle n’est pas arrivée. = She did not arrive. Memory: NAPP = Ne + Auxiliary + Pas + Past Participle . ne ... pas wraps around the auxiliary , not around the past participle. "},{"label":"Negation — core negative words","key":"negation","sub":"past-negation-examples","keywords":" Negation — core negative words Meanings, placement and exceptions: La Négation . Earlier examples remain available for revision. Previous example sentences French English Je ne travaille pas aujourd’hui. I’m not working today. Je ne bois jamais de café. I never drink coffee. Je ne vis plus à Seattle. I don’t live in Seattle anymore. Je ne comprends rien. I understand nothing. Je ne connais person"},{"label":"Negation practice — Exercise 9","key":"negation","sub":"negation-exercise-9-oct14","keywords":" Negation practice — Exercise 9 Défi 2 • activities you no longer do, have never done, should do, or are advised to do Quick placement reminder: One conjugated verb: Je ne joue plus. Passé composé: Je n’ai jamais fait de ski. → ne + auxiliary + jamais + past participle Prompt Example answer Something you did for a long time, but do not do anymore J’ai joué au tennis pendant longtemps, mais je ne j"},{"label":"❓ Question framing — quick reference","key":"questions","sub":"question-framing","keywords":" ❓ Question framing — quick reference Use these patterns to build questions naturally and safely. 1) Yes / no questions Safest neutral pattern: Est-ce que + subject + verb ... ? French does not need a separate “have you” construction like English. In the passé composé, keep the normal statement and put est-ce que in front. Style French English Casual / spoken Tu as fini ton travail ? Have you fini"},{"label":"Quick grammar glossary","key":"grammar-terms","sub":"quick-grammar-glossary","keywords":" Quick grammar glossary Use this as a fast reference for the technical terms we keep using. Term What it means French example English Verb An action or state word. travailler, être, avoir to work, to be, to have Conjugation Changing a verb to match the subject and tense. je travaille → nous travaillons I work → we work Infinitive The dictionary/base form of a verb. travailler to work Past particip"},{"label":"Automaticity — French Numbers","key":"numbers-days","sub":"french-numbers","keywords":" Automaticity — French Numbers Memorization and fluency focus • number patterns from 1 to 100 Core number structure 1–10 un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix 11–16 are special forms to memorize onze, douze, treize, quatorze, quinze, seize 17–19 become logical again dix-sept, dix-huit, dix-neuf 20–69 follow a regular pattern 20 = vingt 30 = trente 40 = quarante 50 = cinquante 6"},{"label":"Relative pronouns — qui vs que","key":"relative-pronouns","sub":"relative-pronouns","keywords":" Relative pronouns — qui vs que Core rule qui = the person/thing does the action → subject que = the person/thing receives the action → object Memory: qui → subject · que → object English Correct French Note The man who works here is nice. L’homme qui travaille ici est gentil. qui because the man does the action travaille . The movie that I am watching is good. Le film que je regarde est bon. que "},{"label":"Questions — Core Question Words","key":"questions","sub":"question-words","keywords":" Questions — Core Question Words Core question words combien = how much / how many comment = how pourquoi = why où = where quand = when qui = who qu’est-ce que = what Useful spoken pattern: question word + subject + verb ? Où tu vis ? = Where do you live? Pourquoi tu étudies le français ? = Why are you learning French? Quand tu vas au Canada ? = When are you going to Canada? Comment tu pratiques l"},{"label":"Adjectives — vocabulary and agreement","key":"adjectives","sub":"adjective-agreement","keywords":" Adjectives — vocabulary and agreement Core idea: Adjectives describe a person or thing and usually agree with the noun in gender and number. Il est fatigué. = He is tired. Elle est fatiguée. = She is tired. English Masculine Feminine tired fatigué fatiguée busy occupé occupée happy / pleased content contente happy heureux heureuse kind / nice gentil gentille interesting intéressant intéressante i"},{"label":"Adjectives — plural agreement","key":"adjectives","sub":"adjective-plurals","keywords":" Adjectives — plural agreement Core pattern: Most adjectives add -s in the plural. masculine singular → masculine plural: occupé → occupés feminine singular → feminine plural: occupée → occupées Form Example Masculine singular Il est occupé. Feminine singular Elle est occupée. Masculine plural Ils sont occupés. Feminine plural Elles sont occupées. Useful irregular-looking plurals: heureux → heureu"},{"label":"Possessive adjectives","key":"possessives","sub":"possessive-adjectives","keywords":" Possessive adjectives Core forms: mon / ma / mes = my ton / ta / tes = your son / sa / ses = his / her notre / nos = our votre / vos = your leur / leurs = their Important rule: The possessive adjective agrees with the thing owned , not the owner. son frère = his brother / her brother sa sœur = his sister / her sister ses parents = his parents / her parents English French my brother mon frère my s"},{"label":"Adjective note — heureux","key":"adjectives","sub":"heureux","keywords":" Adjective note — heureux heureux = happy Masculine singular: heureux Masculine plural: heureux Feminine singular: heureuse Feminine plural: heureuses Memory pattern: heureux, heureux heureuse, heureuses French English Il est heureux. He is happy. Elle est heureuse. She is happy. Ils sont heureux. They are happy. Elles sont heureuses. They are happy. Ils étaient heureux. They were happy. "},{"label":"Possessives vs direct / indirect object pronouns","key":"possessives","sub":"possessive-object-pronoun-tables","keywords":" Possessives vs direct / indirect object pronouns Keep possessives and object pronouns in separate tables. Possessives change based on the noun that follows. Object pronouns replace a person or thing in the sentence. Possessive adjectives Meaning Masculine singular Feminine singular Plural my mon ma mes your ton ta tes his / her son sa ses our notre notre nos your votre votre vos their leur leur l"},{"label":"Avoir expressions — English “to be”, French “avoir”","key":"phrases","sub":"avoir-expressions","keywords":" Avoir expressions — English “to be”, French “avoir” Important: English often uses to be , but French uses a fixed avoir + expression chunk. avoir faim = to be hungry avoir soif = to be thirsty avoir peur = to be afraid avoir chaud = to be hot avoir froid = to be cold avoir sommeil = to be sleepy avoir raison = to be right avoir tort = to be wrong avoir X ans = to be X years old French English J’a"},{"label":"Exercise 12 — Giving advice to M. Kloss","key":"verb-infinitive","sub":"exercise-12-giving-advice-m-kloss","keywords":" Exercise 12 — Giving advice to M. Kloss Useful pattern: Je recommande à M. Kloss de + infinitif . For negative advice: de ne pas + infinitif . Je recommande à M. Kloss de se coucher plus tôt. — I recommend that Mr. Kloss go to bed earlier. Je recommande à M. Kloss de ne pas mettre son téléphone dans la machine à laver. — I recommend that he not put his phone in the washing machine. Je recommande "},{"label":"Day 1 — August 16, 2026","key":"speaking","sub":"august-16","keywords":" Day 1 — August 16, 2026 Focus: restart after a break • passé composé • listening • connectors • speaking 1. Baseline writing — key corrections What I said Better French Meaning / pattern Je [feel] que [knowing] Francais m'aide... Je pense que connaître le français m’aidera à m’installer au Canada. I think knowing French will help me settle in Canada. c'est un langue tres bon c’est une très belle "},{"label":"Day 2 — August 17, 2026","key":"speaking","sub":"august-17","keywords":" Day 2 — August 17, 2026 Focus: recall from Day 1 • reinforcing time expressions • future tense 1. Important recall correction Il y a needs a completed past action when you mean “ago.” J’ai commencé à apprendre le français il y a un an. = I started learning French one year ago. Why: il y a un an means one year ago , so it points back to a completed event in the past. That is why j’ai commencé work"},{"label":"Day 3 — August 18, 2026","key":"errors","sub":"august-18","keywords":" Day 3 — August 18, 2026 Focus: recall • identifying recurring production errors • object pronouns next Recall corrections What I said Better French Pattern Je etudierai le francais tous les jours J’étudierai le français tous les jours. je + vowel → j’ J'irai a l'alliance francaise a Septembre J’irai à l’Alliance Française en septembre. à + place; en + month J'ai etudie le francais pendant un an J"},{"label":"Day 3 — August 18, 2026 — Closing","key":"speaking","sub":"august-18-closing","keywords":" Day 3 — August 18, 2026 — Closing Final speaking — Les personnes importantes dans ma vie What I said Les personnes importantes dans ma vie sont mes parents. Ma mère et mon père vivent en Malaisie. Ma mère s'occupe de la maison et mon père étudie dans l'université Malaya, en Malaisie, depuis six mois. Je leur téléphone tous les jours et nous parlons tous les jours. Je les vois chaque année. Ils me"},{"label":"Day 4 — August 19, 2026 — Morning","key":"speaking","sub":"august-19","keywords":" Day 4 — August 19, 2026 — Morning 15-minute retrieval session • past vs future • time expressions • spontaneous speaking Speaking — Ce que je ferai aujourd’hui Corrected version Aujourd’hui, c’est mercredi. Ce matin, je suis allé à la salle de sport pour faire une courte séance. Après, je suis rentré chez moi. Ensuite, j’ai pratiqué le français pendant quinze minutes. Après, je commencerai à trav"},{"label":"Day 5 — August 21, 2026","key":"verb-infinitive","sub":"august-21","keywords":" Day 5 — August 21, 2026 Automaticity • numbers • à vs de vs no preposition Verb patterns: à / de / no preposition Main idea: there is some logic, but these are best learned as verb chunks . Do not memorize only the verb; memorize the construction that follows it. à commencer à + infinitif → start doing parler à + personne → speak to someone aller à + lieu → go to a place de arrêter de + infinitif"},{"label":"Questions","key":"questions","sub":"","keywords":"est-ce que inversion question words"},{"label":"Relative Pronouns","key":"relative-pronouns","sub":"","keywords":"qui que"},{"label":"Adjectives","key":"adjectives","sub":"","keywords":"gender plural agreement heureux"},{"label":"Possessives","key":"possessives","sub":"","keywords":"mon ma mes son sa ses leur leurs"},{"label":"Numbers & Days","key":"numbers-days","sub":"","keywords":"weekday automaticity vingt trente"},{"label":"Grammar Terms","key":"grammar-terms","sub":"","keywords":"glossary grammar definitions"},{"label":"Passé Composé","key":"passe-compose","sub":"","keywords":"auxiliary past participle completed past"},{"label":"Imparfait","key":"imparfait","sub":"","keywords":"background habit past tense"},{"label":"Needs Reinforcement","key":"reinforcement","sub":"","keywords":"weakness revision mistakes"},{"label":"Recurring Errors","key":"errors","sub":"","keywords":"correction mistakes"},{"label":"Speaking Practice","key":"speaking","sub":"","keywords":"conversation holidays family ideal week daily routine corrected monologue speaking"}];
   const normalize = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’']/g, ' ').trim();
   Object.entries(tabs).forEach(([key, [tab, panel]]) => {
     if (key === 'journal') return;
@@ -2975,7 +2835,7 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
       else searchIndex.push({ label: tab.textContent + ' · ' + label, key, sub: section.id, keywords: label + ' ' + words });
       links.push({ label, id: section.id });
     });
-    if (links.length < 2 || key === 'history' || key === 'opportunities') return;
+    if (links.length < 2) return;
     const toc = document.createElement('nav'); toc.className = 'study-toc'; toc.setAttribute('aria-label','Section links');
     links.forEach(({label,id}) => {
       const link = document.createElement('a'); link.href = '#' + key + '/' + id; link.textContent = label; toc.appendChild(link);
