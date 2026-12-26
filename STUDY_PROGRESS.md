@@ -2,6 +2,28 @@
 
 Last reviewed: December 26, 2026. This is an observation log for planning our sessions, not a self-assessment form. Aftab is not expected to maintain it. The website remains the learning reference; use its Needs Reinforcement and Recurring Errors tabs for corrected examples. Do not claim mastery or a TEF score without evidence.
 
+## AF A2.2 transcript consolidation baseline - December 26, 2026
+
+Eight class transcripts (October 3 through December 5) were reviewed for the initial topic-based integration. Website material has been expanded in eight distinct reference tabs plus existing topics. This records **exposure**, not mastery. No new oral or written retrieval attempt occurred on December 26 as part of transcript consolidation. The seven-day adaptive schedule and source map are in HOLIDAY_STUDY_PLAN_2026.md.
+
+| Topic / class exposure | Evidence status | First test and delayed recall |
+| --- | --- | --- |
+| Advice, imperative, conseiller / recommander; Oct 3 | Covered in class; no fresh independent test from transcripts | Dec 27 produce advice in 3 structures; review Dec 28 and Dec 31. |
+| Present conditional and futur contrast; Oct 10, Nov 21 | Heard / practiced in class; independent retention untested | Dec 28 unseen future versus conditional; revisit Dec 29 / Jan 1. |
+| Si + present -> futur; quand + futur; Oct 31 and Nov 7 | Encountered in class, including an explicit distinction and hypothetical-imparfait preview | Dec 28 test, Dec 30 revisit. |
+| Cause, consequence, purpose; Oct 17 and 24 | Encountered in class, some old speaking connectors exist | Dec 29 unprepared explanation, Dec 30 retrieve. |
+| Action phases (venir de, être en train de, être sur le point de, aller); Nov 7 | Taught in class, not independently reassessed | Dec 30 timeline recall, Dec 31 retrieval. |
+| Emotion adjectives and nuance; Nov 21 | Encountered in class, no independent evidence yet | Dec 31 describe feelings, Jan 1 review. |
+| French education, examinations, alternance, interview language; Oct 24, Oct 31, Dec 5 | Vocabulary encountered; do not assume full recall | Dec 31 and Jan 2 speaking/listening. |
+| Direct/indirect reported speech; Dec 5 | Taught in class, not independently reassessed | Jan 1 report speaker statements, Jan 2 delayed recall. |
+| Indirect open and closed questions, ce qui / ce que / si; Dec 5 | Taught in class, likely to interact with earlier relative pronoun challenges | Jan 2 focused initial test, repeat during 2027 if needed. |
+| Obligations and prohibitions; Dec 5 | Forms encountered; independent retention untested | Dec 31 introduce in context, Jan 2 delayed recall. |
+| Listening and pronunciation (-ent, liaison, reduced ne) | Teacher specifically discussed listening difficulty; no measured independent score | Short ChatGPT Voice practice in each session, record gist/details separately. |
+
+**Reliability note:** Speech-to-text contains evident distortions and unrelated background conversations. Classroom coverage comes from clear teacher explanations; unclear sentences were not treated as personal mistakes. Corrected and generalized examples in the website are learning illustrations, not verbatim transcripts.
+
+**Bookkeeping rules:** Track date of first attempt, date of subsequent attempt (at least a full day later), independent versus prompted response, exact error pattern, and whether listening comprehension survived natural speed. Keep the assistant notes concise, with usable explanations in their subject tabs.
+
 ## Current evidence and revision backlog
 
 | Topic | Observed progress / gap | Next retrieval |
@@ -19,11 +41,12 @@ Last reviewed: December 26, 2026. This is an observation log for planning our se
 | Automaticity | Numbers 21–40 and days of the week remain recurring practice targets. | Short spaced recall, no notes. |
 | Listening, reading, writing | Listening is a priority; user prefers ChatGPT Voice. No recent formal assessment of any of the four TEF skills is recorded here. | A2 listening via Voice; later dedicated reading/writing and timed TEF practice. |
 
-## Next session
+## Next session: Sunday, December 27, 2026
 
-1. Start with a few spaced-revision sentences: Y/EN with negation, one duration and one reflexive infinitive.
-2. Teach comparisons (plus / moins / aussi / autant; adjective vs noun vs verb).
-3. Have Aftab compare tennis and gym or a new pair of activities spontaneously.
-4. Listening exercise using ChatGPT Voice if time allows. Maintain numbers/day recall regularly.
+1. Start with a cold baseline of older weaknesses: Y/EN with negative passé composé, COD versus COI, depuis / il y a, personne / aucun, reflexive infinitive and comparisons. Record what is independent before feedback.
+2. Introduce advice and the imperative from October 3, including conseiller à quelqu'un de, avant de, negative infinitive versus imperative and entrer dans / sortir de. Reuse three natural social situations.
+3. Short ChatGPT Voice comprehension about someone asking for advice. Ask gist first, details next, then oral retelling.
+4. The initial schedule is in HOLIDAY_STUDY_PLAN_2026.md. Do not force Day 2 if Day 1 shows fundamental gaps.
+5. End by updating this file, relevant subject tabs and the real Pacific #last-updated timestamp; push the change to GitHub.
 
-Adapt the plan to what he wants that day. Update this file after substantive practice, noting the actual date, independent responses, errors and improvements. Avoid fabricated scores, automatic ratings, and requiring Aftab to do administrative work.
+No Day 1 attempts have yet been recorded. Do not mark any prompt completed until an actual answer is observed.
