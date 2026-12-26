@@ -382,104 +382,14 @@ a,.study-toc a,.study-results a,.study-index a{color:#365b87;text-decoration-col
   .listen-grid{grid-template-columns:1fr}
   .number-grid,.number-grid.special,.number-grid.short{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-
-/* A fixed, welcoming neighborhood for the existing lesson groups. */
-.neighborhood-home .study-navigation .study-nav-group{display:none}
-.neighborhood-home .study-brand{margin-bottom:3px}
-.neighborhood-home .study-brand span{display:none}
-.neighborhood-home .study-navigation{padding-bottom:9px}
-.neighborhood-home #journal-panel{padding-top:14px}
-.quarter-scene{position:relative;isolation:isolate;overflow:hidden;border:1px solid #ccc9c1;border-radius:9px;background:#dce0df;box-shadow:0 3px 12px rgba(36,41,41,.07);margin:0 0 20px}
-.quarter-sky{position:absolute;inset:0 0 auto;height:240px;z-index:-1;overflow:hidden;background:linear-gradient(168deg,#e0e2e3 0%,#f5f0e8 43%,#c9d0d3 85%,#b9c6cc 100%)}
-.quarter-cloud{position:absolute;display:block;background:#f9f8f4;filter:blur(15px);opacity:.75;border-radius:45%;transform:rotate(-7deg)}
-.cloud-a{width:48%;height:78px;top:1px;left:-8%}
-.cloud-b{width:43%;height:68px;top:40px;right:1%;background:#fefaf3}
-.cloud-c{width:48%;height:38px;top:105px;left:26%;background:#c9cdd0;opacity:.8}
-.quarter-hills{position:absolute;inset:auto 0 0;height:125px;background:#8e9fa9;opacity:.67;clip-path:polygon(0 62%,7% 54%,14% 63%,22% 48%,31% 54%,42% 30%,49% 42%,58% 38%,68% 63%,77% 51%,87% 33%,95% 48%,100% 44%,100% 100%,0 100%)}
-.quarter-woods{position:absolute;inset:auto 0 0;height:118px;background:#4d5e56;opacity:.88;clip-path:polygon(0 100%,0 63%,1% 63%,3% 33%,5% 62%,6% 62%,7% 18%,9% 63%,10% 53%,12% 63%,13% 31%,15% 60%,16% 44%,18% 67%,20% 38%,22% 67%,24% 40%,26% 66%,27% 23%,29% 65%,31% 25%,33% 66%,34% 41%,36% 65%,40% 35%,42% 65%,44% 42%,46% 65%,48% 23%,50% 60%,51% 37%,53% 64%,55% 32%,57% 66%,59% 12%,61% 60%,63% 36%,65% 65%,67% 26%,69% 65%,71% 40%,73% 64%,75% 16%,77% 65%,79% 29%,81% 66%,83% 43%,85% 63%,87% 22%,89% 65%,91% 36%,93% 62%,95% 28%,97% 62%,99% 38%,100% 61%,100% 100%)}
-.quarter-title{position:relative;margin:0;padding:22px 27px 17px;display:flex;align-items:baseline;justify-content:space-between;gap:15px}
-.quarter-title h1{font-family:Georgia,'Times New Roman',serif;font-size:2.25rem;line-height:1.05;letter-spacing:-.03em;font-weight:500;color:#2b3749;margin:0}
-.quarter-title p{margin:0;color:#515968;font-size:.91rem;font-weight:500}
-.quarter-streetfront{position:relative;display:grid;grid-template-columns:1.04fr 1fr 1.08fr .96fr;gap:10px;align-items:end;padding:38px 22px 0}
-.quarter-building{--facade:#b47866;--facade-dark:#8d5448;--trim:#e3c9ad;--window:#fdf8ed;position:relative;isolation:isolate;margin:0;min-width:0;padding:18px 12px 0;border:1px solid var(--facade-dark);border-bottom:0;border-radius:2px 2px 0 0;background:repeating-linear-gradient(0deg,transparent 0 25px,rgba(78,61,54,.08) 25px 26px),var(--facade);box-shadow:4px 3px 0 rgba(61,61,54,.14);display:flex;flex-direction:column;gap:9px}
-.building-brick{--facade:#a65e51;--facade-dark:#82493f;--trim:#e8d3ba;--window:#fff8ef}
-.building-ochre{--facade:#d2a361;--facade-dark:#a17b46;--trim:#f4e3c6;--window:#fffaf0}
-.building-slate{--facade:#78858b;--facade-dark:#56646d;--trim:#e3e2d9;--window:#f9f9f7}
-.building-cream{--facade:#c5b5a2;--facade-dark:#988574;--trim:#ece4d4;--window:#fffcf5}
-.building-roof{position:absolute;top:-8px;left:-4px;right:-4px;height:9px;border:1px solid var(--facade-dark);background:var(--trim);box-shadow:0 2px 0 rgba(57,54,48,.17);z-index:1}
-.building-roof::before{content:"";position:absolute;bottom:8px;left:54%;width:27%;height:12px;background:var(--facade-dark);border-top:3px solid var(--trim)}
-.building-ochre .building-roof::before{left:12%;width:20%;height:9px}
-.building-slate .building-roof::before{left:56%;width:31%;height:19px}
-.building-cream .building-roof::before{display:none}
-.quarter-building h2{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:1.06rem;line-height:1.22;color:#303334;text-align:center;padding:9px 4px;margin:0;background:var(--trim);border-top:1px solid rgba(255,255,255,.45);border-bottom:2px solid var(--facade-dark);box-shadow:0 1px 0 rgba(255,255,255,.22)}
-.building-windows{display:grid;gap:6px;align-content:start}
-.building-windows a{min-width:0;display:flex;align-items:center;justify-content:center;min-height:35px;padding:6px 5px;background:var(--window);border:2px solid var(--trim);outline:1px solid var(--facade-dark);outline-offset:0;border-radius:1px;box-shadow:0 2px 0 rgba(46,41,37,.15);font-size:.83rem;line-height:1.25;text-align:center;font-weight:550;color:#2d3c50;text-decoration:none;transition:background .15s,color .15s}
-.building-windows a:hover,.building-windows a:focus-visible{background:#fff6db;color:#193550;outline:2px solid #365b87;outline-offset:1px;z-index:1}
-.building-base{height:18px;position:relative;margin:0 -12px;background:repeating-linear-gradient(90deg,#b2a69b 0 19px,#8c8178 19px 20px);border-top:2px solid var(--trim);box-shadow:0 -1px 0 rgba(55,46,35,.2)}
-.building-base::after{content:"";position:absolute;inset:2px 38% 0;background:#59636a;border:2px solid #e8e0d5;border-bottom:0}
-.quarter-pavement{position:relative;height:21px;background:repeating-linear-gradient(90deg,#c6c3b9 0 42px,#b1ada3 42px 43px);box-shadow:inset 0 2px 0 #e2dfd4,inset 0 -2px 0 #a39c92;border-bottom:2px solid #9d978b;display:flex;justify-content:space-around}
-.quarter-pavement span{height:6px;width:42px;background:#a4927b;margin-top:8px;border-radius:1px;box-shadow:0 2px 0 #82735e}
-.quarter-park{position:relative;overflow:hidden;margin:0;min-height:130px;padding:16px 18%;background:repeating-linear-gradient(90deg,#c7c3b7 0 57px,#b8b1a5 57px 58px);border-bottom:3px solid #a39b8e;isolation:isolate}
-.quarter-park::before{content:"";position:absolute;z-index:-1;inset:8px 13%;border-radius:50% / 37%;background:repeating-linear-gradient(9deg,#86936d 0 12px,#829068 12px 24px);border:7px solid #e1d7c5;box-shadow:0 2px 0 #817762,inset 0 0 8px #6d7d57}
-.park-inner{text-align:center;position:relative;z-index:1}
-.park-inner h2{font-family:Georgia,'Times New Roman',serif;color:#2c3c30;font-size:1.06rem;margin:0 0 9px;font-weight:600}
-.park-links{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}
-.park-links a{display:inline-block;min-width:122px;max-width:100%;padding:8px 11px;color:#263a53;background:#fff9ee;border:1px solid #b1a486;box-shadow:0 2px 0 rgba(68,62,48,.18);border-radius:3px;font-size:.84rem;font-weight:600;text-decoration:none;text-align:center}
-.park-links a:hover,.park-links a:focus-visible{background:#fff3d1;outline:2px solid #365b87;outline-offset:1px}
-.park-tree{width:43px;height:65px;position:absolute;bottom:20px;background:linear-gradient(90deg,transparent 46%,#6e5b46 46% 54%,transparent 54%);z-index:0}
-.park-tree::before,.park-tree::after{content:"";position:absolute;left:0;top:0;width:43px;height:46px;border-radius:45% 50% 43% 48%;background:#657858;box-shadow:inset 4px 4px 0 rgba(255,255,255,.08),inset -4px -2px 0 rgba(38,56,36,.11)}
-.park-tree::after{width:28px;height:32px;top:-6px;left:12px;background:#7b8a65}
-.tree-left{left:7%;transform:scale(.9)}.tree-right{right:7%;transform:scale(1.08)}
-.park-bench{position:absolute;width:38px;height:7px;bottom:13px;border-radius:1px;background:#826d55;box-shadow:0 3px 0 #b8a48b;z-index:1}
-.bench-left{left:22%}.bench-right{right:22%}
-.quarter-road{position:relative;height:46px;background:linear-gradient(#646b6e,#737878);border-top:4px solid #b4b0a5;overflow:hidden}
-.quarter-road::before{content:"";position:absolute;inset:50% 0 auto;height:2px;background:repeating-linear-gradient(90deg,#dcd1a4 0 24px,transparent 24px 49px);opacity:.9}
-.quarter-crossing{position:absolute;top:0;bottom:0;right:10%;width:43px;background:repeating-linear-gradient(0deg,transparent 0 5px,#e5e5de 5px 8px);opacity:.85;transform:skewX(-13deg)}
-.quarter-car{position:absolute;top:6px;width:43px;height:15px;border-radius:7px;background:#9a4d43;box-shadow:0 2px 2px #4b5153;transform:skewX(-8deg)}
-.quarter-car::before{content:"";position:absolute;inset:3px 10px;background:#c3c8cb;border-left:2px solid #e0d9ce;border-right:2px solid #e0d9ce;border-radius:2px}
-.car-one{left:12%}.car-two{left:58%;top:23px;background:#c8c6bd}
-.quarter-assistant{color:#747d86;font-size:.72rem;display:flex;flex-wrap:wrap;gap:6px 13px;align-items:center;justify-content:flex-start;margin:15px 0 0;padding-top:12px;border-top:1px solid #dddfe2}
-.quarter-assistant a{color:#68717d}
-@media(max-width:850px){.quarter-streetfront{gap:7px;padding-left:13px;padding-right:13px}.quarter-building{padding-left:8px;padding-right:8px}.building-base{margin-left:-8px;margin-right:-8px}.building-windows a{font-size:.78rem}.quarter-title{padding:20px 20px 14px}}
-@media(max-width:700px){.quarter-streetfront{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:23px 9px;padding:27px 12px 0}.quarter-sky{height:210px}.quarter-building{padding:14px 9px 0}.building-base{margin-left:-9px;margin-right:-9px}.building-windows a{font-size:.82rem;min-height:37px}.quarter-title h1{font-size:1.85rem}.quarter-title p{font-size:.8rem}.quarter-park{padding:14px 8%;min-height:125px}.quarter-park::before{inset:7px 6%}.park-tree{display:none}.quarter-road{height:34px}.car-two{top:18px}.quarter-title{padding:18px 16px 13px}.quarter-assistant{gap:5px 9px}}
-@media(max-width:390px){.quarter-title{display:block}.quarter-title p{margin:5px 0 0}.park-links a{min-width:0;padding:7px 9px}.building-windows a{font-size:.76rem}}
-@media(prefers-reduced-motion:reduce){.building-windows a{transition:none}}
 </style>
 </head>
 <body>
 <div class="wrap" style="padding-bottom:0;">
-<div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF</a><span id="reference-topic-count">21 topics</span></div><div class="study-nav-group"><div class="study-nav-label">Reference</div><div class="tab-nav" role="tablist" aria-label="Reference"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button></div></div><div class="study-nav-group"><div class="study-nav-label">Sentence basics</div><div class="tab-nav" role="tablist" aria-label="Sentence basics"><button aria-controls="questions-panel" aria-selected="false" class="tab-btn" id="questions-tab" role="tab" type="button">Questions</button><button aria-controls="relative-pronouns-panel" aria-selected="false" class="tab-btn" id="relative-pronouns-tab" role="tab" type="button">Relative Pronouns</button><button aria-controls="adjectives-panel" aria-selected="false" class="tab-btn" id="adjectives-tab" role="tab" type="button">Adjectives</button><button aria-controls="possessives-panel" aria-selected="false" class="tab-btn" id="possessives-tab" role="tab" type="button">Possessives</button><button aria-controls="numbers-days-panel" aria-selected="false" class="tab-btn" id="numbers-days-tab" role="tab" type="button">Numbers &amp; Days</button><button aria-controls="grammar-terms-panel" aria-selected="false" class="tab-btn" id="grammar-terms-tab" role="tab" type="button">Grammar Terms</button></div></div><div class="study-nav-group"><div class="study-nav-label">Verb tenses</div><div class="tab-nav" role="tablist" aria-label="Verb tenses"><button aria-controls="conjugation-panel" aria-selected="false" class="tab-btn" id="conjugation-tab" role="tab" type="button">Conjugation</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Passé Composé</button><button aria-controls="imparfait-panel" aria-selected="false" class="tab-btn" id="imparfait-tab" role="tab" type="button">Imparfait</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="speaking-panel" aria-selected="false" class="tab-btn" id="speaking-tab" role="tab" type="button">Speaking Practice</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div><div class="study-nav-group assistant-notes-nav"><div class="study-nav-label">Assistant notes</div><div class="tab-nav" role="tablist" aria-label="Assistant notes"><button aria-controls="reinforcement-panel" aria-selected="false" class="tab-btn" id="reinforcement-tab" role="tab" type="button">Needs Reinforcement</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Opportunities</button><button aria-controls="errors-panel" aria-selected="false" class="tab-btn" id="errors-tab" role="tab" type="button">Recurring Errors</button></div></div></div>
-<div id="last-updated" style="margin:8px 0 0;font-size:.85rem;color:var(--muted);">Last edited: December 26, 2026 at 12:16 PM PST</div>
+<div class="study-navigation" aria-label="French journal sections"><div class="study-brand"><a class="study-brand-link" href="#journal">French TEF</a><span>22 reference sections</span></div><div class="study-nav-group"><div class="study-nav-label">Reference</div><div class="tab-nav" role="tablist" aria-label="Reference"><button aria-controls="journal-panel" aria-selected="true" class="tab-btn active" id="journal-tab" role="tab" type="button">Overview</button></div></div><div class="study-nav-group"><div class="study-nav-label">Sentence basics</div><div class="tab-nav" role="tablist" aria-label="Sentence basics"><button aria-controls="questions-panel" aria-selected="false" class="tab-btn" id="questions-tab" role="tab" type="button">Questions</button><button aria-controls="relative-pronouns-panel" aria-selected="false" class="tab-btn" id="relative-pronouns-tab" role="tab" type="button">Relative Pronouns</button><button aria-controls="adjectives-panel" aria-selected="false" class="tab-btn" id="adjectives-tab" role="tab" type="button">Adjectives</button><button aria-controls="possessives-panel" aria-selected="false" class="tab-btn" id="possessives-tab" role="tab" type="button">Possessives</button><button aria-controls="numbers-days-panel" aria-selected="false" class="tab-btn" id="numbers-days-tab" role="tab" type="button">Numbers &amp; Days</button><button aria-controls="grammar-terms-panel" aria-selected="false" class="tab-btn" id="grammar-terms-tab" role="tab" type="button">Grammar Terms</button></div></div><div class="study-nav-group"><div class="study-nav-label">Verb tenses</div><div class="tab-nav" role="tablist" aria-label="Verb tenses"><button aria-controls="conjugation-panel" aria-selected="false" class="tab-btn" id="conjugation-tab" role="tab" type="button">Conjugation</button><button aria-controls="passe-compose-panel" aria-selected="false" class="tab-btn" id="passe-compose-tab" role="tab" type="button">Passé Composé</button><button aria-controls="imparfait-panel" aria-selected="false" class="tab-btn" id="imparfait-tab" role="tab" type="button">Imparfait</button><button aria-controls="verb-infinitive-panel" aria-selected="false" class="tab-btn" id="verb-infinitive-tab" role="tab" type="button">Verbe + Infinitif (à / de)</button></div></div><div class="study-nav-group"><div class="study-nav-label">Grammar</div><div class="tab-nav" role="tablist" aria-label="Grammar"><button aria-controls="pronouns-panel" aria-selected="false" class="tab-btn" id="pronouns-tab" role="tab" type="button">Les Pronoms</button><button aria-controls="yen-panel" aria-selected="false" class="tab-btn" id="yen-tab" role="tab" type="button">À (Y) &amp; De (EN)</button><button aria-controls="exceptions-panel" aria-selected="false" class="tab-btn" id="exceptions-tab" role="tab" type="button">Exceptions</button><button aria-controls="negation-panel" aria-selected="false" class="tab-btn" id="negation-tab" role="tab" type="button">La Négation</button><button aria-controls="duration-panel" aria-selected="false" class="tab-btn" id="duration-tab" role="tab" type="button">Time &amp; Duration</button><button aria-controls="comparisons-panel" aria-selected="false" class="tab-btn" id="comparisons-tab" role="tab" type="button">Les Comparatifs</button></div></div><div class="study-nav-group"><div class="study-nav-label">Vocabulary & communication</div><div class="tab-nav" role="tablist" aria-label="Vocabulary & communication"><button aria-controls="verb-bank-panel" aria-selected="false" class="tab-btn" id="verbs-tab" role="tab" type="button">Verb Bank</button><button aria-controls="nouns-panel" aria-selected="false" class="tab-btn" id="nouns-tab" role="tab" type="button">Common Nouns</button><button aria-controls="phrases-panel" aria-selected="false" class="tab-btn" id="phrases-tab" role="tab" type="button">Common Phrases &amp; Speaking</button><button aria-controls="speaking-panel" aria-selected="false" class="tab-btn" id="speaking-tab" role="tab" type="button">Speaking Practice</button><button aria-controls="listening-panel" aria-selected="false" class="tab-btn" id="listening-tab" role="tab" type="button">Listening</button></div></div><div class="study-nav-group assistant-notes-nav"><div class="study-nav-label">Assistant notes</div><div class="tab-nav" role="tablist" aria-label="Assistant notes"><button aria-controls="reinforcement-panel" aria-selected="false" class="tab-btn" id="reinforcement-tab" role="tab" type="button">Needs Reinforcement</button><button aria-controls="opportunities-panel" aria-selected="false" class="tab-btn" id="opportunities-tab" role="tab" type="button">Opportunities</button><button aria-controls="errors-panel" aria-selected="false" class="tab-btn" id="errors-tab" role="tab" type="button">Recurring Errors</button></div></div></div>
+<div id="last-updated" style="margin:8px 0 0;font-size:.85rem;color:var(--muted);">Last edited: December 26, 2026 at 12:20 PM PST</div>
 </div>
-<div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel"><section class="quarter-scene" aria-labelledby="quarter-title">
-  <div class="quarter-sky" aria-hidden="true"><i class="quarter-cloud cloud-a"></i><i class="quarter-cloud cloud-b"></i><i class="quarter-cloud cloud-c"></i><div class="quarter-hills"></div><div class="quarter-woods"></div></div>
-  <header class="quarter-title"><h1 id="quarter-title" lang="fr">Le quartier</h1><p><span id="quarter-topic-count">21</span> French topics</p></header>
-  <div class="quarter-streetfront">
-    <section class="quarter-building building-brick" aria-labelledby="quarter-basics-title">
-      <div class="building-roof" aria-hidden="true"></div>
-      <h2 id="quarter-basics-title">Sentence basics</h2><div class="building-windows" id="quarter-basics"></div><div class="building-base" aria-hidden="true"></div>
-    </section>
-    <section class="quarter-building building-ochre" aria-labelledby="quarter-verbs-title">
-      <div class="building-roof" aria-hidden="true"></div>
-      <h2 id="quarter-verbs-title">Verb tenses</h2><div class="building-windows" id="quarter-verbs"></div><div class="building-base" aria-hidden="true"></div>
-    </section>
-    <section class="quarter-building building-slate" aria-labelledby="quarter-grammar-title">
-      <div class="building-roof" aria-hidden="true"></div>
-      <h2 id="quarter-grammar-title">Grammar</h2><div class="building-windows" id="quarter-grammar"></div><div class="building-base" aria-hidden="true"></div>
-    </section>
-    <section class="quarter-building building-cream" aria-labelledby="quarter-words-title">
-      <div class="building-roof" aria-hidden="true"></div>
-      <h2 id="quarter-words-title">Vocabulary</h2><div class="building-windows" id="quarter-words"></div><div class="building-base" aria-hidden="true"></div>
-    </section>
-  </div>
-  <div class="quarter-pavement" aria-hidden="true"><span></span><span></span><span></span></div>
-  <section class="quarter-park" aria-labelledby="quarter-practice-title">
-    <div class="park-tree tree-left" aria-hidden="true"></div><div class="park-tree tree-right" aria-hidden="true"></div>
-    <div class="park-inner"><h2 id="quarter-practice-title">Practice</h2><div id="quarter-practice" class="park-links"></div></div>
-    <div class="park-bench bench-left" aria-hidden="true"></div><div class="park-bench bench-right" aria-hidden="true"></div>
-  </section>
-  <div class="quarter-road" aria-hidden="true"><span class="quarter-crossing"></span><span class="quarter-car car-one"></span><span class="quarter-car car-two"></span></div>
-</section><div class="study-search"><label for="study-search">Search lessons</label><input id="study-search" type="search" placeholder="Search grammar, vocabulary or a French phrase"><p id="study-search-count" class="small" aria-live="polite"></p><div id="study-search-results" class="study-results" hidden></div></div><nav class="quarter-assistant" aria-label="Assistant notes"><span>Assistant notes</span><a href="#reinforcement">Needs Reinforcement</a><a href="#opportunities">Opportunities</a><a href="#errors">Recurring Errors</a></nav></div>
+<div aria-labelledby="journal-tab" class="tab-panel" id="journal-panel" role="tabpanel"><header class="study-overview-title"><h1>Overview</h1></header><div class="study-search"><label for="study-search">Search lessons</label><input id="study-search" type="search" placeholder="Search grammar, vocabulary or a French phrase"><p id="study-search-count" class="small" aria-live="polite"></p><div id="study-search-results" class="study-results" hidden></div></div></div>
 <div aria-labelledby="opportunities-tab" class="tab-panel" hidden id="opportunities-panel" role="tabpanel"><div class="wrap"><header><h1>Opportunities</h1><p class="subtitle">Assistant notes · December 13 and 20, 2026</p></header><section class="day" id="things-to-reinforce-tab-dec13"><h2>Speaking patterns</h2><div class="listen-examples"><table><thead><tr><th>Area</th><th>Reference</th></tr></thead><tbody><tr><td>6 recorded patterns</td><td><a href="#passe-compose">Passé composé</a></td></tr>
 <tr><td>21 recorded pattern</td><td><a href="#phrases">Common phrases</a></td></tr>
 <tr><td>10 recorded patterns</td><td><a href="#verb-infinitive">Verb constructions</a></td></tr>
@@ -2910,26 +2820,6 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     "phrases": [document.getElementById('phrases-tab'), document.getElementById('phrases-panel')],
     "listening": [document.getElementById('listening-tab'), document.getElementById('listening-panel')]
   };
-  // The landscape stays fixed; new lessons join their existing building.
-  const quarterGroups = {
-    'Sentence basics':'quarter-basics',
-    'Verb tenses':'quarter-verbs',
-    'Grammar':'quarter-grammar',
-    'Vocabulary & communication':'quarter-words'
-  };
-  let topicCount = 0;
-  Object.entries(tabs).forEach(([key,[tab]]) => {
-    if (['journal','reinforcement','opportunities','errors'].includes(key)) return;
-    const label = tab.closest('.study-nav-group').querySelector('.study-nav-label').textContent.trim();
-    const destination = ['speaking','listening'].includes(key) ? 'quarter-practice' : (quarterGroups[label] || 'quarter-grammar');
-    const link = document.createElement('a');
-    link.href = '#' + key;
-    link.textContent = tab.textContent.trim();
-    document.getElementById(destination).appendChild(link);
-    topicCount++;
-  });
-  document.getElementById('quarter-topic-count').textContent = topicCount;
-  document.getElementById('reference-topic-count').textContent = topicCount + ' topics';
   const known = key => Object.prototype.hasOwnProperty.call(tabs, key);
   const aliases = {
     'things-to-reinforce-dec13': 'opportunities',
@@ -2937,7 +2827,6 @@ Passé composé: <span class="fr">Je n’ai jamais fait de ski.</span> → <stro
     'reflexive-infinitive-pattern': 'pronouns'
   };
   function show(name) {
-    document.body.classList.toggle('neighborhood-home', name === 'journal');
     Object.entries(tabs).forEach(([key, [tab, panel]]) => {
       const active = key === name;
       panel.hidden = !active;
