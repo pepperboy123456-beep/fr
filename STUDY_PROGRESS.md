@@ -24,6 +24,12 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 
 **Bookkeeping rules:** Track date of first attempt, date of subsequent attempt (at least a full day later), independent versus prompted response, exact error pattern, and whether listening comprehension survived natural speed. Keep the assistant notes concise, with usable explanations in their subject tabs.
 
+## December 27 study observations
+
+- **First cold translation, partial understanding:** Prompt was "I have never spoken to her about it." Initial unaided response: "Je ne l\'ai jamais lui parle." Correction offered: "Je ne lui en ai jamais parlé." The learner explicitly questioned whether lui precedes ai and challenged the adequacy of the notes, an evidence-based teaching gap rather than a proven rule failure after deliberate instruction.
+- **Instructional follow-up:** Added an explicit object-pronoun-before-auxiliary rule and present/past/infinitive contrasts to Les Pronoms, Placement & combinations. Keep this concept in Needs Reinforcement until independent delayed retrieval. Do not count a second attempt without a learner answer.
+- Remaining four cold-baseline prompts and advice practice have not yet occurred.
+
 ## Current evidence and revision backlog
 
 | Topic | Observed progress / gap | Next retrieval |
@@ -31,7 +37,7 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 | Time expressions | Dec 22: selected depuis, pendant and il y a correctly in the exercise; later speaking used il y avait for “ago” and mixed ongoing vs completed tense. | Translate ongoing vs completed events; il y a vs il y avait. |
 | Negation | Dec 24 exercise: strong choice of negative expressions, including pas encore and presque jamais; errors with aucun de problème, personne placement and article/verb tense. | Je n’ai vu personne; je n’ai eu aucun problème; negative passé composé. |
 | Y / EN | Dec 25: generally recognized à vs de; compound negative placement remained difficult (Je n’ai jamais en parlé). Dec 26 asked why j’y ai beaucoup réfléchi and how en Belgique differs from EN. | Je n’en ai jamais parlé; je n’y suis jamais allé; réfléchir à a topic; geographical en vs Y. |
-| COD / COI / tonique | Recognizes voir / écouter as COD and parler à as COI; repeated mistakes with penser à people and indirect vs direct choices. | Mixed retrieval: je l’écoute, je lui parle, je pense à elle. |
+| COD / COI / tonique | Dec 27 cold translation: wrote "Je ne l\'ai jamais lui parle" for "I have never spoken to her about it." Recognized ne... jamais but did not independently select lui + en or place the COI before the auxiliary; also lacked the accent in parlé. Asked whether lui goes before ai, then flagged that the placement rule was not taught explicitly enough. No independent corrected attempt yet. | Reinforce COI / EN before auxiliary in passé composé, including negative sentences; contrast je lui parle / je lui ai parlé / je veux lui parler. Recheck after at least one full day. |
 | Reflexive + infinitive | Rehabe explicitly clarified Dec 26 that the pronoun follows the subject, not dictionary se: je dois me coucher. | Retry with je/tu/il and vouloir/devoir/aller. |
 | Passé composé vs imparfait | Dec 26 speaking used past narrative and background (quand j’étais jeune), but mixed auxiliaries and participles (il a neigeait). | Contrast il a neigé vs il neigeait; j’ai regardé vs je regardais. |
 | Verbe + infinitif | Asked about commencer à and passer du temps à; used je voudrais à me coucher. | Choose à / de / none, including dire à quelqu’un de and passer du temps à. |
