@@ -24,6 +24,16 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 
 **Bookkeeping rules:** Track date of first attempt, date of subsequent attempt (at least a full day later), independent versus prompted response, exact error pattern, and whether listening comprehension survived natural speed. Keep the assistant notes concise, with usable explanations in their subject tabs.
 
+## Retention-first checkpoint and rotation - December 27, 2026
+
+**Editorial priority:** Keep the website as a concise, high-quality reference, not a chronology of lessons. The permanent workflow is in `SESSION_HANDOFF.md`; every substantive session should revisit older subject tabs before and during new learning. Assistant maintains all recall scheduling here.
+
+**Current cycle:** Continue unfinished Day 1 advice and imperative material before advancing solely based on date. Do not count the Dec 27 COI + EN correction as an independent retry. Rotate COD/COI, Y/EN, negation, duration, past tenses, reflexive infinitives, comparisons, daily automaticity, and the A2.2 class topics as they are actually practiced.
+
+**Long-range review targets:** By Jan 2, inventory actual A2.2 consolidation; by Jan 16, revisit fragile patterns after real delays; by Jan 31, aim to touch all subject tabs through a first rolling 3-4 week active-recall pass; by Feb 28, aim for a second mixed pass including spontaneous conversation and ChatGPT Voice listening. Targets move when sessions are missed. Track whether a topic was untested, recalled independently, prompted, or still inaccurate rather than assigning unsupported mastery percentages.
+
+**Next-session launch:** Ask 2-4 cold prompts from due earlier material, one at a time. Include a newly framed COI / Y/EN with auxiliary question only after a full day from the original Dec 27 attempt. Then resume the unfinished advice lesson (conseiller, recommander, devoir/pouvoir, impératif). End with a short authentic speaking or listening exchange if time allows, and record observed responses. Do not create new website tabs or append dated content merely to record that practice happened.
+
 ## December 27 study observations
 
 - **First cold translation, partial understanding:** Prompt was "I have never spoken to her about it." Initial unaided response: "Je ne l\'ai jamais lui parle." Correction offered: "Je ne lui en ai jamais parlé." The learner explicitly questioned whether lui precedes ai and challenged the adequacy of the notes, an evidence-based teaching gap rather than a proven rule failure after deliberate instruction.
