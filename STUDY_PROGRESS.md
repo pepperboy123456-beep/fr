@@ -1,6 +1,6 @@
 # Study progress (assistant-maintained)
 
-Last reviewed: December 26, 2026. This is an observation log for planning our sessions, not a self-assessment form. Aftab is not expected to maintain it. The website remains the learning reference; use its Needs Reinforcement and Recurring Errors tabs for corrected examples. Do not claim mastery or a TEF score without evidence.
+Last reviewed: December 27, 2026. This is an observation log for planning our sessions, not a self-assessment form. Aftab is not expected to maintain it. The website remains the learning reference; use its Needs Reinforcement and Recurring Errors tabs for corrected examples. Do not claim mastery or a TEF score without evidence.
 
 ## AF A2.2 transcript consolidation baseline - December 26, 2026
 
@@ -36,6 +36,8 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 
 ## December 27 study observations
 
+- **Day 1 session close:** Session ended December 27 by learner choice. Observed correct independent production of "Ne parle pas tres vite" (accent only) and "Je te conseille de pratiquer le francais tousjous" (conseiller construction correct; minor spelling/accents). Earlier "Tu devrais coucher plus" needed dormir plus vs te coucher plus tôt. For "I advise him to sleep more," wrote "Je le conseille de dormir plus" and needed COI lui. The follow-up prompt "I advise them to go to bed earlier" was posed but NOT answered. Advice lesson only partially practiced; no Voice listening or sustained free-speaking output yet. Mark neither advice nor conditional/si as completed.
+
 - **Conseiller + COI retrieval:** Dec 27, correctly produced “Je te conseille de pratiquer le francais tousjous” (conseiller + de + infinitive structurally correct; accents/spelling need correction). For “I advise him to sleep more,” independently wrote “Je le conseille de dormir plus” rather than “Je lui conseille de dormir plus.” This is an observed COD/COI confusion with conseiller à quelqu'un de + infinitif. Reinforce with a fresh lui/leur sentence after at least one full day, and mix with pronouns in compound tenses later. Do not count today's correction as spaced revision.
 
 - **Aussi category and meanings:** Dec 27, learner asked whether a comparative works with both adjectives and adverbs, and whether French aussi is like English “also.” Clarified that aussi is an adverb in both constructions: aussi = also/too; aussi + adjective/adverb + que = as ... as. English “also” is also an adverb. Added short visual examples within Les Comparatifs. Revisit recognition of each meaning and adjective versus adverb after at least one day.
@@ -68,12 +70,16 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 | Automaticity | Numbers 21–40 and days of the week remain recurring practice targets. | Short spaced recall, no notes. |
 | Listening, reading, writing | Listening is a priority; user prefers ChatGPT Voice. No recent formal assessment of any of the four TEF skills is recorded here. | A2 listening via Voice; later dedicated reading/writing and timed TEF practice. |
 
-## Next session: Sunday, December 27, 2026
+## Next session: Monday, December 28, 2026
 
-1. Start with a cold baseline of older weaknesses: Y/EN with negative passé composé, COD versus COI, depuis / il y a, personne / aucun, reflexive infinitive and comparisons. Record what is independent before feedback.
-2. Introduce advice and the imperative from October 3, including conseiller à quelqu'un de, avant de, negative infinitive versus imperative and entrer dans / sortir de. Reuse three natural social situations.
-3. Short ChatGPT Voice comprehension about someone asking for advice. Ask gist first, details next, then oral retelling.
-4. The initial schedule is in HOLIDAY_STUDY_PLAN_2026.md. Do not force Day 2 if Day 1 shows fundamental gaps.
-5. End by updating this file, relevant subject tabs and the real Pacific #last-updated timestamp; push the change to GitHub.
+**Resume here; no need to reconstruct the session. Ask one question at a time and wait for the learner's independent answer.** December 27 was a partial Day 1, not a completed module.
 
-Day 1 attempts have been observed for Y/EN + COI, personne in a past sentence, rien, and one imperative; see dated observations above. Remaining exercises and advice practice are not complete.
+1. **Cold spaced revision first (roughly 15-25%):** choose 2-4 short, unseen translations from the December 27 observations, without showing the solution. Priority: `conseiller à quelqu'un de + infinitif` with **lui vs le** and **leur** (the unanswered "I advise them to go to bed earlier" is a good starter); an old **COI / Y / EN + negation + passé composé** sentence; `personne` versus `rien` placement; and if time, `vite / lentement / doucement`, `plus / moins / autant`, or `aussi`. For all spaced-revision labels, verify that a full day has actually elapsed since the prior attempt. Track whether the answer was unaided.
+2. **Finish the October 3 advice topic before skipping ahead:** briefly revisit `tu devrais / tu pourrais`, `conseiller à quelqu'un de` and `recommander`, then practice **negative imperative versus negative infinitive**, `avant de`, and `entrer dans / sortir de` in novel situations. The learner has already produced a correct negative imperative and one correct `te conseille de + infinitive` sentence, but still confused `le` and `lui`. Do not repeat elementary material unnecessarily.
+3. **Then proceed to the originally planned December 28 topic if time/recall allow:** **present conditional versus futur simple** (`je pourrais / je pourrai`, `je devrais / je devrai`, `je voudrais`, `il faudrait`) and introductory **si + présent → future / present / imperative**, contrasted with **quand + futur**. Recognize, but do not over-teach, hypothetical `si + imparfait, conditionnel`. If unfinished advice needs more time, carry conditional forward rather than pretending it was covered.
+4. **Active application:** a short unscripted advice conversation (friend/job interview/French learning); if feasible, one 45-90-second ChatGPT Voice listening passage, gist questions and oral retell. Keep the user's visual, color-coded reference style and only make site edits for lasting improvements.
+5. **Close:** record actual successful/incorrect attempts, hints, topics not yet attempted, and next delayed-recall dates. Keep the rolling revision queue accurate, and update the existing journal timestamp only if `index.html` changes.
+
+**Exact handoff question:** "I advise them to go to bed earlier." This is still unanswered. It naturally tests `Je leur conseille de se coucher plus tôt`, including COI `leur`, `de + infinitif` and reflexive `se`. Present only the English question during unaided retrieval, not this answer.
+
+**Scope:** Review, finish advice, then conditional/si if ready. No new tab or journal content is required just to document the plan.
