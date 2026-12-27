@@ -36,6 +36,8 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 
 ## December 27 study observations
 
+- **Conseiller + COI retrieval:** Dec 27, correctly produced “Je te conseille de pratiquer le francais tousjous” (conseiller + de + infinitive structurally correct; accents/spelling need correction). For “I advise him to sleep more,” independently wrote “Je le conseille de dormir plus” rather than “Je lui conseille de dormir plus.” This is an observed COD/COI confusion with conseiller à quelqu'un de + infinitif. Reinforce with a fresh lui/leur sentence after at least one full day, and mix with pronouns in compound tenses later. Do not count today's correction as spaced revision.
+
 - **Aussi category and meanings:** Dec 27, learner asked whether a comparative works with both adjectives and adverbs, and whether French aussi is like English “also.” Clarified that aussi is an adverb in both constructions: aussi = also/too; aussi + adjective/adverb + que = as ... as. English “also” is also an adverb. Added short visual examples within Les Comparatifs. Revisit recognition of each meaning and adjective versus adverb after at least one day.
 
 - **Adverbs reference organization:** At the learner's request, created a separate Adverbs tab for vite / lentement / doucement; removed them from Conseils & Impératif. These are general adverbs, not specifically imperative vocabulary. A future independent retrieval exercise is still due.
