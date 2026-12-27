@@ -36,9 +36,12 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 
 ## December 27 study observations
 
+- **Negation cold retrieval:** For “I didn’t see anyone yesterday,” answered “Je ne vois personne hier”: correct ne...personne, but present voir instead of past tense. For “I haven’t eaten anything today,” answered “Je n'ai rien mange auj”: correct rien placement and past structure; writing needs mangé and aujourd'hui.
+- **Imperative and adverbs:** Dec 27, independently produced “Parle vite” in response to “Speak slowly,” while noting it was the opposite. Correct imperative tu form, not yet automatic vite / lentement / doucement meanings. Asked explicitly that this distinction be added to the journal because otherwise it will be forgotten. Inserted three color-coded example cards inside Conseils & Impératif. Test vite, lentement and doucement in a new imperative context after a full day; do not mark learned from reading alone.
+
 - **First cold translation, partial understanding:** Prompt was "I have never spoken to her about it." Initial unaided response: "Je ne l\'ai jamais lui parle." Correction offered: "Je ne lui en ai jamais parlé." The learner explicitly questioned whether lui precedes ai and challenged the adequacy of the notes, an evidence-based teaching gap rather than a proven rule failure after deliberate instruction.
 - **Instructional follow-up:** Added an explicit object-pronoun-before-auxiliary rule and present/past/infinitive contrasts to Les Pronoms, Placement & combinations. Keep this concept in Needs Reinforcement until independent delayed retrieval. Do not count a second attempt without a learner answer.
-- Remaining four cold-baseline prompts and advice practice have not yet occurred.
+- The first cold-baseline prompts and one imperative attempt occurred; the full advice lesson, other baseline items, and conversation/listening practice remain unfinished.
 
 ## Current evidence and revision backlog
 
@@ -65,4 +68,4 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 4. The initial schedule is in HOLIDAY_STUDY_PLAN_2026.md. Do not force Day 2 if Day 1 shows fundamental gaps.
 5. End by updating this file, relevant subject tabs and the real Pacific #last-updated timestamp; push the change to GitHub.
 
-No Day 1 attempts have yet been recorded. Do not mark any prompt completed until an actual answer is observed.
+Day 1 attempts have been observed for Y/EN + COI, personne in a past sentence, rien, and one imperative; see dated observations above. Remaining exercises and advice practice are not complete.
