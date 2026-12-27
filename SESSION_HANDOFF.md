@@ -35,6 +35,22 @@ For each concept in the website, prefer **one clear rule, a concise table or vis
 
 Leave `Needs Reinforcement`, `Recurring Errors`, and `Opportunities` unobtrusive and concise. Those are assistant notes with pointers to the relevant subject tabs, not long lesson duplicates. Keep all tracking, dates and milestones out of the website's learning sections.
 
+## Permanent visual teaching style - use consistently across the journal
+
+**This is a strong learner preference, not an optional flourish.** The learner understands and retains French grammar better when the rule is made visible inside a sentence, instead of being described in a large block of bold prose. Apply this visual grammar language **throughout the existing subject tabs**, both for new lessons and whenever improving an older explanation. Keep the website calm, polished and concise, not a colorful dashboard.
+
+**Concrete reference to imitate:** The sentence cards in **La Négation**, especially `#negation-quick-order-reminder` near the top of the first lesson and the adjoining **Présent / Passé composé / Futur proche** examples. This is the visual format the learner explicitly chose over a large, densely written beige note.
+
+- Give each example a **compact, separate, softly tinted card** with a small descriptive label (e.g. `BEFORE the past participle`, `AFTER the past participle` or the tense).
+- Set the **French sentence in readable, slightly larger type**, with a short, muted **English translation immediately beneath it**. The sentence must remain easy to read as a whole.
+- **Color-code only the important grammatical parts of the sentence**, with small soft highlight backgrounds. Keep the established site's colors consistent: red for negation elements such as `ne / jamais / personne / aucun`, blue for the conjugated verb or auxiliary. For other topics, use a small, consistent palette to distinguish pronouns, tense endings or key structures when relevant. Plain text should remain plain.
+- Put **contrastive structures side by side or in adjacent matching cards** so word order and differences are instantly obvious: before versus after, present versus passé composé, COD versus COI, futur versus conditionnel, etc. Timelines or labeled word blocks are useful when they actually clarify a rule.
+- Prioritize **seeing where the words go**: show complete natural sentences, highlight `n' / ai / jamais / vu` or `n' / ai / vu / personne` in place, and keep the accompanying memory rule to one succinct sentence. Never replace a visual example with several paragraphs explaining the same point.
+- Reuse the existing `index.html` card classes, colors, spacing and typography where feasible. **Do not copy and paste a new sprawling inline-styled component into every tab.** Improve existing examples in place and use consistent reusable styling if doing broader cleanup.
+- Do not make every sentence a card. Use this pattern **where it improves understanding and later recall**, maintaining balanced white space, good contrast, accessibility and compact page length. Avoid excessive nested boxes, walls of bold text, saturated colors or duplicated explanations.
+
+**Editorial acceptance test:** If a future learner opening a subject tab cannot quickly spot the grammar pattern *inside an example sentence*, the explanation probably needs a more visual treatment. Retention and scannability matter more than the number of examples.
+
 ## The learning loop: retention before new content
 
 **Every substantive session includes revision, even when the learner asks for something new.** Usually spend roughly **15-25% of the session** on retrieval, and vary the prompts so answers cannot be memorized from the page. Adapt to the learner's energy and remaining time.
