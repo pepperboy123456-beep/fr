@@ -36,6 +36,8 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 
 ## December 27 study observations
 
+- **Aussi category and meanings:** Dec 27, learner asked whether a comparative works with both adjectives and adverbs, and whether French aussi is like English “also.” Clarified that aussi is an adverb in both constructions: aussi = also/too; aussi + adjective/adverb + que = as ... as. English “also” is also an adverb. Added short visual examples within Les Comparatifs. Revisit recognition of each meaning and adjective versus adverb after at least one day.
+
 - **Adverbs reference organization:** At the learner's request, created a separate Adverbs tab for vite / lentement / doucement; removed them from Conseils & Impératif. These are general adverbs, not specifically imperative vocabulary. A future independent retrieval exercise is still due.
 - **Plus placement question:** After giving “Tu devrais coucher plus,” asked why the recommendation uses “dormir plus” rather than “plus dormir.” Clarified the natural standard order for positive quantity with an infinitive versus negative ne ... plus, with visual examples added to the Adverbs tab. Revisit in a new sentence after at least a day.
 - **Quantity adverbs follow-up:** Dec 27, learner asked what category plus, moins, autant belong to. Clarified these as quantity/comparative adverbs with verbs, the distinction from plus de / moins de / autant de before nouns and aussi before adjectives, and the negative ne ... plus. Improved the Adverbs lesson in place, leaving detailed comparison patterns in Les Comparatifs. Revisit plus / moins / autant and aussi with cold contrastive sentences after a full day; not yet independently tested.
