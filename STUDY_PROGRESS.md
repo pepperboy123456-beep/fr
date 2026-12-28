@@ -1,6 +1,6 @@
 # Study progress (assistant-maintained)
 
-Last reviewed: December 27, 2026. This is an observation log for planning our sessions, not a self-assessment form. Aftab is not expected to maintain it. The website remains the learning reference; use its Needs Reinforcement and Recurring Errors tabs for corrected examples. Do not claim mastery or a TEF score without evidence.
+Last reviewed: December 28, 2026 (partial ongoing session). This is an observation log for planning our sessions, not a self-assessment form. Aftab is not expected to maintain it. The website remains the learning reference; use its Needs Reinforcement and Recurring Errors tabs for corrected examples. Do not claim mastery or a TEF score without evidence.
 
 ## AF A2.2 transcript consolidation baseline - December 26, 2026
 
@@ -70,7 +70,16 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 | Automaticity | Numbers 21–40 and days of the week remain recurring practice targets. | Short spaced recall, no notes. |
 | Listening, reading, writing | Listening is a priority; user prefers ChatGPT Voice. No recent formal assessment of any of the four TEF skills is recorded here. | A2 listening via Voice; later dedicated reading/writing and timed TEF practice. |
 
-## Next session: Monday, December 28, 2026
+## December 28 study observations (partial session)
+
+- **EN + negative passé composé, independent recall:** Asked "I have never talked about it." Answered `Je ne l'ai rien parle`; corrected to `Je n'en ai jamais parlé`. Chose `le` rather than `en` for `parler de quelque chose`, used `rien` rather than `jamais`, and omitted the accent in `parlé`. The compound-tense auxiliary was recognized.
+- **After-feedback reasoning, not an independent retry:** Reconstructed `Je n'ai jamais parlé de ce sujet → Je n'en ai jamais parlé` (typed without accents), recognizing that `en` replaces `de + thing` and appears before `ai`. A later `Je n'en ai parle?` omitted `jamais` again. Not mastered; retry an unseen `en` + negation sentence after at least one full day.
+- **Journal improvement:** In Y & EN → Where do Y and EN go?, preserved the three original diagram cards, circled the Y/EN tiles and included negative examples directly below each, including `Je n'en ai jamais parlé`. Original master placement table remains.
+- **COI + reflexive advice deferred:** "I advise them to go to bed earlier" was offered but unanswered. Learner explicitly requested the next topic; keep it due without repeating it immediately.
+- **Conditional vs. future started:** Explained `je pourrai` (will be able to) versus `je pourrais` (could), shared stem `pourr-` and endings `-ai` versus `-ais`. Prompt "Tomorrow, I will be able to play tennis" was offered but not answered before the request to publish. No independent evidence of mastery.
+- **Next in the learner's preferred sequence:** Continue conditional versus future and introductory `si` clauses, then speaking/ChatGPT Voice listening, then finish remaining advice. Mix delayed Y/EN + jamais and COI in later revision.
+
+## December 28 session plan (continuation)
 
 **User-chosen sequence: 1 → 3 → 4 → 2.** Resume here, ask one question at a time, and wait for independent answers. December 27 was a partial Day 1, not a completed module.
 
@@ -80,6 +89,6 @@ Eight class transcripts (October 3 through December 5) were reviewed for the ini
 4. **Finish the remaining October 3 advice topic last:** briefly revisit `tu devrais / tu pourrais`, `conseiller à quelqu'un de` and `recommander`, then practice **negative imperative versus negative infinitive**, `avant de`, and `entrer dans / sortir de` in novel situations. The learner has already produced a correct negative imperative and one correct `te conseille de + infinitive` sentence, but still confused `le` and `lui`. Do not repeat elementary material unnecessarily.
 5. **Close:** record actual successful/incorrect attempts, hints, topics not yet attempted, and next delayed-recall dates. Keep the rolling revision queue accurate, and update the existing journal timestamp only if `index.html` changes.
 
-**Exact handoff question:** "I advise them to go to bed earlier." This is still unanswered. It naturally tests `Je leur conseille de se coucher plus tôt`, including COI `leur`, `de + infinitif` and reflexive `se`. Present only the English question during unaided retrieval, not this answer.
+**Deferred revision question (not yet attempted):** "I advise them to go to bed earlier." It tests `Je leur conseille de se coucher plus tôt`, including COI `leur`, `de + infinitif` and reflexive `se`. Do not reveal the answer before a future unaided attempt, and respect the learner’s choice to defer it.
 
 **Scope and order explicitly chosen by learner:** (1) spaced revision, (2) conditional versus future and si, (3) speaking and Voice listening, (4) finish advice. No new tab or journal content is required just to document the plan.

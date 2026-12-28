@@ -8,6 +8,14 @@
 - Keep the display format `Last edited: December 21, 2026 at 8:12 PM PST` (example only; always obtain the current timestamp).
 - Before committing or publishing, verify that the displayed timestamp is current and that there is exactly one `#last-updated` element.
 
+## Private working preview and batched publishing
+
+- Use the existing private working journal Page at `https://chatgpt.com/space/page_2f8da358bbac81918f0d14f4c5061b9a` to stage the full original `index.html` during French study sessions. Preserve all existing tabs, scripts and links. A staging notes file is not the working HTML.
+- For substantive HTML changes, update the same visualization embed on the Page so the learner can keep it open and refresh the full journal anytime. Use the currently staged preview HTML as the baseline, read it back and verify. Do not push to GitHub during ordinary practice unless requested.
+- Record responses, corrections, next retrieval dates and unfinished lesson topics in `STUDY_PROGRESS.md`, not as chronological entries in the HTML reference.
+- When the learner asks to publish or ends the session, compare staged HTML with the current GitHub source, resolve unexpected concurrent changes, and commit the HTML and progress together. Aim for one consolidated commit and deployment. Validate all tabs, scripts, IDs and the actual Pacific `#last-updated` timestamp.
+- After publishing, sync the preview to the final committed HTML so the next study session begins from the same version. GitHub is the durable public source of truth; the private preview is the live working reference.
+
 ## Preserve the journal
 
 - Append new study material; preserve existing lessons, tabs, styling, and prior entries unless the user explicitly requests changes.
